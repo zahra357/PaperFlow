@@ -1,0 +1,1370 @@
+[
+  {
+    "id": "1ccd952f-0d88-4cc8-b838-d8283a60adce",
+    "originalName": "knowledge-graphs-meet-large-language-models.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 17936384,
+    "storageKey": "private/files/1ccd952f-0d88-4cc8-b838-d8283a60adce.pdf",
+    "uploadedAt": "2026-12-09T18:59:01Z"
+  },
+  {
+    "id": "96bd4b92-1243-4bde-9bd5-8e428bb15010",
+    "originalName": "federated-learning-with-differential-privacy.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1640448,
+    "storageKey": "private/files/96bd4b92-1243-4bde-9bd5-8e428bb15010.pdf",
+    "uploadedAt": "2026-12-05T13:29:01Z"
+  },
+  {
+    "id": "0cd082e9-c789-4543-ac94-d51c80c9f91e",
+    "originalName": "multi-agent-cooperation-under-uncertainty.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 17042432,
+    "storageKey": "private/files/0cd082e9-c789-4543-ac94-d51c80c9f91e.pdf",
+    "uploadedAt": "2026-07-27T17:34:01Z"
+  },
+  {
+    "id": "df9eca5b-58bc-483c-bbde-b23dd0af0b2e",
+    "originalName": "ai-alignment-challenges-and-perspectives.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 8239104,
+    "storageKey": "private/files/df9eca5b-58bc-483c-bbde-b23dd0af0b2e.pdf",
+    "uploadedAt": "2026-08-21T16:19:01Z"
+  },
+  {
+    "id": "1d98658e-be4b-4325-81e9-8d35b77d8080",
+    "originalName": "graph-neural-networks-for-drug-repurposing.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3820544,
+    "storageKey": "private/files/1d98658e-be4b-4325-81e9-8d35b77d8080.pdf",
+    "uploadedAt": "2025-12-16T16:19:01Z"
+  },
+  {
+    "id": "2136548b-f2e8-4aee-8438-6ca5484517c0",
+    "originalName": "robustness-of-vision-language-models.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 9132032,
+    "storageKey": "private/files/2136548b-f2e8-4aee-8438-6ca5484517c0.pdf",
+    "uploadedAt": "2026-01-25T16:33:01Z"
+  },
+  {
+    "id": "65caf933-3b77-4bf4-a7c7-4f1f66b6bc60",
+    "originalName": "automated-theorem-proving-with-neural-guidance.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 11330560,
+    "storageKey": "private/files/65caf933-3b77-4bf4-a7c7-4f1f66b6bc60.pdf",
+    "uploadedAt": "2026-11-19T09:37:01Z"
+  },
+  {
+    "id": "c1397792-101f-4ff8-ba21-d2bf5f90a204",
+    "originalName": "bayesian-optimization-for-hyperparameter-search.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 4873216,
+    "storageKey": "private/files/c1397792-101f-4ff8-ba21-d2bf5f90a204.pdf",
+    "uploadedAt": "2026-06-26T19:30:01Z"
+  },
+  {
+    "id": "73e2ad18-78b8-4331-bbd2-04f9e5e1a999",
+    "originalName": "learning-under-class-imbalance-a-benchmark.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 12783616,
+    "storageKey": "private/files/73e2ad18-78b8-4331-bbd2-04f9e5e1a999.pdf",
+    "uploadedAt": "2026-06-19T14:10:01Z"
+  },
+  {
+    "id": "9e88bde4-c6e8-4d69-8198-dfc3195db8f3",
+    "originalName": "online-learning-in-non-stationary-streams.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 9650176,
+    "storageKey": "private/files/9e88bde4-c6e8-4d69-8198-dfc3195db8f3.pdf",
+    "uploadedAt": "2025-12-07T08:55:01Z"
+  },
+  {
+    "id": "8894faaf-1cdb-46f6-a786-374682ac2e82",
+    "originalName": "feature-selection-via-mutual-information.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1491968,
+    "storageKey": "private/files/8894faaf-1cdb-46f6-a786-374682ac2e82.pdf",
+    "uploadedAt": "2026-11-07T10:53:01Z"
+  },
+  {
+    "id": "0f824584-d223-40b1-97ee-113904974c30",
+    "originalName": "meta-learning-for-few-shot-classification.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 10224640,
+    "storageKey": "private/files/0f824584-d223-40b1-97ee-113904974c30.pdf",
+    "uploadedAt": "2026-04-02T10:02:01Z"
+  },
+  {
+    "id": "559d24f8-cfc4-44d0-adbd-8d83e270cea9",
+    "originalName": "anomaly-detection-in-industrial-sensors.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 555008,
+    "storageKey": "private/files/559d24f8-cfc4-44d0-adbd-8d83e270cea9.pdf",
+    "uploadedAt": "2026-03-13T16:47:01Z"
+  },
+  {
+    "id": "6e281e99-d033-48bd-acb0-abcc63bf1771",
+    "originalName": "active-learning-for-medical-image-labeling.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16790528,
+    "storageKey": "private/files/6e281e99-d033-48bd-acb0-abcc63bf1771.pdf",
+    "uploadedAt": "2026-03-11T17:13:01Z"
+  },
+  {
+    "id": "cc891b2c-43cf-4148-9281-b9451d6619e9",
+    "originalName": "curriculum-learning-strategies-for-nmt.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 9627648,
+    "storageKey": "private/files/cc891b2c-43cf-4148-9281-b9451d6619e9.pdf",
+    "uploadedAt": "2026-06-14T15:57:01Z"
+  },
+  {
+    "id": "3ed46292-bf3e-461c-91bf-9b89aef4fd6a",
+    "originalName": "sparse-mixture-of-experts-at-scale.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 9915392,
+    "storageKey": "private/files/3ed46292-bf3e-461c-91bf-9b89aef4fd6a.pdf",
+    "uploadedAt": "2026-10-08T15:32:01Z"
+  },
+  {
+    "id": "42341eaa-61ed-445e-b940-89b17033974a",
+    "originalName": "fairness-aware-classification-algorithms.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16326656,
+    "storageKey": "private/files/42341eaa-61ed-445e-b940-89b17033974a.pdf",
+    "uploadedAt": "2026-08-13T15:07:01Z"
+  },
+  {
+    "id": "1be4f891-3ed4-4328-95f6-9bce7ebcfd9c",
+    "originalName": "persian-text-summarization-with-pretrained-model.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14505984,
+    "storageKey": "private/files/1be4f891-3ed4-4328-95f6-9bce7ebcfd9c.pdf",
+    "uploadedAt": "2026-07-23T13:55:01Z"
+  },
+  {
+    "id": "4828e926-f040-4e6b-9f10-be106e4b80c7",
+    "originalName": "low-resource-machine-translation-for-kurdish.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1602560,
+    "storageKey": "private/files/4828e926-f040-4e6b-9f10-be106e4b80c7.pdf",
+    "uploadedAt": "2026-04-21T08:53:01Z"
+  },
+  {
+    "id": "88144d98-d5ae-439a-a217-98df56710530",
+    "originalName": "named-entity-recognition-in-historical-texts.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1108992,
+    "storageKey": "private/files/88144d98-d5ae-439a-a217-98df56710530.pdf",
+    "uploadedAt": "2026-09-28T19:24:01Z"
+  },
+  {
+    "id": "03872b49-7530-4ca1-ba62-766ad84c2658",
+    "originalName": "cross-lingual-transfer-with-adapters.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 259072,
+    "storageKey": "private/files/03872b49-7530-4ca1-ba62-766ad84c2658.pdf",
+    "uploadedAt": "2026-06-27T11:51:01Z"
+  },
+  {
+    "id": "eee8f8dc-90d4-4cdd-995e-df4fcc7cc04a",
+    "originalName": "hate-speech-detection-dataset-and-baselines.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 13601792,
+    "storageKey": "private/files/eee8f8dc-90d4-4cdd-995e-df4fcc7cc04a.pdf",
+    "uploadedAt": "2026-05-30T15:30:01Z"
+  },
+  {
+    "id": "e48971dd-aa50-497a-bc07-d0e5e492a044",
+    "originalName": "dialogue-state-tracking-with-schema-guidance.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16621568,
+    "storageKey": "private/files/e48971dd-aa50-497a-bc07-d0e5e492a044.pdf",
+    "uploadedAt": "2026-10-31T08:28:01Z"
+  },
+  {
+    "id": "37918199-3316-47fc-8526-13ccbccbdd06",
+    "originalName": "evaluating-hallucination-in-abstractive-summarie.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 8815616,
+    "storageKey": "private/files/37918199-3316-47fc-8526-13ccbccbdd06.pdf",
+    "uploadedAt": "2026-10-27T08:57:01Z"
+  },
+  {
+    "id": "b7c015ba-f8b5-48ac-bbfa-446604b56ee9",
+    "originalName": "retrieval-augmented-qa-for-legal-documents.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 13225984,
+    "storageKey": "private/files/b7c015ba-f8b5-48ac-bbfa-446604b56ee9.pdf",
+    "uploadedAt": "2026-06-16T08:25:01Z"
+  },
+  {
+    "id": "da856009-6631-4028-b2e4-1159d861a7ab",
+    "originalName": "speech-to-text-for-noisy-environments.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 15669248,
+    "storageKey": "private/files/da856009-6631-4028-b2e4-1159d861a7ab.pdf",
+    "uploadedAt": "2026-09-09T19:48:01Z"
+  },
+  {
+    "id": "270ad833-526a-4632-a097-4f4151fe76d3",
+    "originalName": "real-time-object-detection-on-edge-devices.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 9883648,
+    "storageKey": "private/files/270ad833-526a-4632-a097-4f4151fe76d3.pdf",
+    "uploadedAt": "2026-09-22T14:54:01Z"
+  },
+  {
+    "id": "a03327ad-5ae4-44f4-8729-66bb0c5fcd37",
+    "originalName": "self-supervised-depth-estimation-from-video.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 323584,
+    "storageKey": "private/files/a03327ad-5ae4-44f4-8729-66bb0c5fcd37.pdf",
+    "uploadedAt": "2026-07-25T18:02:01Z"
+  },
+  {
+    "id": "2337b977-fe16-4be6-a951-8e74548bdd40",
+    "originalName": "vision-transformers-vs-cnns-a-fair-comparison.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 6856704,
+    "storageKey": "private/files/2337b977-fe16-4be6-a951-8e74548bdd40.pdf",
+    "uploadedAt": "2026-12-02T11:10:01Z"
+  },
+  {
+    "id": "94dc3007-c908-4ae5-a066-573b13dbd0c6",
+    "originalName": "few-shot-defect-detection-in-manufacturing.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 15410176,
+    "storageKey": "private/files/94dc3007-c908-4ae5-a066-573b13dbd0c6.pdf",
+    "uploadedAt": "2026-02-26T20:14:01Z"
+  },
+  {
+    "id": "d94d823e-f329-4d00-9193-b9c555429016",
+    "originalName": "ocr-for-handwritten-persian-documents.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 351232,
+    "storageKey": "private/files/d94d823e-f329-4d00-9193-b9c555429016.pdf",
+    "uploadedAt": "2025-11-16T08:23:01Z"
+  },
+  {
+    "id": "15dd6c4b-88fb-4ca3-aab9-166358e94378",
+    "originalName": "action-recognition-in-sports-videos.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 6108160,
+    "storageKey": "private/files/15dd6c4b-88fb-4ca3-aab9-166358e94378.pdf",
+    "uploadedAt": "2026-03-01T10:48:01Z"
+  },
+  {
+    "id": "78a482a7-f29f-4c85-b8ab-d680fc727f7c",
+    "originalName": "multispectral-imaging-for-precision-agriculture.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1273856,
+    "storageKey": "private/files/78a482a7-f29f-4c85-b8ab-d680fc727f7c.pdf",
+    "uploadedAt": "2025-11-14T11:30:01Z"
+  },
+  {
+    "id": "10f82417-ff20-4eaf-b62f-695f733ccc03",
+    "originalName": "adversarial-patches-against-face-recognition.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14287872,
+    "storageKey": "private/files/10f82417-ff20-4eaf-b62f-695f733ccc03.pdf",
+    "uploadedAt": "2026-11-09T19:50:01Z"
+  },
+  {
+    "id": "8de487b7-fe17-4e39-ae81-72e2722cc9c2",
+    "originalName": "post-quantum-signatures-for-tls-handshakes.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 4150272,
+    "storageKey": "private/files/8de487b7-fe17-4e39-ae81-72e2722cc9c2.pdf",
+    "uploadedAt": "2026-03-09T10:03:01Z"
+  },
+  {
+    "id": "a2cf4233-4bb9-447d-b26b-e3d9509085e9",
+    "originalName": "side-channel-analysis-of-embedded-crypto.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 6278144,
+    "storageKey": "private/files/a2cf4233-4bb9-447d-b26b-e3d9509085e9.pdf",
+    "uploadedAt": "2026-05-17T08:32:01Z"
+  },
+  {
+    "id": "321e00eb-e091-4f6c-9ca7-d26d10206769",
+    "originalName": "zero-knowledge-proofs-in-practice.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 8769536,
+    "storageKey": "private/files/321e00eb-e091-4f6c-9ca7-d26d10206769.pdf",
+    "uploadedAt": "2026-04-20T19:21:01Z"
+  },
+  {
+    "id": "1cc279ea-a793-471b-82a6-b2a28e949b64",
+    "originalName": "ransomware-detection-via-system-call-graphs.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2000896,
+    "storageKey": "private/files/1cc279ea-a793-471b-82a6-b2a28e949b64.pdf",
+    "uploadedAt": "2026-07-05T11:37:01Z"
+  },
+  {
+    "id": "72389778-4763-4296-9d13-e999f020590b",
+    "originalName": "formal-verification-of-smart-contracts.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3574784,
+    "storageKey": "private/files/72389778-4763-4296-9d13-e999f020590b.pdf",
+    "uploadedAt": "2026-08-11T19:06:01Z"
+  },
+  {
+    "id": "6b48a763-347d-4e05-b22a-6fb95a901e9f",
+    "originalName": "phishing-url-detection-with-lexical-features.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 4018176,
+    "storageKey": "private/files/6b48a763-347d-4e05-b22a-6fb95a901e9f.pdf",
+    "uploadedAt": "2026-10-13T10:07:01Z"
+  },
+  {
+    "id": "cec5b39e-c481-41c2-b276-df522630bb80",
+    "originalName": "privacy-preserving-contact-discovery.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 13445120,
+    "storageKey": "private/files/cec5b39e-c481-41c2-b276-df522630bb80.pdf",
+    "uploadedAt": "2026-07-14T07:29:01Z"
+  },
+  {
+    "id": "6a07cbdf-22ca-4c8a-bf04-0d3138fc3fc4",
+    "originalName": "hardware-trojans-in-fpga-bitstreams.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14176256,
+    "storageKey": "private/files/6a07cbdf-22ca-4c8a-bf04-0d3138fc3fc4.pdf",
+    "uploadedAt": "2026-08-17T17:08:01Z"
+  },
+  {
+    "id": "9d9913ce-0ef4-4c39-aa8c-8eccd4fe3fba",
+    "originalName": "secure-aggregation-for-federated-analytics.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 9034752,
+    "storageKey": "private/files/9d9913ce-0ef4-4c39-aa8c-8eccd4fe3fba.pdf",
+    "uploadedAt": "2026-04-13T16:22:01Z"
+  },
+  {
+    "id": "041256a1-83ab-44a3-ae3e-51f1f2dcaaf5",
+    "originalName": "attribute-based-encryption-for-cloud-storage.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 8753152,
+    "storageKey": "private/files/041256a1-83ab-44a3-ae3e-51f1f2dcaaf5.pdf",
+    "uploadedAt": "2026-02-02T17:31:01Z"
+  },
+  {
+    "id": "2c15fbd9-315c-4282-b5a1-b8be8a4365f9",
+    "originalName": "layer-2-rollups-security-trade-offs.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14494720,
+    "storageKey": "private/files/2c15fbd9-315c-4282-b5a1-b8be8a4365f9.pdf",
+    "uploadedAt": "2026-08-06T11:29:01Z"
+  },
+  {
+    "id": "418a0f45-6832-4ea0-86ff-0a0634178409",
+    "originalName": "mev-mitigation-in-decentralized-exchanges.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3264512,
+    "storageKey": "private/files/418a0f45-6832-4ea0-86ff-0a0634178409.pdf",
+    "uploadedAt": "2026-07-03T16:50:01Z"
+  },
+  {
+    "id": "0ca62724-a141-42d5-9617-3c9eab5cc0f4",
+    "originalName": "on-chain-governance-an-empirical-analysis.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 13988864,
+    "storageKey": "private/files/0ca62724-a141-42d5-9617-3c9eab5cc0f4.pdf",
+    "uploadedAt": "2026-10-26T18:11:01Z"
+  },
+  {
+    "id": "a88c81e0-c439-49c1-819f-572cbf89842d",
+    "originalName": "verifiable-delay-functions-revisited.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16711680,
+    "storageKey": "private/files/a88c81e0-c439-49c1-819f-572cbf89842d.pdf",
+    "uploadedAt": "2026-02-01T14:04:01Z"
+  },
+  {
+    "id": "da1827b8-a8c3-4df8-a0a1-4a25ec0f8cf9",
+    "originalName": "tokenomics-of-stablecoin-protocols.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 13659136,
+    "storageKey": "private/files/da1827b8-a8c3-4df8-a0a1-4a25ec0f8cf9.pdf",
+    "uploadedAt": "2026-05-10T11:50:01Z"
+  },
+  {
+    "id": "338d6023-6d0e-483e-b179-935db35b7d2a",
+    "originalName": "decentralized-identity-with-w3c-did.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 12546048,
+    "storageKey": "private/files/338d6023-6d0e-483e-b179-935db35b7d2a.pdf",
+    "uploadedAt": "2026-06-10T13:43:01Z"
+  },
+  {
+    "id": "a3d5152c-917b-4243-901a-814afe255c76",
+    "originalName": "sharding-strategies-for-public-blockchains.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14951424,
+    "storageKey": "private/files/a3d5152c-917b-4243-901a-814afe255c76.pdf",
+    "uploadedAt": "2026-09-13T18:04:01Z"
+  },
+  {
+    "id": "9dd91123-919b-4621-acb3-d7f2af1cf154",
+    "originalName": "protein-structure-prediction-beyond-alphafold.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 495616,
+    "storageKey": "private/files/9dd91123-919b-4621-acb3-d7f2af1cf154.pdf",
+    "uploadedAt": "2026-11-30T14:59:01Z"
+  },
+  {
+    "id": "e5b9386b-677f-4ed8-b0de-e1db0cbe37f7",
+    "originalName": "single-cell-rna-sequencing-clustering-methods.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16480256,
+    "storageKey": "private/files/e5b9386b-677f-4ed8-b0de-e1db0cbe37f7.pdf",
+    "uploadedAt": "2026-01-08T09:56:01Z"
+  },
+  {
+    "id": "06608084-3378-420d-9f91-d757dcb72e5f",
+    "originalName": "crispr-off-target-prediction-benchmarks.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16980992,
+    "storageKey": "private/files/06608084-3378-420d-9f91-d757dcb72e5f.pdf",
+    "uploadedAt": "2026-04-17T11:16:01Z"
+  },
+  {
+    "id": "5687e5a1-ea25-45c5-bcde-3f2f7b9d4a55",
+    "originalName": "antimicrobial-peptide-design-with-lms.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 6554624,
+    "storageKey": "private/files/5687e5a1-ea25-45c5-bcde-3f2f7b9d4a55.pdf",
+    "uploadedAt": "2026-04-08T07:43:01Z"
+  },
+  {
+    "id": "c49f5403-4c2c-45f7-bce2-28b7edd9e846",
+    "originalName": "usability-evaluation-of-persian-e-government-por.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 5165056,
+    "storageKey": "private/files/c49f5403-4c2c-45f7-bce2-28b7edd9e846.pdf",
+    "uploadedAt": "2025-12-02T16:47:01Z"
+  },
+  {
+    "id": "bda64ac3-c039-4de7-a97a-fa5e6d6328cf",
+    "originalName": "dark-patterns-in-mobile-apps-a-taxonomy.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16514048,
+    "storageKey": "private/files/bda64ac3-c039-4de7-a97a-fa5e6d6328cf.pdf",
+    "uploadedAt": "2026-05-24T18:28:01Z"
+  },
+  {
+    "id": "9cacc42a-35cf-400d-bed8-d96a4cc621d7",
+    "originalName": "accessibility-of-rtl-interfaces-for-screen-reade.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 5892096,
+    "storageKey": "private/files/9cacc42a-35cf-400d-bed8-d96a4cc621d7.pdf",
+    "uploadedAt": "2026-04-17T14:20:01Z"
+  },
+  {
+    "id": "81f859bf-32b6-4a77-a93a-c62505c3f152",
+    "originalName": "trust-calibration-in-human-ai-teaming.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 18544640,
+    "storageKey": "private/files/81f859bf-32b6-4a77-a93a-c62505c3f152.pdf",
+    "uploadedAt": "2026-04-12T18:46:01Z"
+  },
+  {
+    "id": "108c394f-dd9d-439b-ab8c-722fa13d6af3",
+    "originalName": "eye-tracking-study-of-dashboard-comprehension.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 655360,
+    "storageKey": "private/files/108c394f-dd9d-439b-ab8c-722fa13d6af3.pdf",
+    "uploadedAt": "2026-10-09T08:59:01Z"
+  },
+  {
+    "id": "11c3b7f5-fe5d-4a62-b69b-3518c82ba1d5",
+    "originalName": "voice-interfaces-for-elderly-users.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 8904704,
+    "storageKey": "private/files/11c3b7f5-fe5d-4a62-b69b-3518c82ba1d5.pdf",
+    "uploadedAt": "2026-04-22T10:09:01Z"
+  },
+  {
+    "id": "bc26947b-124e-4297-9759-e33a752d8ca3",
+    "originalName": "gamification-in-online-learning-platforms.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3347456,
+    "storageKey": "private/files/bc26947b-124e-4297-9759-e33a752d8ca3.pdf",
+    "uploadedAt": "2026-05-14T18:55:01Z"
+  },
+  {
+    "id": "66afdae6-8c22-4594-8c82-9d8ddf56a871",
+    "originalName": "cognitive-load-of-notification-strategies.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 6291456,
+    "storageKey": "private/files/66afdae6-8c22-4594-8c82-9d8ddf56a871.pdf",
+    "uploadedAt": "2026-11-23T17:05:01Z"
+  },
+  {
+    "id": "70f9fdf8-1ed0-45af-81fa-143a9db46e58",
+    "originalName": "microservice-smells-detection-and-refactoring.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 9147392,
+    "storageKey": "private/files/70f9fdf8-1ed0-45af-81fa-143a9db46e58.pdf",
+    "uploadedAt": "2026-07-26T15:17:01Z"
+  },
+  {
+    "id": "7f163bfa-e9d1-4f18-a98b-1a444e3bac64",
+    "originalName": "technical-debt-in-ml-enabled-systems.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14579712,
+    "storageKey": "private/files/7f163bfa-e9d1-4f18-a98b-1a444e3bac64.pdf",
+    "uploadedAt": "2025-11-30T07:33:01Z"
+  },
+  {
+    "id": "3e860c26-d8c1-450d-ab7a-4629ce201f77",
+    "originalName": "automated-code-review-with-large-language-models.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 7781376,
+    "storageKey": "private/files/3e860c26-d8c1-450d-ab7a-4629ce201f77.pdf",
+    "uploadedAt": "2026-04-01T08:40:01Z"
+  },
+  {
+    "id": "8a457f05-0a99-4a91-bcf0-7e2a12309091",
+    "originalName": "flaky-tests-root-causes-and-mitigation.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 12956672,
+    "storageKey": "private/files/8a457f05-0a99-4a91-bcf0-7e2a12309091.pdf",
+    "uploadedAt": "2026-08-18T09:35:01Z"
+  },
+  {
+    "id": "b06086e9-7acf-43e1-af91-abeeded8aa2f",
+    "originalName": "architecture-decision-records-in-practice.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 6842368,
+    "storageKey": "private/files/b06086e9-7acf-43e1-af91-abeeded8aa2f.pdf",
+    "uploadedAt": "2026-06-16T14:26:01Z"
+  },
+  {
+    "id": "61bd4910-3443-4618-998e-54c35bdd228f",
+    "originalName": "requirements-traceability-with-nlp.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 218112,
+    "storageKey": "private/files/61bd4910-3443-4618-998e-54c35bdd228f.pdf",
+    "uploadedAt": "2026-06-30T10:45:01Z"
+  },
+  {
+    "id": "a7916b3c-349e-4e5f-ab7c-b85d7cc2e05b",
+    "originalName": "green-software-engineering-energy-aware-refactor.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3808256,
+    "storageKey": "private/files/a7916b3c-349e-4e5f-ab7c-b85d7cc2e05b.pdf",
+    "uploadedAt": "2026-10-05T19:34:01Z"
+  },
+  {
+    "id": "b42e4941-9264-4d4c-b60e-38bcd21cf4d2",
+    "originalName": "edge-cloud-orchestration-for-latency-critical-ap.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 17070080,
+    "storageKey": "private/files/b42e4941-9264-4d4c-b60e-38bcd21cf4d2.pdf",
+    "uploadedAt": "2026-03-21T09:32:01Z"
+  },
+  {
+    "id": "a9b4e156-7cd6-40c6-98ae-4168399aeff3",
+    "originalName": "serverless-cold-starts-measurement-and-mitigatio.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 17642496,
+    "storageKey": "private/files/a9b4e156-7cd6-40c6-98ae-4168399aeff3.pdf",
+    "uploadedAt": "2026-05-15T08:02:01Z"
+  },
+  {
+    "id": "9a4a8246-2723-4d19-ac7c-6f306c5f0497",
+    "originalName": "consensus-under-byzantine-network-partitions.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 10372096,
+    "storageKey": "private/files/9a4a8246-2723-4d19-ac7c-6f306c5f0497.pdf",
+    "uploadedAt": "2025-11-14T15:13:01Z"
+  },
+  {
+    "id": "d42ae471-0c7b-43c9-bc75-2c00f9f4bf15",
+    "originalName": "grpc-vs-rest-for-microservice-communication.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3352576,
+    "storageKey": "private/files/d42ae471-0c7b-43c9-bc75-2c00f9f4bf15.pdf",
+    "uploadedAt": "2026-02-27T09:40:01Z"
+  },
+  {
+    "id": "171748cd-f951-4472-bbbb-1533cd2044cf",
+    "originalName": "time-synchronization-in-distributed-databases.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 10946560,
+    "storageKey": "private/files/171748cd-f951-4472-bbbb-1533cd2044cf.pdf",
+    "uploadedAt": "2026-08-05T12:27:01Z"
+  },
+  {
+    "id": "02066e3a-076b-4432-88e8-bc4fa7e1288d",
+    "originalName": "5g-network-slicing-isolation-guarantees.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 4603904,
+    "storageKey": "private/files/02066e3a-076b-4432-88e8-bc4fa7e1288d.pdf",
+    "uploadedAt": "2026-06-06T12:30:01Z"
+  },
+  {
+    "id": "80ead198-73ce-4c90-abfe-c3f5bbfcd3c7",
+    "originalName": "transformer-architectures-for-scientific-discove.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 10438656,
+    "storageKey": "private/files/80ead198-73ce-4c90-abfe-c3f5bbfcd3c7.pdf",
+    "uploadedAt": "2026-08-30T09:39:01Z"
+  },
+  {
+    "id": "36dedbbf-9c3d-45c7-b560-9e8056bdea5d",
+    "originalName": "neuro-symbolic-reasoning-a-survey-a-replication-.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14808064,
+    "storageKey": "private/files/36dedbbf-9c3d-45c7-b560-9e8056bdea5d.pdf",
+    "uploadedAt": "2026-12-01T17:05:01Z"
+  },
+  {
+    "id": "cd25d2b6-4995-4263-830b-7057d3ab6f47",
+    "originalName": "knowledge-graphs-meet-large-language-models-a-re.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 8047616,
+    "storageKey": "private/files/cd25d2b6-4995-4263-830b-7057d3ab6f47.pdf",
+    "uploadedAt": "2026-03-15T09:18:01Z"
+  },
+  {
+    "id": "8d6d04e0-47a6-4c3c-bc65-4581cc581905",
+    "originalName": "multi-agent-cooperation-under-uncertainty-a-repl.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 7330816,
+    "storageKey": "private/files/8d6d04e0-47a6-4c3c-bc65-4581cc581905.pdf",
+    "uploadedAt": "2026-01-12T13:58:01Z"
+  },
+  {
+    "id": "31a83405-95fd-4321-a62b-60125792bcca",
+    "originalName": "causal-inference-in-machine-learning-pipelines-a.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 12656640,
+    "storageKey": "private/files/31a83405-95fd-4321-a62b-60125792bcca.pdf",
+    "uploadedAt": "2026-08-02T13:56:01Z"
+  },
+  {
+    "id": "3a25f5c8-00f8-40d6-a4b2-d4cc930c3725",
+    "originalName": "ai-alignment-challenges-and-perspectives-a-repli.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 6679552,
+    "storageKey": "private/files/3a25f5c8-00f8-40d6-a4b2-d4cc930c3725.pdf",
+    "uploadedAt": "2026-02-17T15:52:01Z"
+  },
+  {
+    "id": "76a338f6-a54a-49fd-a647-976fe10d19a7",
+    "originalName": "robustness-of-vision-language-models-a-replicati.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 18256896,
+    "storageKey": "private/files/76a338f6-a54a-49fd-a647-976fe10d19a7.pdf",
+    "uploadedAt": "2026-03-26T14:06:01Z"
+  },
+  {
+    "id": "8f9c7ab2-cc6f-449a-8697-5975447c5f26",
+    "originalName": "gradient-boosting-for-tabular-data-an-empirical-.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 4174848,
+    "storageKey": "private/files/8f9c7ab2-cc6f-449a-8697-5975447c5f26.pdf",
+    "uploadedAt": "2026-10-16T13:07:01Z"
+  },
+  {
+    "id": "73aaba4d-cda4-4f0b-81af-fc96039b618b",
+    "originalName": "bayesian-optimization-for-hyperparameter-search-.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 5519360,
+    "storageKey": "private/files/73aaba4d-cda4-4f0b-81af-fc96039b618b.pdf",
+    "uploadedAt": "2025-12-16T16:57:01Z"
+  },
+  {
+    "id": "dcba8e66-e7cb-4135-9841-813b15108689",
+    "originalName": "time-series-forecasting-with-deep-ensembles-a-re.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 7499776,
+    "storageKey": "private/files/dcba8e66-e7cb-4135-9841-813b15108689.pdf",
+    "uploadedAt": "2026-10-19T18:44:01Z"
+  },
+  {
+    "id": "8fa6d106-0ed7-4b32-a6f0-da632e3a029d",
+    "originalName": "curriculum-learning-strategies-for-nmt-a-replica.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 12689408,
+    "storageKey": "private/files/8fa6d106-0ed7-4b32-a6f0-da632e3a029d.pdf",
+    "uploadedAt": "2026-02-23T09:32:01Z"
+  },
+  {
+    "id": "cf71fda5-420f-42a3-9ef1-80d08a210294",
+    "originalName": "fairness-aware-classification-algorithms-a-repli.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 7924736,
+    "storageKey": "private/files/cf71fda5-420f-42a3-9ef1-80d08a210294.pdf",
+    "uploadedAt": "2026-01-31T12:11:01Z"
+  },
+  {
+    "id": "413e9280-26ab-4784-b78d-f3e5891f896d",
+    "originalName": "low-resource-machine-translation-for-kurdish-a-r.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3889152,
+    "storageKey": "private/files/413e9280-26ab-4784-b78d-f3e5891f896d.pdf",
+    "uploadedAt": "2025-11-10T13:04:01Z"
+  },
+  {
+    "id": "a4e245b3-6939-44f3-b23d-4aee4ca81447",
+    "originalName": "question-answering-over-scientific-papers-a-repl.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3741696,
+    "storageKey": "private/files/a4e245b3-6939-44f3-b23d-4aee4ca81447.pdf",
+    "uploadedAt": "2026-03-11T12:49:01Z"
+  },
+  {
+    "id": "57e173ec-3b62-474e-90a3-2c46c07744c3",
+    "originalName": "morphological-analysis-of-agglutinative-language.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 5427200,
+    "storageKey": "private/files/57e173ec-3b62-474e-90a3-2c46c07744c3.pdf",
+    "uploadedAt": "2026-10-28T07:39:01Z"
+  },
+  {
+    "id": "30f27fa1-8961-4302-ab5c-a48a639f06c4",
+    "originalName": "3d-human-pose-estimation-in-the-wild-a-replicati.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 8997888,
+    "storageKey": "private/files/30f27fa1-8961-4302-ab5c-a48a639f06c4.pdf",
+    "uploadedAt": "2026-07-14T13:22:01Z"
+  },
+  {
+    "id": "65fe5d4d-e6f2-494c-976c-4d568e6d0099",
+    "originalName": "neural-radiance-fields-for-cultural-heritage-a-r.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 12565504,
+    "storageKey": "private/files/65fe5d4d-e6f2-494c-976c-4d568e6d0099.pdf",
+    "uploadedAt": "2026-10-02T13:40:01Z"
+  },
+  {
+    "id": "9ff1e01b-c7e8-4fd2-84f4-4d0a33cef705",
+    "originalName": "multispectral-imaging-for-precision-agriculture-.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1247232,
+    "storageKey": "private/files/9ff1e01b-c7e8-4fd2-84f4-4d0a33cef705.pdf",
+    "uploadedAt": "2025-12-11T16:37:01Z"
+  },
+  {
+    "id": "282a48d1-b6d8-4005-99f2-e4351efe712e",
+    "originalName": "panoptic-segmentation-with-query-propagation-a-r.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 17751040,
+    "storageKey": "private/files/282a48d1-b6d8-4005-99f2-e4351efe712e.pdf",
+    "uploadedAt": "2026-01-02T17:02:01Z"
+  },
+  {
+    "id": "06c62c3c-b1b5-46a9-82ee-f48807682d6b",
+    "originalName": "side-channel-analysis-of-embedded-crypto-a-repli.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 15602688,
+    "storageKey": "private/files/06c62c3c-b1b5-46a9-82ee-f48807682d6b.pdf",
+    "uploadedAt": "2026-01-15T18:39:01Z"
+  },
+  {
+    "id": "558820f3-ac82-471a-b4a3-94cb71db749a",
+    "originalName": "phishing-url-detection-with-lexical-features-a-r.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 9222144,
+    "storageKey": "private/files/558820f3-ac82-471a-b4a3-94cb71db749a.pdf",
+    "uploadedAt": "2026-10-19T17:53:01Z"
+  },
+  {
+    "id": "ed810d24-6c24-4e82-b2b7-fafd6bc889d1",
+    "originalName": "secure-aggregation-for-federated-analytics-a-rep.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 18448384,
+    "storageKey": "private/files/ed810d24-6c24-4e82-b2b7-fafd6bc889d1.pdf",
+    "uploadedAt": "2026-02-03T14:22:01Z"
+  },
+  {
+    "id": "cbeab1e9-ceaa-49a4-bd0a-45bc0f0750d4",
+    "originalName": "attribute-based-encryption-for-cloud-storage-a-r.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14308352,
+    "storageKey": "private/files/cbeab1e9-ceaa-49a4-bd0a-45bc0f0750d4.pdf",
+    "uploadedAt": "2025-12-22T10:08:01Z"
+  },
+  {
+    "id": "c0367621-f84b-4d17-8fe6-ff4c16a29f6c",
+    "originalName": "layer-2-rollups-security-trade-offs-a-replicatio.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 15731712,
+    "storageKey": "private/files/c0367621-f84b-4d17-8fe6-ff4c16a29f6c.pdf",
+    "uploadedAt": "2025-12-07T14:30:01Z"
+  },
+  {
+    "id": "29b864a6-15d5-4a5c-a3d9-338a2c8c0bc5",
+    "originalName": "on-chain-governance-an-empirical-analysis-a-repl.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 350208,
+    "storageKey": "private/files/29b864a6-15d5-4a5c-a3d9-338a2c8c0bc5.pdf",
+    "uploadedAt": "2026-01-14T08:10:01Z"
+  },
+  {
+    "id": "8574bc55-e187-43de-8a5e-2ca4fe4b8caa",
+    "originalName": "verifiable-delay-functions-revisited-a-replicati.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 8806400,
+    "storageKey": "private/files/8574bc55-e187-43de-8a5e-2ca4fe4b8caa.pdf",
+    "uploadedAt": "2025-11-10T14:04:01Z"
+  },
+  {
+    "id": "31b6f30e-a153-4bc9-86ff-638852c1abdf",
+    "originalName": "decentralized-identity-with-w3c-did-a-replicatio.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 13201408,
+    "storageKey": "private/files/31b6f30e-a153-4bc9-86ff-638852c1abdf.pdf",
+    "uploadedAt": "2026-04-16T13:39:01Z"
+  },
+  {
+    "id": "e29d22a6-e731-4a71-bd6d-243ae3a8793a",
+    "originalName": "protein-structure-prediction-beyond-alphafold-a-.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16344064,
+    "storageKey": "private/files/e29d22a6-e731-4a71-bd6d-243ae3a8793a.pdf",
+    "uploadedAt": "2026-07-30T17:22:01Z"
+  },
+  {
+    "id": "60bd72c6-9ae6-4ffd-970f-e93dd603e72b",
+    "originalName": "metagenomic-binning-in-low-coverage-samples-a-re.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 13704192,
+    "storageKey": "private/files/60bd72c6-9ae6-4ffd-970f-e93dd603e72b.pdf",
+    "uploadedAt": "2026-12-05T19:02:01Z"
+  },
+  {
+    "id": "28baa7f1-c402-4800-9605-a71fbb184ffa",
+    "originalName": "phylogenetic-inference-at-pandemic-scale-a-repli.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 11852800,
+    "storageKey": "private/files/28baa7f1-c402-4800-9605-a71fbb184ffa.pdf",
+    "uploadedAt": "2026-09-08T11:29:01Z"
+  },
+  {
+    "id": "6d5288c5-3b47-4cb3-bf34-0ab7713202df",
+    "originalName": "antimicrobial-peptide-design-with-lms-a-replicat.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1967104,
+    "storageKey": "private/files/6d5288c5-3b47-4cb3-bf34-0ab7713202df.pdf",
+    "uploadedAt": "2026-09-16T14:21:01Z"
+  },
+  {
+    "id": "a103a947-e3af-4ef6-a4e4-bd01a1a3b12f",
+    "originalName": "dark-patterns-in-mobile-apps-a-taxonomy-a-replic.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 12865536,
+    "storageKey": "private/files/a103a947-e3af-4ef6-a4e4-bd01a1a3b12f.pdf",
+    "uploadedAt": "2026-12-04T12:20:01Z"
+  },
+  {
+    "id": "9096bb8d-9c78-4027-9408-6d8bfac9a161",
+    "originalName": "trust-calibration-in-human-ai-teaming-a-replicat.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 4604928,
+    "storageKey": "private/files/9096bb8d-9c78-4027-9408-6d8bfac9a161.pdf",
+    "uploadedAt": "2026-06-11T11:26:01Z"
+  },
+  {
+    "id": "2e405ea7-b044-461c-ab92-57728b20296a",
+    "originalName": "microservice-smells-detection-and-refactoring-a-.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 6093824,
+    "storageKey": "private/files/2e405ea7-b044-461c-ab92-57728b20296a.pdf",
+    "uploadedAt": "2026-07-02T10:45:01Z"
+  },
+  {
+    "id": "d8746f01-4222-40ad-aa28-044e9dd58ba3",
+    "originalName": "automated-code-review-with-large-language-models.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 6420480,
+    "storageKey": "private/files/d8746f01-4222-40ad-aa28-044e9dd58ba3.pdf",
+    "uploadedAt": "2026-11-05T08:14:01Z"
+  },
+  {
+    "id": "a0342872-45a6-4aaa-8b69-ed285d1fd9d7",
+    "originalName": "empirical-study-of-devops-adoption-in-smes-a-rep.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 264192,
+    "storageKey": "private/files/a0342872-45a6-4aaa-8b69-ed285d1fd9d7.pdf",
+    "uploadedAt": "2026-06-18T16:55:01Z"
+  },
+  {
+    "id": "9ec27f35-8950-4ed6-871e-1140af28ee1f",
+    "originalName": "green-software-engineering-energy-aware-refactor.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1920000,
+    "storageKey": "private/files/9ec27f35-8950-4ed6-871e-1140af28ee1f.pdf",
+    "uploadedAt": "2026-03-19T18:47:01Z"
+  },
+  {
+    "id": "44914437-6028-42c6-a6bc-20b5f845aa41",
+    "originalName": "consensus-under-byzantine-network-partitions-a-r.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14189568,
+    "storageKey": "private/files/44914437-6028-42c6-a6bc-20b5f845aa41.pdf",
+    "uploadedAt": "2026-04-21T14:48:01Z"
+  },
+  {
+    "id": "a7b0e536-a4c7-412a-a66f-557ab2f69278",
+    "originalName": "grpc-vs-rest-for-microservice-communication-a-re.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2077696,
+    "storageKey": "private/files/a7b0e536-a4c7-412a-a66f-557ab2f69278.pdf",
+    "uploadedAt": "2026-11-19T11:14:01Z"
+  },
+  {
+    "id": "79a3c0d0-5275-49db-abec-a20f2a96ead9",
+    "originalName": "5g-network-slicing-isolation-guarantees-a-replic.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16909312,
+    "storageKey": "private/files/79a3c0d0-5275-49db-abec-a20f2a96ead9.pdf",
+    "uploadedAt": "2026-01-01T12:13:01Z"
+  },
+  {
+    "id": "367c142f-ef0f-4c9f-8ad7-a1ed806a0b4f",
+    "originalName": "cost-aware-autoscaling-policies-a-replication-an.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2232320,
+    "storageKey": "private/files/367c142f-ef0f-4c9f-8ad7-a1ed806a0b4f.pdf",
+    "uploadedAt": "2025-12-23T10:08:01Z"
+  },
+  {
+    "id": "4298d15e-a475-4ff2-aa35-4cf7bd129771",
+    "originalName": "lightweight-firmware-updates-for-iot-fleets-a-re.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 17565696,
+    "storageKey": "private/files/4298d15e-a475-4ff2-aa35-4cf7bd129771.pdf",
+    "uploadedAt": "2026-05-20T18:18:01Z"
+  },
+  {
+    "id": "79a5481a-4764-4119-b1da-970c9ed379c2",
+    "originalName": "proofs-60.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16520192,
+    "storageKey": "private/files/79a5481a-4764-4119-b1da-970c9ed379c2.pdf",
+    "uploadedAt": "2026-09-30T15:34:01Z"
+  },
+  {
+    "id": "0b6eb5ba-26d8-4f21-a18b-c64cd25d4130",
+    "originalName": "slides-95.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16229376,
+    "storageKey": "private/files/0b6eb5ba-26d8-4f21-a18b-c64cd25d4130.pdf",
+    "uploadedAt": "2026-11-14T14:07:01Z"
+  },
+  {
+    "id": "24a8c12e-adf4-47c9-84eb-f4d34e1f1fc5",
+    "originalName": "appendix-16.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 15219712,
+    "storageKey": "private/files/24a8c12e-adf4-47c9-84eb-f4d34e1f1fc5.pdf",
+    "uploadedAt": "2026-10-01T08:11:01Z"
+  },
+  {
+    "id": "97e62f84-7c5b-4a8e-9532-b7ec51bb9fac",
+    "originalName": "figures-42.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 12910592,
+    "storageKey": "private/files/97e62f84-7c5b-4a8e-9532-b7ec51bb9fac.pdf",
+    "uploadedAt": "2026-11-29T17:18:01Z"
+  },
+  {
+    "id": "8b71285f-3fdc-4f70-8d2d-de6e021561d0",
+    "originalName": "proofs-95.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14481408,
+    "storageKey": "private/files/8b71285f-3fdc-4f70-8d2d-de6e021561d0.pdf",
+    "uploadedAt": "2026-09-27T18:11:01Z"
+  },
+  {
+    "id": "1e5bcbfd-16c4-4e02-8a2d-262900130df8",
+    "originalName": "slides-86.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16826368,
+    "storageKey": "private/files/1e5bcbfd-16c4-4e02-8a2d-262900130df8.pdf",
+    "uploadedAt": "2026-10-10T17:21:01Z"
+  },
+  {
+    "id": "e166c3e1-1873-41a5-aa12-a6ba770ad400",
+    "originalName": "proofs-38.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1995776,
+    "storageKey": "private/files/e166c3e1-1873-41a5-aa12-a6ba770ad400.pdf",
+    "uploadedAt": "2026-11-18T08:53:01Z"
+  },
+  {
+    "id": "af5045cc-d759-4865-a57c-7053bb894594",
+    "originalName": "notes-scan-89.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 10039296,
+    "storageKey": "private/files/af5045cc-d759-4865-a57c-7053bb894594.pdf",
+    "uploadedAt": "2026-11-19T14:57:01Z"
+  },
+  {
+    "id": "94199641-4989-4c22-b563-0828b9c71f41",
+    "originalName": "notes-scan-70.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 13578240,
+    "storageKey": "private/files/94199641-4989-4c22-b563-0828b9c71f41.pdf",
+    "uploadedAt": "2026-10-01T12:21:01Z"
+  },
+  {
+    "id": "f716749b-c1ea-424b-9bfe-45a6d3fa4a7f",
+    "originalName": "proofs-48.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 505856,
+    "storageKey": "private/files/f716749b-c1ea-424b-9bfe-45a6d3fa4a7f.pdf",
+    "uploadedAt": "2026-11-22T15:01:01Z"
+  },
+  {
+    "id": "51c739a8-cc5f-42e5-8d0a-a1d1a5b83640",
+    "originalName": "figures-82.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 7984128,
+    "storageKey": "private/files/51c739a8-cc5f-42e5-8d0a-a1d1a5b83640.pdf",
+    "uploadedAt": "2026-11-05T09:39:01Z"
+  },
+  {
+    "id": "5526bb69-c3dd-4a21-ae9c-ad83d333cf9e",
+    "originalName": "notes-scan-54.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 17796096,
+    "storageKey": "private/files/5526bb69-c3dd-4a21-ae9c-ad83d333cf9e.pdf",
+    "uploadedAt": "2026-11-20T08:24:01Z"
+  },
+  {
+    "id": "22109741-99b2-4cad-9f56-d3645d58fba3",
+    "originalName": "figures-38.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 17712128,
+    "storageKey": "private/files/22109741-99b2-4cad-9f56-d3645d58fba3.pdf",
+    "uploadedAt": "2026-09-22T16:00:01Z"
+  },
+  {
+    "id": "bcb7a63c-fd9c-45c6-8ecf-24b88ba11d2a",
+    "originalName": "notes-scan-95.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 18711552,
+    "storageKey": "private/files/bcb7a63c-fd9c-45c6-8ecf-24b88ba11d2a.pdf",
+    "uploadedAt": "2026-10-29T16:23:01Z"
+  },
+  {
+    "id": "6afb701f-ff6c-4274-8092-f989c786efea",
+    "originalName": "proofs-96.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 5960704,
+    "storageKey": "private/files/6afb701f-ff6c-4274-8092-f989c786efea.pdf",
+    "uploadedAt": "2026-11-30T17:09:01Z"
+  },
+  {
+    "id": "96eab298-dccf-4928-8af4-ee5adf31f20e",
+    "originalName": "appendix-58.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 18850816,
+    "storageKey": "private/files/96eab298-dccf-4928-8af4-ee5adf31f20e.pdf",
+    "uploadedAt": "2026-10-25T08:01:01Z"
+  },
+  {
+    "id": "994d4fe5-b4f4-475d-add8-23bc3801dd63",
+    "originalName": "notes-scan-28.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 10791936,
+    "storageKey": "private/files/994d4fe5-b4f4-475d-add8-23bc3801dd63.pdf",
+    "uploadedAt": "2026-11-03T14:17:01Z"
+  },
+  {
+    "id": "770480be-c0ad-4360-ade3-7973753d4397",
+    "originalName": "appendix-57.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 5214208,
+    "storageKey": "private/files/770480be-c0ad-4360-ade3-7973753d4397.pdf",
+    "uploadedAt": "2026-09-23T10:02:01Z"
+  },
+  {
+    "id": "72fae498-bf91-4fd8-9237-548623048954",
+    "originalName": "proofs-26.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2055168,
+    "storageKey": "private/files/72fae498-bf91-4fd8-9237-548623048954.pdf",
+    "uploadedAt": "2026-10-23T19:44:01Z"
+  },
+  {
+    "id": "e6bc5b11-c610-4a32-b49b-e363175466f4",
+    "originalName": "proofs-39.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 18570240,
+    "storageKey": "private/files/e6bc5b11-c610-4a32-b49b-e363175466f4.pdf",
+    "uploadedAt": "2026-09-23T16:53:01Z"
+  },
+  {
+    "id": "1e7f331a-6fbc-4cce-b7c4-6c41fa2cea92",
+    "originalName": "figures-50.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14570496,
+    "storageKey": "private/files/1e7f331a-6fbc-4cce-b7c4-6c41fa2cea92.pdf",
+    "uploadedAt": "2026-11-23T09:25:01Z"
+  },
+  {
+    "id": "3be3d33c-7426-4e8b-98de-4b75880ce59d",
+    "originalName": "figures-88.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3903488,
+    "storageKey": "private/files/3be3d33c-7426-4e8b-98de-4b75880ce59d.pdf",
+    "uploadedAt": "2026-09-29T09:19:01Z"
+  },
+  {
+    "id": "20018301-9d4c-4352-a159-5d80a9ad0b90",
+    "originalName": "notes-scan-88.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 15093760,
+    "storageKey": "private/files/20018301-9d4c-4352-a159-5d80a9ad0b90.pdf",
+    "uploadedAt": "2026-11-27T08:03:01Z"
+  },
+  {
+    "id": "69c78cb6-6b6e-4745-a50d-bcb440910758",
+    "originalName": "appendix-98.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 8622080,
+    "storageKey": "private/files/69c78cb6-6b6e-4745-a50d-bcb440910758.pdf",
+    "uploadedAt": "2026-09-22T17:12:01Z"
+  },
+  {
+    "id": "0dee7586-057d-4eae-955c-403c91f6327e",
+    "originalName": "slides-90.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3351552,
+    "storageKey": "private/files/0dee7586-057d-4eae-955c-403c91f6327e.pdf",
+    "uploadedAt": "2026-10-25T18:55:01Z"
+  },
+  {
+    "id": "cac18ec3-a5e6-41ff-8373-2da0de62e5b7",
+    "originalName": "appendix-10.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16786432,
+    "storageKey": "private/files/cac18ec3-a5e6-41ff-8373-2da0de62e5b7.pdf",
+    "uploadedAt": "2026-10-03T11:22:01Z"
+  },
+  {
+    "id": "8c49e64e-ba8e-4a08-869d-19fad14fe4ee",
+    "originalName": "figures-17.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 13332480,
+    "storageKey": "private/files/8c49e64e-ba8e-4a08-869d-19fad14fe4ee.pdf",
+    "uploadedAt": "2026-09-22T10:37:01Z"
+  },
+  {
+    "id": "db19e25f-5d7e-4168-b23c-7a2d51e35201",
+    "originalName": "slides-68.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 8514560,
+    "storageKey": "private/files/db19e25f-5d7e-4168-b23c-7a2d51e35201.pdf",
+    "uploadedAt": "2026-11-30T07:20:01Z"
+  },
+  {
+    "id": "48c6e412-1f38-4e18-afb1-99bbe0cc4ae1",
+    "originalName": "figures-74.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 8568832,
+    "storageKey": "private/files/48c6e412-1f38-4e18-afb1-99bbe0cc4ae1.pdf",
+    "uploadedAt": "2026-11-10T19:52:01Z"
+  },
+  {
+    "id": "f16bf63c-5c85-4596-840b-be15a3b33890",
+    "originalName": "appendix-76.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1189888,
+    "storageKey": "private/files/f16bf63c-5c85-4596-840b-be15a3b33890.pdf",
+    "uploadedAt": "2026-11-13T16:17:01Z"
+  },
+  {
+    "id": "e4199542-c7f4-44fe-8b8a-64b11763eb1f",
+    "originalName": "proofs-32.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 12106752,
+    "storageKey": "private/files/e4199542-c7f4-44fe-8b8a-64b11763eb1f.pdf",
+    "uploadedAt": "2026-12-09T17:39:01Z"
+  },
+  {
+    "id": "39cea0c2-a09f-444c-8938-8e891af0ef48",
+    "originalName": "figures-10.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16564224,
+    "storageKey": "private/files/39cea0c2-a09f-444c-8938-8e891af0ef48.pdf",
+    "uploadedAt": "2026-11-29T11:57:01Z"
+  },
+  {
+    "id": "222f3515-ec5c-48cf-a63f-05b654b47d51",
+    "originalName": "proofs-40.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 17699840,
+    "storageKey": "private/files/222f3515-ec5c-48cf-a63f-05b654b47d51.pdf",
+    "uploadedAt": "2026-12-06T19:00:01Z"
+  },
+  {
+    "id": "092e6d17-efe1-4911-b3f9-ed444b587dbb",
+    "originalName": "slides-29.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 17304576,
+    "storageKey": "private/files/092e6d17-efe1-4911-b3f9-ed444b587dbb.pdf",
+    "uploadedAt": "2026-10-02T17:39:01Z"
+  },
+  {
+    "id": "a5b60c44-4a43-44fa-9ff0-5ada93bbfedd",
+    "originalName": "appendix-70.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14048256,
+    "storageKey": "private/files/a5b60c44-4a43-44fa-9ff0-5ada93bbfedd.pdf",
+    "uploadedAt": "2026-11-21T17:11:01Z"
+  },
+  {
+    "id": "b0bea4c2-567b-481d-8a86-d834ef6215da",
+    "originalName": "notes-scan-50.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 18676736,
+    "storageKey": "private/files/b0bea4c2-567b-481d-8a86-d834ef6215da.pdf",
+    "uploadedAt": "2026-12-09T08:09:01Z"
+  },
+  {
+    "id": "663ca2cd-8638-4976-a404-e87a76ee7140",
+    "originalName": "notes-scan-72.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 6344704,
+    "storageKey": "private/files/663ca2cd-8638-4976-a404-e87a76ee7140.pdf",
+    "uploadedAt": "2026-10-23T11:00:01Z"
+  },
+  {
+    "id": "e1c0adcd-6cfc-47b0-b03c-454b75d788a3",
+    "originalName": "notes-scan-28.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 14970880,
+    "storageKey": "private/files/e1c0adcd-6cfc-47b0-b03c-454b75d788a3.pdf",
+    "uploadedAt": "2026-11-28T12:29:01Z"
+  },
+  {
+    "id": "93a70f02-b4ff-4ec0-abf2-35c98fa511eb",
+    "originalName": "appendix-92.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 7721984,
+    "storageKey": "private/files/93a70f02-b4ff-4ec0-abf2-35c98fa511eb.pdf",
+    "uploadedAt": "2026-11-07T14:01:01Z"
+  },
+  {
+    "id": "eaf0b3a9-ba02-45b6-b16f-c9dd93b0942d",
+    "originalName": "notes-scan-70.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 4328448,
+    "storageKey": "private/files/eaf0b3a9-ba02-45b6-b16f-c9dd93b0942d.pdf",
+    "uploadedAt": "2026-12-02T16:25:01Z"
+  },
+  {
+    "id": "9e2add41-75dc-4311-b8ff-3054bae7f9aa",
+    "originalName": "appendix-98.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 10587136,
+    "storageKey": "private/files/9e2add41-75dc-4311-b8ff-3054bae7f9aa.pdf",
+    "uploadedAt": "2026-10-20T17:06:01Z"
+  },
+  {
+    "id": "9eddb36a-8731-4cd9-aa86-77df9277095a",
+    "originalName": "slides-67.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 15571968,
+    "storageKey": "private/files/9eddb36a-8731-4cd9-aa86-77df9277095a.pdf",
+    "uploadedAt": "2026-12-06T17:06:01Z"
+  },
+  {
+    "id": "e8fa0f3a-555f-4521-a906-3a1b52b0d439",
+    "originalName": "proofs-95.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 9887744,
+    "storageKey": "private/files/e8fa0f3a-555f-4521-a906-3a1b52b0d439.pdf",
+    "uploadedAt": "2026-10-23T15:14:01Z"
+  },
+  {
+    "id": "1af875ec-43ad-4629-b713-5fb1869f0327",
+    "originalName": "figures-91.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1031168,
+    "storageKey": "private/files/1af875ec-43ad-4629-b713-5fb1869f0327.pdf",
+    "uploadedAt": "2026-12-07T07:44:01Z"
+  },
+  {
+    "id": "9b0311c9-a9d0-4fbd-bcbe-54402420282d",
+    "originalName": "proofs-14.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 15008768,
+    "storageKey": "private/files/9b0311c9-a9d0-4fbd-bcbe-54402420282d.pdf",
+    "uploadedAt": "2026-10-23T14:26:01Z"
+  },
+  {
+    "id": "606c32e4-d81c-4ea3-b0ce-70b389423b15",
+    "originalName": "notes-scan-29.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 5186560,
+    "storageKey": "private/files/606c32e4-d81c-4ea3-b0ce-70b389423b15.pdf",
+    "uploadedAt": "2026-11-14T19:25:01Z"
+  },
+  {
+    "id": "ab24267c-35d2-4670-af82-12250aa7a7a1",
+    "originalName": "appendix-72.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3525632,
+    "storageKey": "private/files/ab24267c-35d2-4670-af82-12250aa7a7a1.pdf",
+    "uploadedAt": "2026-10-22T10:40:01Z"
+  },
+  {
+    "id": "8b7a00fa-bfaa-45bf-9117-74e6c4222afe",
+    "originalName": "proofs-79.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 18265088,
+    "storageKey": "private/files/8b7a00fa-bfaa-45bf-9117-74e6c4222afe.pdf",
+    "uploadedAt": "2026-12-07T14:48:01Z"
+  },
+  {
+    "id": "f151c00f-b0a0-4e12-af7c-3d99b450cf7c",
+    "originalName": "proofs-91.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 3772416,
+    "storageKey": "private/files/f151c00f-b0a0-4e12-af7c-3d99b450cf7c.pdf",
+    "uploadedAt": "2026-11-26T16:20:01Z"
+  },
+  {
+    "id": "a4d5be3f-c671-4ad8-94ec-ba8cec00d930",
+    "originalName": "appendix-88.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 16599040,
+    "storageKey": "private/files/a4d5be3f-c671-4ad8-94ec-ba8cec00d930.pdf",
+    "uploadedAt": "2026-09-28T16:36:01Z"
+  },
+  {
+    "id": "d79cea9c-a6d8-44af-b10b-e0b64014282f",
+    "originalName": "notes-scan-58.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 13522944,
+    "storageKey": "private/files/d79cea9c-a6d8-44af-b10b-e0b64014282f.pdf",
+    "uploadedAt": "2026-10-15T17:04:01Z"
+  },
+  {
+    "id": "7c43a391-dd9b-499b-98af-801c798e622a",
+    "originalName": "figures-68.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 11817984,
+    "storageKey": "private/files/7c43a391-dd9b-499b-98af-801c798e622a.pdf",
+    "uploadedAt": "2026-11-20T07:29:01Z"
+  },
+  {
+    "id": "8772db21-e0e3-475a-9900-2862adb806f6",
+    "originalName": "summary-attachment-1.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 11778048,
+    "storageKey": "private/files/8772db21-e0e3-475a-9900-2862adb806f6.pdf",
+    "uploadedAt": "2026-11-28T19:31:01Z"
+  }
+]

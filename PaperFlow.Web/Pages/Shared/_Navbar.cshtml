@@ -1,0 +1,25 @@
+<header class="pf-nav" hidden>
+    <button class="pf-icon-btn pf-sidebar-toggle" id="pf-side-toggle" aria-label="منو" data-icon="menu" data-size="19"></button>
+    <a class="pf-brand" asp-page="/Dashboard">
+        <span class="pf-brand-logo" data-icon="layers" data-size="20"></span>
+        <span>Paper<b>Flow</b></span>
+    </a>
+    <span class="pf-nav-date d-none d-md-flex" data-icon="calendar" id="pf-date"></span>
+    <div class="pf-nav-spacer"></div>
+    <button class="pf-icon-btn" id="pf-theme-toggle"></button>
+    <div class="dropdown">
+        <button class="pf-user-chip" data-bs-toggle="dropdown" aria-expanded="false">
+            <span class="d-none d-sm-block text-start">
+                <span class="d-block fw-bold" style="font-size:.82rem" id="pf-name"></span>
+                <span class="d-block text-muted-2" style="font-size:.7rem" id="pf-role"></span>
+            </span>
+            <span data-icon="chevL" data-size="14" class="text-muted-2"></span>
+        </button>
+        <ul class="dropdown-menu dropdown-menu-start mt-2">
+            <li><a class="dropdown-item" asp-page="/Profile/Index" data-icon="user"> پروفایل من</a></li>
+            <li data-admin-only hidden><a class="dropdown-item" asp-page="/Admin/Index" data-icon="shield"> پنل مدیریت</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><button class="dropdown-item text-danger" id="pf-logout" data-icon="logout"> خروج از حساب</button></li>
+        </ul>
+    </div>
+</header>

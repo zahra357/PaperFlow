@@ -1,0 +1,34 @@
+@{
+    var current = ViewData["PageId"] as string;
+    var menu = new (string Id, string Page, string Label, string Icon, string Start, string End, string Badge)[]
+    {
+        ("dashboard", "/Dashboard", "داشبورد", "home", "#6366f1", "#8b5cf6", ""),
+        ("articles", "/Articles/Index", "جست‌وجوی مقالات", "search", "#0ea5e9", "#06b6d4", ""),
+        ("my-articles", "/Articles/Mine", "مقالات من", "file", "#8b5cf6", "#d946ef", ""),
+        ("my-library", "/Library/Index", "کتابخانه من", "book", "#22c55e", "#14b8a6", "lib"),
+        ("study-space", "/Study/Index", "فضای مطالعه", "note", "#f59e0b", "#f97316", ""),
+        ("shared", "/SharedArticles/Index", "اشتراکی با من", "share", "#ec4899", "#f43f5e", "shared"),
+        ("archive", "/Archive/Index", "آرشیو شخصی", "archive", "#14b8a6", "#0ea5e9", "archive"),
+        ("profile", "/Profile/Index", "پروفایل", "user", "#f97316", "#f59e0b", ""),
+        ("admin", "/Admin/Index", "پنل مدیریت", "shield", "#ef4444", "#f97316", "")
+    };
+}
+<aside id="pf-sidebar" class="pf-sidebar" hidden>
+    <div class="pf-side-label">منوی اصلی</div>
+    @foreach (var item in menu)
+    {
+        var active = item.Id == current;
+        <a class="pf-side-link @(active ? "active" : "")" asp-page="@item.Page"
+           aria-current="@(active ? "page" : null)" data-menu="@item.Id"
+           style="--si-c1:@item.Start;--si-c2:@item.End">
+            <span class="si" data-icon="@item.Icon" data-size="17" style="color:@(active ? "inherit" : item.Start)"></span>
+            <span>@item.Label</span>
+            @if (item.Badge.Length > 0)
+            {
+                <span class="badge rounded-pill @(active ? "" : "text-bg-secondary")"
+                      style="background:rgba(255,255,255,.25)" data-count-for="@item.Badge" hidden></span>
+            }
+        </a>
+    }
+</aside>
+<div class="pf-sidebar-backdrop"></div>

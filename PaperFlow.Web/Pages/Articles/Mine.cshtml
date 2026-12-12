@@ -1,0 +1,20 @@
+@page
+@{
+    ViewData["PageId"] = "my-articles";
+    ViewData["Title"] = "مقالات من";
+}
+
+<main class="pf-main">
+    <div class="pf-content" id="content"></div>
+</main>
+
+<partial name="_ArticleForm" />
+
+@section Services {
+    <script src="~/js/services/article-pdf.js" asp-append-version="true"></script>
+}
+
+@section Scripts {
+    <script src="~/js/components/article-form.js" asp-append-version="true"></script>
+    <script src="~/js/pages/my-articles.js" asp-append-version="true"></script>
+}

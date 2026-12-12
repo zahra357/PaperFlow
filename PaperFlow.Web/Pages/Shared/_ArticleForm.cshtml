@@ -1,0 +1,56 @@
+<template id="article-template">
+    <form id="article-form" novalidate>
+        <div class="mb-3">
+            <label for="article-title" class="form-label">عنوان مقاله <span class="text-danger">*</span></label>
+            <input id="article-title" class="form-control" name="title" required>
+        </div>
+        <div class="mb-3">
+            <label for="article-authors" class="form-label">نویسندگان (با ویرگول جدا کنید) <span class="text-danger">*</span></label>
+            <input id="article-authors" class="form-control" name="authors" placeholder="مثال: Ali Ahmadi, Sara Karimi" required>
+        </div>
+        <div class="row g-2">
+            <div class="col-md-6 mb-3">
+                <label for="article-category" class="form-label">دسته‌بندی <span class="text-danger">*</span></label>
+                <select id="article-category" class="form-select" name="categoryId" required></select>
+            </div>
+            <div class="col-md-3 col-6 mb-3">
+                <label for="article-year" class="form-label">سال انتشار (میلادی) <span class="text-danger">*</span></label>
+                <input id="article-year" class="form-control" name="publicationYear" type="number" min="1900" required>
+            </div>
+            <div class="col-md-3 col-6 mb-3">
+                <label for="article-source" class="form-label">نوع منبع <span class="text-danger">*</span></label>
+                <select id="article-source" class="form-select" name="sourceType" required></select>
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="article-doi" class="form-label">DOI <span class="text-danger">*</span></label>
+            <input id="article-doi" class="form-control ltr" name="doi" required placeholder="10.1000/xyz123 یا https://doi.org/…">
+            <div class="form-text">پیشوند doi.org حذف و حروف یکسان‌سازی می‌شود. DOI تکراری برای مقالات فعال شما رد می‌شود.</div>
+        </div>
+        <div class="mb-3">
+            <label for="article-url" class="form-label">لینک منبع (HTTP/HTTPS)</label>
+            <input id="article-url" class="form-control ltr" name="sourceUrl" placeholder="https://…">
+            <div class="form-text">حداقل یکی از «فایل PDF» یا «لینک منبع» الزامی است.</div>
+        </div>
+        <div class="mb-3" data-file-new>
+            <label for="article-file" class="form-label">فایل PDF (اختیاری)</label>
+            <input id="article-file" class="form-control" name="pdf" type="file" accept="application/pdf,.pdf">
+            <div class="form-text">فقط PDF، حداکثر ۲۰ مگابایت. فایل در همین مرورگر ذخیره می‌شود.</div>
+        </div>
+        <div class="mb-3" data-file-existing hidden>
+            <div class="form-label">فایل PDF</div>
+            <div class="form-control d-flex align-items-center gap-2">
+                <span class="ltr small-2"></span>
+                <small class="form-text mb-0 ms-auto">جایگزینی PDF پشتیبانی نمی‌شود</small>
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="article-tags" class="form-label">کلیدواژه‌ها (با ویرگول جدا کنید)</label>
+            <input id="article-tags" class="form-control" name="keywords">
+        </div>
+        <div class="mb-2">
+            <label for="article-abstract" class="form-label">چکیده <span class="text-danger">*</span></label>
+            <textarea id="article-abstract" class="form-control" name="abstract" rows="4" required></textarea>
+        </div>
+    </form>
+</template>

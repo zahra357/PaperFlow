@@ -1,0 +1,18 @@
+@page
+@{
+    ViewData["PageId"] = "admin";
+    ViewData["Title"] = "پنل مدیریت";
+}
+
+<main class="pf-main">
+    <div class="pf-content" id="content"></div>
+</main>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/admin.css" asp-append-version="true">
+}
+
+@section Scripts {
+    <script src="~/js/components/admin-reports.js" asp-append-version="true"></script>
+    <script src="~/js/pages/admin.js" asp-append-version="true"></script>
+}

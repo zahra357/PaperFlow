@@ -1,0 +1,36 @@
+@{
+    var pageId = ViewData["PageId"] as string;
+    var isPublic = pageId == "auth";
+}
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <base href="@Url.Content("~/")">
+    <title>@ViewData["Title"] | PaperFlow</title>
+    <link rel="icon" href="~/assets/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="~/vendor/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true">
+    <script src="~/js/core/theme.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+<body data-page="@pageId" data-public="@(isPublic ? "1" : "0")">
+    @if (!isPublic)
+    {
+        <partial name="_Navbar" />
+        <partial name="_Sidebar" />
+    }
+    @RenderBody()
+    <script src="~/vendor/bootstrap.bundle.min.js"></script>
+    <script src="~/js/core/jalali.js" asp-append-version="true"></script>
+    <script src="~/js/data/repository.js" asp-append-version="true"></script>
+    <script src="~/js/domain/reports.js" asp-append-version="true"></script>
+    <script src="~/js/domain/store.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Services", required: false)
+    <script src="~/js/components/charts.js" asp-append-version="true"></script>
+    <script src="~/js/services/profile-photo.js" asp-append-version="true"></script>
+    <script src="~/js/components/ui.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: true)
+</body>
+</html>

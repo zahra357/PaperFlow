@@ -1,0 +1,22 @@
+@page
+@{
+    ViewData["PageId"] = "study-space";
+    ViewData["Title"] = "فضای مطالعه";
+}
+
+<main class="pf-main">
+    <div class="pf-content" id="content"></div>
+</main>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/study-space.css" asp-append-version="true">
+}
+
+@section Services {
+    <script src="~/js/services/article-pdf.js" asp-append-version="true"></script>
+}
+
+@section Scripts {
+    <script src="~/js/components/study-reader.js" asp-append-version="true"></script>
+    <script src="~/js/pages/study-space.js" asp-append-version="true"></script>
+}

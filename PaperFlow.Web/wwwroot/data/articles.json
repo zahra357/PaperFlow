@@ -1,0 +1,4212 @@
+[
+  {
+    "id": "7001d3ba-e37a-4674-9275-64de0057bcc8",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Transformer Architectures for Scientific Discovery",
+    "authors": [
+      "Hossein Hosseini",
+      "Amir Mousavi",
+      "Elham Hosseini",
+      "Ali Fallah"
+    ],
+    "abstract": "چالش اصلی در هوش مصنوعی، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر معماری‌های ترنسفورمر برای کشف علمی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.6457/transformer-architecture.2021.183",
+    "keywords": [
+      "استدلال",
+      "یادگیری عمیق"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.6457/transformer-architecture.2021.183",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-12-09T15:49:01Z",
+    "updatedAt": "2026-12-10T11:25:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "5e872ad6-9f48-471b-9ec2-3f735f01d8a7",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "هوش مصنوعی توضیح‌پذیر در پشتیبانی تصمیم بالینی",
+    "authors": [
+      "شیما توکلی",
+      "علی توکلی"
+    ],
+    "abstract": "در این پژوهش، هوش مصنوعی توضیح‌پذیر در پشتیبانی تصمیم بالینی با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ هوش مصنوعی طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.5231/explainable-ai-in-clinic.2018.180",
+    "keywords": [
+      "استدلال",
+      "یادگیری عمیق"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.5231/explainable-ai-in-clinic.2018.180",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-11-29T13:05:01Z",
+    "updatedAt": "2026-11-29T13:05:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "93b2632a-33e8-4329-98bb-96d1ce4f830a",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Neuro-Symbolic Reasoning: A Survey",
+    "authors": [
+      "Elham Rezaei",
+      "Nazanin Fallah",
+      "Mohammad Amiri"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای استدلال عصبی-نمادین: یک مرور جامع است. با تحلیل نیازمندی‌های واقعی حوزهٔ هوش مصنوعی، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.9868/neuro-symbolic-reasoning.2020.960",
+    "keywords": [
+      "مدل زبانی",
+      "یادگیری عمیق"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.9868/neuro-symbolic-reasoning.2020.960",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-12-03T17:18:01Z",
+    "updatedAt": "2026-12-06T14:03:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "977be838-bf55-4462-bb7b-a297c22257d8",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Reinforcement Learning for Autonomous Navigation",
+    "authors": [
+      "Saman Nouri",
+      "Fatemeh Ghasemi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ یادگیری تقویتی برای ناوبری خودکار در بستر هوش مصنوعی می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.2471/reinforcement-learning-f.2019.799",
+    "keywords": [
+      "یادگیری عمیق",
+      "AI"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Thesis",
+    "sourceUrl": "https://doi.org/10.2471/reinforcement-learning-f.2019.799",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-12-05T14:49:01Z",
+    "updatedAt": "2026-12-05T14:49:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "8f8f3d8d-6df7-4e60-80ec-8ae1c39a55a1",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Knowledge Graphs meet Large Language Models",
+    "authors": [
+      "Saeed Hosseini",
+      "Mehdi Jafari",
+      "Yasaman Sadeghi"
+    ],
+    "abstract": "چالش اصلی در هوش مصنوعی، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر تلاقی گراف دانش و مدل‌های زبانی بزرگ، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.9750/knowledge-graphs-meet-la.2023.511",
+    "keywords": [
+      "LLM",
+      "مدل زبانی",
+      "AI"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.9750/knowledge-graphs-meet-la.2023.511",
+    "pdfFileId": "1ccd952f-0d88-4cc8-b838-d8283a60adce",
+    "isDeleted": false,
+    "createdAt": "2026-12-09T13:36:01Z",
+    "updatedAt": "2026-12-09T13:36:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "083fde68-9cd4-4768-bb90-d04a872ce25b",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Federated Learning with Differential Privacy",
+    "authors": [
+      "Negar Fallah",
+      "Hamed Rahimi",
+      "Yasaman Rostami"
+    ],
+    "abstract": "چالش اصلی در هوش مصنوعی، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر یادگیری فدرال با حریم خصوصی تفاضلی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.4547/learning-under-class-imb.2022.145",
+    "keywords": [
+      "یادگیری عمیق",
+      "مدل زبانی",
+      "هوش مصنوعی"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "96bd4b92-1243-4bde-9bd5-8e428bb15010",
+    "isDeleted": false,
+    "createdAt": "2026-12-05T15:02:01Z",
+    "updatedAt": "2026-12-05T15:02:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "2612b27b-e3d4-415e-baa4-91d453e2fb5f",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "همکاری چندعامله در شرایط عدم قطعیت",
+    "authors": [
+      "علی کریمی",
+      "علی توکلی",
+      "امیر رضایی",
+      "سعید قاسمی"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای همکاری چندعامله در شرایط عدم قطعیت است. با تحلیل نیازمندی‌های واقعی حوزهٔ هوش مصنوعی، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.8992/multi-agent-cooperation-.2020.144",
+    "keywords": [
+      "AI",
+      "مدل زبانی",
+      "استدلال"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "0cd082e9-c789-4543-ac94-d51c80c9f91e",
+    "isDeleted": false,
+    "createdAt": "2026-07-27T13:12:01Z",
+    "updatedAt": "2026-12-04T13:47:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "f52e2140-9cfc-4932-b3f6-6be5358deb7f",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "مروری بر تولید افزوده با بازیابی",
+    "authors": [
+      "بهنام رضایی"
+    ],
+    "abstract": "این مقاله به مسئلهٔ مروری بر تولید افزوده با بازیابی در بستر هوش مصنوعی می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.5677/a-survey-on-retrieval-au.2023.202",
+    "keywords": [
+      "مدل زبانی",
+      "AI",
+      "LLM"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.5677/a-survey-on-retrieval-au.2023.202",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-01-01T16:35:01Z",
+    "updatedAt": "2026-01-01T16:35:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "6e30a8d9-1c93-4c67-b252-17a5569a3760",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Causal Inference in Machine Learning Pipelines",
+    "authors": [
+      "Saeed Amiri",
+      "Arash Mohammadi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ استنتاج علّی در خطوط لولهٔ یادگیری ماشین در بستر هوش مصنوعی می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": null,
+    "keywords": [
+      "استدلال",
+      "هوش مصنوعی",
+      "AI"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://ieeexplore.ieee.org/document/9310550",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-01-13T09:07:01Z",
+    "updatedAt": "2026-01-13T09:07:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "2c914faf-92b1-43f2-8f40-94c50d3f7ebb",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Efficient Fine-Tuning of Foundation Models",
+    "authors": [
+      "Leila Karimi",
+      "Shima Ghasemi",
+      "Amir Maleki"
+    ],
+    "abstract": "این مقاله به مسئلهٔ تنظیم دقیق کم‌هزینهٔ مدل‌های پایه در بستر هوش مصنوعی می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.5589/efficient-fine-tuning-of.2021.675",
+    "keywords": [
+      "استدلال",
+      "AI"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.5589/efficient-fine-tuning-of.2021.675",
+    "pdfFileId": null,
+    "isDeleted": true,
+    "createdAt": "2025-11-29T19:47:01Z",
+    "updatedAt": "2026-11-14T10:35:01Z",
+    "deletedAt": "2026-12-04T17:31:01Z"
+  },
+  {
+    "id": "3b173d6f-9252-49d3-9724-a18ac48ec44a",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "AI Alignment: Challenges and Perspectives",
+    "authors": [
+      "Leila Hosseini"
+    ],
+    "abstract": "چالش اصلی در هوش مصنوعی، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر هم‌راستاسازی هوش مصنوعی: چالش‌ها و چشم‌اندازها، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.4561/ai-alignment-challenges-.2022.710",
+    "keywords": [
+      "یادگیری عمیق",
+      "هوش مصنوعی",
+      "استدلال"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Preprint",
+    "sourceUrl": null,
+    "pdfFileId": "df9eca5b-58bc-483c-bbde-b23dd0af0b2e",
+    "isDeleted": true,
+    "createdAt": "2026-08-21T11:32:01Z",
+    "updatedAt": "2026-08-21T11:32:01Z",
+    "deletedAt": "2026-11-25T18:29:01Z"
+  },
+  {
+    "id": "26076292-a83c-4854-82a1-d931d27261c5",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "شبکه‌های عصبی گرافی برای بازکاربرد دارو",
+    "authors": [
+      "حامد محمدی"
+    ],
+    "abstract": "چالش اصلی در هوش مصنوعی، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر شبکه‌های عصبی گرافی برای بازکاربرد دارو، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.2932/graph-neural-networks-fo.2021.282",
+    "keywords": [
+      "یادگیری عمیق",
+      "LLM",
+      "AI"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.2932/graph-neural-networks-fo.2021.282",
+    "pdfFileId": "1d98658e-be4b-4325-81e9-8d35b77d8080",
+    "isDeleted": false,
+    "createdAt": "2025-12-16T11:58:01Z",
+    "updatedAt": "2025-12-16T11:58:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "d598908f-5f16-4d3a-8819-257d0163568c",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Robustness of Vision-Language Models",
+    "authors": [
+      "Behnam Mohammadi",
+      "Negar Karimi",
+      "Hamed Rahimi",
+      "Amir Sharifi"
+    ],
+    "abstract": "در این پژوهش، استواری مدل‌های بینایی-زبانی با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ هوش مصنوعی طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.9194/robustness-of-vision-lan.2022.327",
+    "keywords": [
+      "مدل زبانی",
+      "یادگیری عمیق",
+      "استدلال"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "2136548b-f2e8-4aee-8438-6ca5484517c0",
+    "isDeleted": false,
+    "createdAt": "2026-01-25T19:51:01Z",
+    "updatedAt": "2026-01-25T19:51:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "1b6ee468-3e28-4d72-907b-e63a4cb07747",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Automated Theorem Proving with Neural Guidance",
+    "authors": [
+      "Fatemeh Fallah",
+      "Nima Mousavi",
+      "Maryam Ghasemi",
+      "Pouya Jafari"
+    ],
+    "abstract": "چالش اصلی در هوش مصنوعی، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر اثبات خودکار قضایا با هدایت عصبی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.3378/automated-theorem-provin.2024.988",
+    "keywords": [
+      "یادگیری عمیق",
+      "هوش مصنوعی",
+      "AI"
+    ],
+    "publicationYear": 2024,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.3378/automated-theorem-provin.2024.988",
+    "pdfFileId": "65caf933-3b77-4bf4-a7c7-4f1f66b6bc60",
+    "isDeleted": false,
+    "createdAt": "2026-11-19T08:47:01Z",
+    "updatedAt": "2026-11-19T08:47:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "3b0803d3-4b53-451d-bd79-22ff6dc55531",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Gradient Boosting for Tabular Data: An Empirical Study",
+    "authors": [
+      "Ali Kazemi"
+    ],
+    "abstract": "چالش اصلی در یادگیری ماشین، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر مطالعهٔ تجربی گرادیان بوستینگ روی داده‌های جدولی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "ML",
+      "دسته‌بندی",
+      "یادگیری ماشین"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Journal",
+    "sourceUrl": "https://dl.acm.org/doi/4846025",
+    "pdfFileId": null,
+    "isDeleted": true,
+    "createdAt": "2025-12-27T11:42:01Z",
+    "updatedAt": "2025-12-27T11:42:01Z",
+    "deletedAt": "2026-12-03T19:55:01Z"
+  },
+  {
+    "id": "d8f7f055-7b15-4a17-8879-d3eed532f2ed",
+    "ownerId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "پیش‌آموزش خودنظارتی تقابلی",
+    "authors": [
+      "پریسا احمدی",
+      "سارا رضایی"
+    ],
+    "abstract": "چالش اصلی در یادگیری ماشین، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر پیش‌آموزش خودنظارتی تقابلی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "یادگیری ماشین",
+      "دسته‌بندی",
+      "داده‌کاوی"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Conference",
+    "sourceUrl": "https://ieeexplore.ieee.org/document/5900272",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-07-05T12:20:01Z",
+    "updatedAt": "2026-10-01T11:47:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "24e6c076-3007-43ee-8483-434d59ecabfb",
+    "ownerId": "752ee51c-2090-48b1-817e-18d3f4746d64",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "بهینه‌سازی بیزی برای جست‌وجوی ابرپارامترها",
+    "authors": [
+      "آرش موسوی",
+      "رضا صادقی",
+      "هستی حسینی",
+      "یاسمن احمدی"
+    ],
+    "abstract": "در این پژوهش، بهینه‌سازی بیزی برای جست‌وجوی ابرپارامترها با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ یادگیری ماشین طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": null,
+    "keywords": [
+      "بهینه‌سازی",
+      "یادگیری ماشین"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "c1397792-101f-4ff8-ba21-d2bf5f90a204",
+    "isDeleted": false,
+    "createdAt": "2026-06-26T13:02:01Z",
+    "updatedAt": "2026-06-26T13:02:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "b7809ac2-4cd1-4da4-922a-5022778a0fc2",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Learning under Class Imbalance: A Benchmark",
+    "authors": [
+      "Pouya Karimi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ یادگیری در عدم توازن کلاس‌ها: یک محک در بستر یادگیری ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.4547/learning-under-class-imb.2022.145",
+    "keywords": [
+      "داده‌کاوی",
+      "بهینه‌سازی"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.4547/learning-under-class-imb.2022.145",
+    "pdfFileId": "73e2ad18-78b8-4331-bbd2-04f9e5e1a999",
+    "isDeleted": false,
+    "createdAt": "2026-06-19T19:25:01Z",
+    "updatedAt": "2026-06-19T19:25:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "fd781209-a9f2-49d8-8580-4ad0d63137e5",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Time-Series Forecasting with Deep Ensembles",
+    "authors": [
+      "Fatemeh Ahmadi",
+      "Hamed Maleki",
+      "Elham Sadeghi",
+      "Ghazal Mohammadi"
+    ],
+    "abstract": "چالش اصلی در یادگیری ماشین، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر پیش‌بینی سری زمانی با گروه‌های عمیق، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.1981/time-series-forecasting-.2024.513",
+    "keywords": [
+      "یادگیری ماشین",
+      "بهینه‌سازی"
+    ],
+    "publicationYear": 2024,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://doi.org/10.1981/time-series-forecasting-.2024.513",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-08-13T18:25:01Z",
+    "updatedAt": "2026-08-13T18:25:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "8e9d04a0-9711-4abf-9a17-1839d57e3577",
+    "ownerId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Online Learning in Non-Stationary Streams",
+    "authors": [
+      "Saeed Kazemi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ یادگیری برخط در جریان‌های ناایستا در بستر یادگیری ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.7939/online-learning-in-non-s.2019.332",
+    "keywords": [
+      "دسته‌بندی",
+      "یادگیری ماشین"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Thesis",
+    "sourceUrl": "https://doi.org/10.7939/online-learning-in-non-s.2019.332",
+    "pdfFileId": "9e88bde4-c6e8-4d69-8198-dfc3195db8f3",
+    "isDeleted": true,
+    "createdAt": "2025-12-07T10:24:01Z",
+    "updatedAt": "2025-12-07T10:24:01Z",
+    "deletedAt": "2026-11-18T20:06:01Z"
+  },
+  {
+    "id": "984374ac-8e7a-4442-9070-f031694485d6",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Feature Selection via Mutual Information",
+    "authors": [
+      "Mehdi Ahmadi",
+      "Negar Ahmadi",
+      "Fatemeh Nouri",
+      "Ghazal Mohammadi"
+    ],
+    "abstract": "چالش اصلی در یادگیری ماشین، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر انتخاب ویژگی با اطلاعات متقابل، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.6717/feature-selection-via-mu.2017.983",
+    "keywords": [
+      "بهینه‌سازی",
+      "داده‌کاوی"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.6717/feature-selection-via-mu.2017.983",
+    "pdfFileId": "8894faaf-1cdb-46f6-a786-374682ac2e82",
+    "isDeleted": false,
+    "createdAt": "2026-11-07T09:42:01Z",
+    "updatedAt": "2026-11-27T10:22:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "3037976a-6f6a-4e95-a2d2-859cd2dceffd",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Meta-Learning for Few-Shot Classification",
+    "authors": [
+      "Reza Nouri",
+      "Saman Heydari",
+      "Parisa Nouri"
+    ],
+    "abstract": "در این پژوهش، فرایادگیری برای دسته‌بندی چندنمونه‌ای با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ یادگیری ماشین طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.4863/meta-learning-for-few-sh.2019.237",
+    "keywords": [
+      "یادگیری ماشین",
+      "بهینه‌سازی"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.4863/meta-learning-for-few-sh.2019.237",
+    "pdfFileId": "0f824584-d223-40b1-97ee-113904974c30",
+    "isDeleted": true,
+    "createdAt": "2026-04-02T11:10:01Z",
+    "updatedAt": "2026-04-02T11:10:01Z",
+    "deletedAt": "2026-10-15T19:08:01Z"
+  },
+  {
+    "id": "026f05c5-c91b-4428-9860-b9638f417c59",
+    "ownerId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Anomaly Detection in Industrial Sensors",
+    "authors": [
+      "Parisa Rezaei"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای تشخیص ناهنجاری در حسگرهای صنعتی است. با تحلیل نیازمندی‌های واقعی حوزهٔ یادگیری ماشین، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.4530/anomaly-detection-in-ind.2024.311",
+    "keywords": [
+      "داده‌کاوی",
+      "ML"
+    ],
+    "publicationYear": 2024,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.4530/anomaly-detection-in-ind.2024.311",
+    "pdfFileId": "559d24f8-cfc4-44d0-adbd-8d83e270cea9",
+    "isDeleted": false,
+    "createdAt": "2026-03-13T14:11:01Z",
+    "updatedAt": "2026-03-13T14:11:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "31ada0ca-f3f5-4d00-bc6b-e5cd3cef7098",
+    "ownerId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Active Learning for Medical Image Labeling",
+    "authors": [
+      "Shima Kazemi"
+    ],
+    "abstract": "در این پژوهش، یادگیری فعال برای برچسب‌گذاری تصاویر پزشکی با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ یادگیری ماشین طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.6106/active-learning-for-medi.2019.111",
+    "keywords": [
+      "دسته‌بندی",
+      "ML",
+      "بهینه‌سازی"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "6e281e99-d033-48bd-acb0-abcc63bf1771",
+    "isDeleted": false,
+    "createdAt": "2026-03-11T13:33:01Z",
+    "updatedAt": "2026-03-11T13:33:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "ee0a6f60-16d9-4599-a3d7-1e29f7cba6d7",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Curriculum Learning Strategies for NMT",
+    "authors": [
+      "Reza Ahmadi"
+    ],
+    "abstract": "چالش اصلی در یادگیری ماشین، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر راهبردهای یادگیری برنامه‌درسی برای ترجمهٔ ماشینی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.3189/curriculum-learning-stra.2017.542",
+    "keywords": [
+      "دسته‌بندی",
+      "داده‌کاوی",
+      "یادگیری ماشین"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.3189/curriculum-learning-stra.2017.542",
+    "pdfFileId": "cc891b2c-43cf-4148-9281-b9451d6619e9",
+    "isDeleted": false,
+    "createdAt": "2026-06-14T13:41:01Z",
+    "updatedAt": "2026-06-14T13:41:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "9b12a4ee-584d-4a82-92fe-c8969b5afb01",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Sparse Mixture-of-Experts at Scale",
+    "authors": [
+      "Maryam Rezaei",
+      "Parisa Kazemi",
+      "Maryam Shahbazi",
+      "Mehdi Shahbazi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای ترکیب خبرگان تُنُک در مقیاس بالا است. با تحلیل نیازمندی‌های واقعی حوزهٔ یادگیری ماشین، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.9358/sparse-mixture-of-expert.2018.415",
+    "keywords": [
+      "ML",
+      "دسته‌بندی"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.9358/sparse-mixture-of-expert.2018.415",
+    "pdfFileId": "3ed46292-bf3e-461c-91bf-9b89aef4fd6a",
+    "isDeleted": false,
+    "createdAt": "2026-10-08T14:44:01Z",
+    "updatedAt": "2026-10-08T14:44:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "fc8eb97c-c052-4dfc-a395-459a00a5895f",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Fairness-Aware Classification Algorithms",
+    "authors": [
+      "Yasaman Amiri",
+      "Ghazal Hosseini"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای الگوریتم‌های دسته‌بندی آگاه به انصاف است. با تحلیل نیازمندی‌های واقعی حوزهٔ یادگیری ماشین، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.1525/fairness-aware-classific.2021.244",
+    "keywords": [
+      "داده‌کاوی",
+      "یادگیری ماشین"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.1525/fairness-aware-classific.2021.244",
+    "pdfFileId": "42341eaa-61ed-445e-b940-89b17033974a",
+    "isDeleted": false,
+    "createdAt": "2026-08-13T10:34:01Z",
+    "updatedAt": "2026-08-13T10:34:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "37baa3ea-cad9-4c48-99c3-38f29184f895",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "خلاصه‌سازی متن فارسی با مدل‌های پیش‌آموزش‌دیده",
+    "authors": [
+      "پویا موسوی",
+      "مریم محمدی"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای خلاصه‌سازی متن فارسی با مدل‌های پیش‌آموزش‌دیده است. با تحلیل نیازمندی‌های واقعی حوزهٔ پردازش زبان طبیعی، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.2981/persian-text-summarizati.2025.770",
+    "keywords": [
+      "ترجمه ماشینی",
+      "پردازش زبان طبیعی"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "1be4f891-3ed4-4328-95f6-9bce7ebcfd9c",
+    "isDeleted": false,
+    "createdAt": "2026-07-23T15:25:01Z",
+    "updatedAt": "2026-07-23T15:25:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "1c919235-ed11-4ac9-9c0d-a3f55adacbe5",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Low-Resource Machine Translation for Kurdish",
+    "authors": [
+      "Parisa Kazemi",
+      "Hamed Rezaei"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای ترجمهٔ ماشینی کم‌منبع برای زبان کردی است. با تحلیل نیازمندی‌های واقعی حوزهٔ پردازش زبان طبیعی، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": null,
+    "keywords": [
+      "ترجمه ماشینی",
+      "زبان فارسی"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Journal",
+    "sourceUrl": "https://arxiv.org/abs/6166066",
+    "pdfFileId": "4828e926-f040-4e6b-9f10-be106e4b80c7",
+    "isDeleted": true,
+    "createdAt": "2026-04-21T17:15:01Z",
+    "updatedAt": "2026-04-21T17:15:01Z",
+    "deletedAt": "2026-12-05T15:29:01Z"
+  },
+  {
+    "id": "b6655e7c-daf8-4690-9d2b-f61e0a32fd0c",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "تحلیل احساسات شبکه‌های اجتماعی فارسی",
+    "authors": [
+      "پویا شهبازی"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای تحلیل احساسات شبکه‌های اجتماعی فارسی است. با تحلیل نیازمندی‌های واقعی حوزهٔ پردازش زبان طبیعی، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": null,
+    "keywords": [
+      "پردازش زبان طبیعی",
+      "زبان فارسی"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Conference",
+    "sourceUrl": "https://dl.acm.org/doi/4688824",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-04-28T15:34:01Z",
+    "updatedAt": "2026-11-26T08:02:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "5ccd367f-34d4-45f6-b224-382d676c4a94",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "شناسایی موجودیت‌های نامدار در متون تاریخی",
+    "authors": [
+      "نگار صادقی",
+      "حسین محمدی",
+      "آیدا شهبازی",
+      "نگار محمدی"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای شناسایی موجودیت‌های نامدار در متون تاریخی است. با تحلیل نیازمندی‌های واقعی حوزهٔ پردازش زبان طبیعی، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.1506/named-entity-recognition.2020.143",
+    "keywords": [
+      "پردازش زبان طبیعی",
+      "زبان فارسی",
+      "NLP"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Preprint",
+    "sourceUrl": null,
+    "pdfFileId": "88144d98-d5ae-439a-a217-98df56710530",
+    "isDeleted": false,
+    "createdAt": "2026-09-28T10:17:01Z",
+    "updatedAt": "2026-10-08T12:25:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "f9614b66-7b52-4ea8-97ae-c47dafe44831",
+    "ownerId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "انتقال بین‌زبانی با آداپتورها",
+    "authors": [
+      "سعید صادقی",
+      "الهام رستمی",
+      "فرزاد صادقی",
+      "رضا نوری"
+    ],
+    "abstract": "این مقاله به مسئلهٔ انتقال بین‌زبانی با آداپتورها در بستر پردازش زبان طبیعی می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.1187/cross-lingual-transfer-w.2022.366",
+    "keywords": [
+      "پردازش زبان طبیعی",
+      "NLP",
+      "ترجمه ماشینی"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.1187/cross-lingual-transfer-w.2022.366",
+    "pdfFileId": "03872b49-7530-4ca1-ba62-766ad84c2658",
+    "isDeleted": false,
+    "createdAt": "2026-06-27T14:46:01Z",
+    "updatedAt": "2026-06-27T14:46:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "d012435d-c291-4dce-9355-e3e713242c07",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Question Answering over Scientific Papers",
+    "authors": [
+      "Aida Ghasemi",
+      "Fatemeh Karimi",
+      "Kian Sadeghi",
+      "Amir Nouri"
+    ],
+    "abstract": "در این پژوهش، پرسش و پاسخ روی مقالات علمی با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ پردازش زبان طبیعی طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.6198/question-answering-over-.2023.360",
+    "keywords": [
+      "تحلیل احساسات",
+      "NLP"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.6198/question-answering-over-.2023.360",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-04-24T15:36:01Z",
+    "updatedAt": "2026-04-24T15:36:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "a0dc0fc6-d576-4f9b-afbd-b35f34063f69",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Hate Speech Detection: Dataset and Baselines",
+    "authors": [
+      "Behnam Ghasemi",
+      "Ali Mousavi",
+      "Nima Fallah",
+      "Sara Kazemi"
+    ],
+    "abstract": "در این پژوهش، تشخیص گفتار نفرت‌پراکن: مجموعه‌داده و خطوط پایه با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ پردازش زبان طبیعی طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.1192/hate-speech-detection-da.2026.837",
+    "keywords": [
+      "پردازش زبان طبیعی",
+      "ترجمه ماشینی"
+    ],
+    "publicationYear": 2026,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.1192/hate-speech-detection-da.2026.837",
+    "pdfFileId": "eee8f8dc-90d4-4cdd-995e-df4fcc7cc04a",
+    "isDeleted": false,
+    "createdAt": "2026-05-30T08:52:01Z",
+    "updatedAt": "2026-05-30T08:52:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "d55ac3c2-d73f-4522-beeb-6a83c0d5f70e",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Morphological Analysis of Agglutinative Languages",
+    "authors": [
+      "Shima Fallah",
+      "Hamed Hosseini",
+      "Pouya Rostami",
+      "Amir Heydari"
+    ],
+    "abstract": "در این پژوهش، تحلیل صرفی زبان‌های پیوندی با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ پردازش زبان طبیعی طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.8866/morphological-analysis-o.2022.907",
+    "keywords": [
+      "پردازش زبان طبیعی",
+      "زبان فارسی",
+      "تحلیل احساسات"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Thesis",
+    "sourceUrl": "https://doi.org/10.8866/morphological-analysis-o.2022.907",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2025-12-29T15:51:01Z",
+    "updatedAt": "2025-12-29T15:51:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "21ce3b1e-0daa-47f0-bf98-3578cd776d9d",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "رهگیری وضعیت گفت‌وگو با راهبری شِما",
+    "authors": [
+      "زهرا جعفری",
+      "سارا جعفری",
+      "پریسا فلاح",
+      "امیر حیدری"
+    ],
+    "abstract": "چالش اصلی در پردازش زبان طبیعی، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر رهگیری وضعیت گفت‌وگو با راهبری شِما، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.5224/dialogue-state-tracking-.2018.693",
+    "keywords": [
+      "پردازش زبان طبیعی",
+      "NLP"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Preprint",
+    "sourceUrl": null,
+    "pdfFileId": "e48971dd-aa50-497a-bc07-d0e5e492a044",
+    "isDeleted": false,
+    "createdAt": "2026-10-31T10:19:01Z",
+    "updatedAt": "2026-10-31T10:19:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "e2854e44-519f-4cad-9c74-a39a6fc57ce9",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Evaluating Hallucination in Abstractive Summaries",
+    "authors": [
+      "Reza Mohammadi",
+      "Zahra Nouri"
+    ],
+    "abstract": "چالش اصلی در پردازش زبان طبیعی، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر ارزیابی توهم در خلاصه‌های انتزاعی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.4189/evaluating-hallucination.2023.764",
+    "keywords": [
+      "زبان فارسی",
+      "تحلیل احساسات",
+      "NLP"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "37918199-3316-47fc-8526-13ccbccbdd06",
+    "isDeleted": false,
+    "createdAt": "2026-10-28T07:26:01Z",
+    "updatedAt": "2026-10-28T07:26:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "9776d8e6-e1df-4c8a-9f3e-c8fad0b18cb6",
+    "ownerId": "75e79e42-b805-44a1-91be-8b8c05186714",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Tokenization Effects on Persian LM Quality",
+    "authors": [
+      "Reza Fallah",
+      "Parisa Nouri",
+      "Maryam Sadeghi"
+    ],
+    "abstract": "چالش اصلی در پردازش زبان طبیعی، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر اثر توکن‌سازی بر کیفیت مدل زبانی فارسی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.1177/tokenization-effects-on-.2025.771",
+    "keywords": [
+      "تحلیل احساسات",
+      "پردازش زبان طبیعی"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.1177/tokenization-effects-on-.2025.771",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-11-18T09:22:01Z",
+    "updatedAt": "2026-11-18T09:22:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "c2d9a2e0-5f11-467c-bcfe-0258c34344db",
+    "ownerId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Retrieval-Augmented QA for Legal Documents",
+    "authors": [
+      "Hasti Heydari"
+    ],
+    "abstract": "این مقاله به مسئلهٔ پرسش‌وپاسخ بازیابی‌محور برای اسناد حقوقی در بستر پردازش زبان طبیعی می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.1304/retrieval-augmented-qa-f.2020.342",
+    "keywords": [
+      "NLP",
+      "زبان فارسی"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.1304/retrieval-augmented-qa-f.2020.342",
+    "pdfFileId": "b7c015ba-f8b5-48ac-bbfa-446604b56ee9",
+    "isDeleted": false,
+    "createdAt": "2026-06-16T15:33:01Z",
+    "updatedAt": "2026-06-16T15:33:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "c2d7eba3-618d-40f7-a97d-1d829401b992",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "تبدیل گفتار به متن در محیط‌های پرنوفه",
+    "authors": [
+      "لیلا رستمی",
+      "آیدا شهبازی",
+      "الهام حسینی",
+      "نگار حسینی"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای تبدیل گفتار به متن در محیط‌های پرنوفه است. با تحلیل نیازمندی‌های واقعی حوزهٔ پردازش زبان طبیعی، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.9819/speech-to-text-for-noisy.2025.400",
+    "keywords": [
+      "پردازش زبان طبیعی",
+      "تحلیل احساسات",
+      "ترجمه ماشینی"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "da856009-6631-4028-b2e4-1159d861a7ab",
+    "isDeleted": false,
+    "createdAt": "2026-09-09T16:49:01Z",
+    "updatedAt": "2026-09-09T16:49:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "a38353c3-3836-4040-878d-032da54843ae",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Real-Time Object Detection on Edge Devices",
+    "authors": [
+      "Fatemeh Heydari"
+    ],
+    "abstract": "در این پژوهش، تشخیص بلادرنگ اشیا روی دستگاه‌های لبه با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بینایی ماشین طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.9701/real-time-object-detecti.2023.740",
+    "keywords": [
+      "بینایی ماشین"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "270ad833-526a-4632-a097-4f4151fe76d3",
+    "isDeleted": false,
+    "createdAt": "2026-09-22T12:01:01Z",
+    "updatedAt": "2026-10-07T17:34:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "9d60a922-f30b-4343-b25a-5e413e6d37c8",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Self-Supervised Depth Estimation from Video",
+    "authors": [
+      "Sara Nouri",
+      "Reza Mousavi"
+    ],
+    "abstract": "چالش اصلی در بینایی ماشین، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر تخمین عمق خودنظارتی از ویدئو، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.6935/self-supervised-depth-es.2017.615",
+    "keywords": [
+      "تشخیص اشیا",
+      "CNN",
+      "قطعه‌بندی"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.6935/self-supervised-depth-es.2017.615",
+    "pdfFileId": "a03327ad-5ae4-44f4-8729-66bb0c5fcd37",
+    "isDeleted": false,
+    "createdAt": "2026-07-25T09:01:01Z",
+    "updatedAt": "2026-12-11T19:53:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "1a4a53eb-5953-4036-8ab2-83c495717f17",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Diffusion Models for Image Restoration",
+    "authors": [
+      "Hossein Ghasemi",
+      "Mehdi Mousavi"
+    ],
+    "abstract": "در این پژوهش، مدل‌های نفوذی برای بازسازی تصویر با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بینایی ماشین طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.6214/diffusion-models-for-ima.2017.721",
+    "keywords": [
+      "CNN",
+      "تشخیص اشیا",
+      "پردازش تصویر"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.6214/diffusion-models-for-ima.2017.721",
+    "pdfFileId": null,
+    "isDeleted": true,
+    "createdAt": "2026-06-29T07:58:01Z",
+    "updatedAt": "2026-06-29T07:58:01Z",
+    "deletedAt": "2026-12-09T09:05:01Z"
+  },
+  {
+    "id": "54de686e-eb7a-49db-89fd-a0c176317dcc",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Semantic Segmentation of Satellite Imagery",
+    "authors": [
+      "Behnam Fallah"
+    ],
+    "abstract": "این مقاله به مسئلهٔ قطعه‌بندی معنایی تصاویر ماهواره‌ای در بستر بینایی ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.1978/semantic-segmentation-of.2021.747",
+    "keywords": [
+      "پردازش تصویر",
+      "تشخیص اشیا"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.1978/semantic-segmentation-of.2021.747",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-03-13T13:57:01Z",
+    "updatedAt": "2026-12-09T10:33:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "ad78a8d0-edff-475d-8b42-9e2bb39593ce",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "3D Human Pose Estimation in the Wild",
+    "authors": [
+      "Hasti Mousavi"
+    ],
+    "abstract": "چالش اصلی در بینایی ماشین، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر تخمین سه‌بعدی وضعیت بدن انسان در محیط واقعی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.5867/3d-human-pose-estimation.2019.288",
+    "keywords": [
+      "تشخیص اشیا",
+      "CNN"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.5867/3d-human-pose-estimation.2019.288",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-04-15T08:06:01Z",
+    "updatedAt": "2026-04-15T08:06:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "ed793bb1-5283-4d34-a575-54f2d6b0876b",
+    "ownerId": "28f12768-bf37-4e0e-a9da-a0ef0abdcfc6",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Vision Transformers vs CNNs: A Fair Comparison",
+    "authors": [
+      "Saeed Ghasemi",
+      "Negar Nouri",
+      "Hamed Sharifi",
+      "Mohammad Rezaei"
+    ],
+    "abstract": "این مقاله به مسئلهٔ مقایسهٔ منصفانهٔ ترنسفورمرهای بینایی و CNNها در بستر بینایی ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": null,
+    "keywords": [
+      "قطعه‌بندی",
+      "پردازش تصویر"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "2337b977-fe16-4be6-a951-8e74548bdd40",
+    "isDeleted": false,
+    "createdAt": "2026-12-02T10:58:01Z",
+    "updatedAt": "2026-12-02T10:58:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "8845ec96-ba34-42ce-958a-33d868c5b94a",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Few-Shot Defect Detection in Manufacturing",
+    "authors": [
+      "Reza Sharifi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ تشخیص عیب چندمونه‌ای در خط تولید در بستر بینایی ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.2834/few-shot-defect-detectio.2019.275",
+    "keywords": [
+      "تشخیص اشیا",
+      "بینایی ماشین",
+      "CNN"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "94dc3007-c908-4ae5-a066-573b13dbd0c6",
+    "isDeleted": false,
+    "createdAt": "2026-02-26T15:55:01Z",
+    "updatedAt": "2026-02-26T15:55:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "50384217-c8d0-4b8d-acd4-6e7437fec593",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "OCR for Handwritten Persian Documents",
+    "authors": [
+      "Ali Kazemi",
+      "Parisa Maleki",
+      "Mohammad Mousavi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ نویسه‌خوانی اسناد دست‌نویس فارسی در بستر بینایی ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": null,
+    "keywords": [
+      "CNN",
+      "بینایی ماشین",
+      "پردازش تصویر"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "d94d823e-f329-4d00-9193-b9c555429016",
+    "isDeleted": false,
+    "createdAt": "2025-11-16T16:17:01Z",
+    "updatedAt": "2026-12-08T14:21:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "e1ec6552-07f8-4770-a4e2-b5231475680f",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "میدان‌های تابش عصبی برای میراث فرهنگی",
+    "authors": [
+      "الهام حیدری",
+      "حسین محمدی",
+      "پویا رحیمی"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای میدان‌های تابش عصبی برای میراث فرهنگی است. با تحلیل نیازمندی‌های واقعی حوزهٔ بینایی ماشین، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.3369/neural-radiance-fields-f.2023.280",
+    "keywords": [
+      "CNN",
+      "بینایی ماشین"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://doi.org/10.3369/neural-radiance-fields-f.2023.280",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-04-22T10:53:01Z",
+    "updatedAt": "2026-04-22T10:53:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "16180151-62d7-4e2d-b5ff-5d52debcb4ae",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Action Recognition in Sports Videos",
+    "authors": [
+      "Behnam Nouri"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای شناسایی کنش در ویدئوهای ورزشی است. با تحلیل نیازمندی‌های واقعی حوزهٔ بینایی ماشین، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.1726/action-recognition-in-sp.2024.701",
+    "keywords": [
+      "CNN",
+      "تشخیص اشیا",
+      "پردازش تصویر"
+    ],
+    "publicationYear": 2024,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "15dd6c4b-88fb-4ca3-aab9-166358e94378",
+    "isDeleted": false,
+    "createdAt": "2026-03-01T11:41:01Z",
+    "updatedAt": "2026-03-01T11:41:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "7139bce7-edb2-4d58-b8a6-cfd550add579",
+    "ownerId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Multispectral Imaging for Precision Agriculture",
+    "authors": [
+      "Pouya Mousavi",
+      "Farzad Tavakoli"
+    ],
+    "abstract": "چالش اصلی در بینایی ماشین، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر تصویربرداری چندطیفی برای کشاورزی دقیق، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.1281/multispectral-imaging-fo.2023.228",
+    "keywords": [
+      "تشخیص اشیا",
+      "قطعه‌بندی",
+      "پردازش تصویر"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Thesis",
+    "sourceUrl": null,
+    "pdfFileId": "78a482a7-f29f-4c85-b8ab-d680fc727f7c",
+    "isDeleted": false,
+    "createdAt": "2025-11-14T08:43:01Z",
+    "updatedAt": "2026-01-02T17:10:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "f761bbcd-c7a1-4933-a69b-7e01db598001",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Adversarial Patches against Face Recognition",
+    "authors": [
+      "Maryam Hosseini"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای وصله‌های خصمانه علیه تشخیص چهره است. با تحلیل نیازمندی‌های واقعی حوزهٔ بینایی ماشین، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.8152/adversarial-patches-agai.2022.968",
+    "keywords": [
+      "پردازش تصویر",
+      "CNN"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "10f82417-ff20-4eaf-b62f-695f733ccc03",
+    "isDeleted": false,
+    "createdAt": "2026-11-09T15:00:01Z",
+    "updatedAt": "2026-11-09T15:00:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "e9b967b5-f6eb-44dd-94a2-98d852320802",
+    "ownerId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "قطعه‌بندی پانوپتیک با انتشار پرس‌وجو",
+    "authors": [
+      "سینا موسوی",
+      "غزل رحیمی",
+      "سامان فلاح",
+      "آیدا رستمی"
+    ],
+    "abstract": "این مقاله به مسئلهٔ قطعه‌بندی پانوپتیک با انتشار پرس‌وجو در بستر بینایی ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.4023/panoptic-segmentation-wi.2025.707",
+    "keywords": [
+      "قطعه‌بندی",
+      "تشخیص اشیا",
+      "پردازش تصویر"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.4023/panoptic-segmentation-wi.2025.707",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-10-21T16:36:01Z",
+    "updatedAt": "2026-10-21T16:36:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "187315e0-03a9-4eeb-abe5-28c185f5c99e",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Post-Quantum Signatures for TLS Handshakes",
+    "authors": [
+      "Saeed Jafari",
+      "Sara Mousavi",
+      "Ghazal Jafari"
+    ],
+    "abstract": "این مقاله به مسئلهٔ امضاهای پساکوانتومی برای دست‌دهی TLS در بستر امنیت و رمزنگاری می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.7059/post-quantum-signatures-.2019.638",
+    "keywords": [
+      "حریم خصوصی",
+      "بدافزار"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.7059/post-quantum-signatures-.2019.638",
+    "pdfFileId": "8de487b7-fe17-4e39-ae81-72e2722cc9c2",
+    "isDeleted": true,
+    "createdAt": "2026-03-09T13:45:01Z",
+    "updatedAt": "2026-03-09T13:45:01Z",
+    "deletedAt": "2026-11-10T13:41:01Z"
+  },
+  {
+    "id": "7642349e-f500-4510-aa5d-6440411ff7a5",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Side-Channel Analysis of Embedded Crypto",
+    "authors": [
+      "Farzad Sadeghi",
+      "Saeed Amiri",
+      "Nazanin Heydari"
+    ],
+    "abstract": "چالش اصلی در امنیت و رمزنگاری، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر تحلیل کانال جانبی رمزنگاری نهفته، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.3906/side-channel-analysis-of.2026.926",
+    "keywords": [
+      "رمزنگاری",
+      "حریم خصوصی",
+      "بدافزار"
+    ],
+    "publicationYear": 2026,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "a2cf4233-4bb9-447d-b26b-e3d9509085e9",
+    "isDeleted": true,
+    "createdAt": "2026-05-17T14:47:01Z",
+    "updatedAt": "2026-05-17T14:47:01Z",
+    "deletedAt": "2026-11-18T19:14:01Z"
+  },
+  {
+    "id": "66c1f601-6d20-446c-a7ec-b2e8951f03df",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "اثبات‌های دانایی-صفر در عمل",
+    "authors": [
+      "آرش کریمی",
+      "مهدی شهبازی",
+      "پویا جعفری",
+      "علی احمدی"
+    ],
+    "abstract": "این مقاله به مسئلهٔ اثبات‌های دانایی-صفر در عمل در بستر امنیت و رمزنگاری می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.8050/zero-knowledge-proofs-in.2025.446",
+    "keywords": [
+      "رمزنگاری",
+      "امنیت"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Thesis",
+    "sourceUrl": "https://doi.org/10.8050/zero-knowledge-proofs-in.2025.446",
+    "pdfFileId": "321e00eb-e091-4f6c-9ca7-d26d10206769",
+    "isDeleted": false,
+    "createdAt": "2026-04-20T13:39:01Z",
+    "updatedAt": "2026-04-20T13:39:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "7913af9a-1f23-4500-a429-c47215c614e3",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Ransomware Detection via System Call Graphs",
+    "authors": [
+      "Hamed Rostami",
+      "Aida Karimi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ تشخیص باج‌افزار با گراف فراخوان‌های سیستمی در بستر امنیت و رمزنگاری می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": null,
+    "keywords": [
+      "حریم خصوصی",
+      "امنیت"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Journal",
+    "sourceUrl": "https://ieeexplore.ieee.org/document/8315312",
+    "pdfFileId": "1cc279ea-a793-471b-82a6-b2a28e949b64",
+    "isDeleted": false,
+    "createdAt": "2026-07-05T12:32:01Z",
+    "updatedAt": "2026-07-05T12:32:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "e19697a2-f383-4170-a47a-f3b1dccf98f1",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Formal Verification of Smart Contracts",
+    "authors": [
+      "Saeed Tavakoli",
+      "Nima Rostami",
+      "Hossein Maleki"
+    ],
+    "abstract": "چالش اصلی در امنیت و رمزنگاری، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر وارسی صوری قراردادهای هوشمند، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "حریم خصوصی",
+      "احراز هویت"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Conference",
+    "sourceUrl": "https://dl.acm.org/doi/7114749",
+    "pdfFileId": "72389778-4763-4296-9d13-e999f020590b",
+    "isDeleted": false,
+    "createdAt": "2026-08-11T19:07:01Z",
+    "updatedAt": "2026-08-11T19:07:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "3124109e-ea0b-4f6d-ae84-b8bb5dcab50e",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Phishing URL Detection with Lexical Features",
+    "authors": [
+      "Amir Shahbazi",
+      "Sara Amiri",
+      "Yasaman Jafari"
+    ],
+    "abstract": "این مقاله به مسئلهٔ تشخیص نشانی‌های فیشینگ با ویژگی‌های واژگانی در بستر امنیت و رمزنگاری می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.6935/phishing-url-detection-w.2018.241",
+    "keywords": [
+      "رمزنگاری",
+      "حریم خصوصی"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.6935/phishing-url-detection-w.2018.241",
+    "pdfFileId": "6b48a763-347d-4e05-b22a-6fb95a901e9f",
+    "isDeleted": false,
+    "createdAt": "2026-10-13T16:34:01Z",
+    "updatedAt": "2026-10-13T16:34:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "6ac189d4-5f0c-4d77-983c-abbff7b2096a",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Privacy-Preserving Contact Discovery",
+    "authors": [
+      "Ghazal Rahimi",
+      "Elham Tavakoli",
+      "Farzad Maleki"
+    ],
+    "abstract": "این مقاله به مسئلهٔ کشف مخاطب با حفظ حریم خصوصی در بستر امنیت و رمزنگاری می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.9401/privacy-preserving-conta.2024.846",
+    "keywords": [
+      "حریم خصوصی",
+      "احراز هویت"
+    ],
+    "publicationYear": 2024,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "cec5b39e-c481-41c2-b276-df522630bb80",
+    "isDeleted": true,
+    "createdAt": "2026-07-15T08:07:01Z",
+    "updatedAt": "2026-07-15T08:07:01Z",
+    "deletedAt": "2026-11-02T17:50:01Z"
+  },
+  {
+    "id": "3c9f4d9d-e182-4a27-82a1-d83553c11946",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "فازینگ پروتکل‌های شبکه: درس‌آموخته‌ها",
+    "authors": [
+      "آرش محمدی",
+      "غزل جعفری"
+    ],
+    "abstract": "چالش اصلی در امنیت و رمزنگاری، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر فازینگ پروتکل‌های شبکه: درس‌آموخته‌ها، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "رمزنگاری",
+      "حریم خصوصی"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://arxiv.org/abs/8325449",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-03-31T12:37:01Z",
+    "updatedAt": "2026-03-31T12:37:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "ca26f251-b313-47c4-be41-48095b1b2271",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Hardware Trojans in FPGA Bitstreams",
+    "authors": [
+      "Hasti Sadeghi",
+      "Shima Rahimi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای تروجان‌های سخت‌افزاری در بیت‌استریم FPGA است. با تحلیل نیازمندی‌های واقعی حوزهٔ امنیت و رمزنگاری، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.4460/hardware-trojans-in-fpga.2019.407",
+    "keywords": [
+      "رمزنگاری",
+      "بدافزار"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "6a07cbdf-22ca-4c8a-bf04-0d3138fc3fc4",
+    "isDeleted": false,
+    "createdAt": "2026-08-17T18:35:01Z",
+    "updatedAt": "2026-08-17T18:35:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "5acd555e-23fc-4cfa-8039-e72ebfa22b3e",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Secure Aggregation for Federated Analytics",
+    "authors": [
+      "Sina Maleki"
+    ],
+    "abstract": "در این پژوهش، تجمیع امن برای تحلیل فدرال با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ امنیت و رمزنگاری طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.1918/secure-aggregation-for-f.2023.650",
+    "keywords": [
+      "امنیت",
+      "بدافزار"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "BookChapter",
+    "sourceUrl": null,
+    "pdfFileId": "9d9913ce-0ef4-4c39-aa8c-8eccd4fe3fba",
+    "isDeleted": false,
+    "createdAt": "2026-04-14T07:58:01Z",
+    "updatedAt": "2026-04-14T07:58:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "c3812137-d026-484b-8222-b6ed9a90e721",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "نمونه‌های خصمانه علیه دسته‌بندهای بدافزار",
+    "authors": [
+      "سعید توکلی"
+    ],
+    "abstract": "در این پژوهش، نمونه‌های خصمانه علیه دسته‌بندهای بدافزار با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ امنیت و رمزنگاری طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": null,
+    "keywords": [
+      "بدافزار",
+      "احراز هویت"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://dl.acm.org/doi/5324557",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2025-11-11T20:01:01Z",
+    "updatedAt": "2025-11-11T20:01:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "51612013-9415-4d86-bd08-388b534173c9",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Attribute-Based Encryption for Cloud Storage",
+    "authors": [
+      "Leila Rahimi",
+      "Saman Rezaei",
+      "Hasti Rahimi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای رمزنگاری مبتنی بر ویژگی برای ذخیره‌سازی ابری است. با تحلیل نیازمندی‌های واقعی حوزهٔ امنیت و رمزنگاری، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.4296/attribute-based-encrypti.2019.983",
+    "keywords": [
+      "حریم خصوصی",
+      "احراز هویت"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.4296/attribute-based-encrypti.2019.983",
+    "pdfFileId": "041256a1-83ab-44a3-ae3e-51f1f2dcaaf5",
+    "isDeleted": false,
+    "createdAt": "2026-02-02T12:52:01Z",
+    "updatedAt": "2026-02-02T12:52:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "ecdca5fe-ec95-4d48-82ea-541126a2fea1",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "اجماع BFT مقیاس‌پذیر برای زنجیره‌های مجوزدار",
+    "authors": [
+      "نگار رستمی",
+      "بهنام جعفری",
+      "سامان حسینی",
+      "پویا کریمی"
+    ],
+    "abstract": "در این پژوهش، اجماع BFT مقیاس‌پذیر برای زنجیره‌های مجوزدار با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بلاک‌چین و دفترکل توزیع‌شده طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": null,
+    "keywords": [
+      "قرارداد هوشمند",
+      "اجماع",
+      "دفترکل توزیع‌شده"
+    ],
+    "publicationYear": 2026,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://ieeexplore.ieee.org/document/1016078",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-11-02T11:46:01Z",
+    "updatedAt": "2026-11-02T11:46:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "139c9490-cced-479b-b80e-a7ecd3292437",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "رول‌آپ‌های لایهٔ دوم: مصالحه‌های امنیتی",
+    "authors": [
+      "علی رضایی"
+    ],
+    "abstract": "این مقاله به مسئلهٔ رول‌آپ‌های لایهٔ دوم: مصالحه‌های امنیتی در بستر بلاک‌چین و دفترکل توزیع‌شده می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.9014/layer-2-rollups-security.2022.419",
+    "keywords": [
+      "رمزارز",
+      "قرارداد هوشمند"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "2c15fbd9-315c-4282-b5a1-b8be8a4365f9",
+    "isDeleted": false,
+    "createdAt": "2026-08-07T07:57:01Z",
+    "updatedAt": "2026-09-10T13:34:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "7fd959b4-4565-4821-ad34-cd705ae149bb",
+    "ownerId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "MEV Mitigation in Decentralized Exchanges",
+    "authors": [
+      "Nazanin Ahmadi",
+      "Mohammad Amiri",
+      "Negar Maleki"
+    ],
+    "abstract": "در این پژوهش، کاهش MEV در صرافی‌های غیرمتمرکز با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بلاک‌چین و دفترکل توزیع‌شده طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.1338/mev-mitigation-in-decent.2019.264",
+    "keywords": [
+      "دفترکل توزیع‌شده"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Thesis",
+    "sourceUrl": "https://doi.org/10.1338/mev-mitigation-in-decent.2019.264",
+    "pdfFileId": "418a0f45-6832-4ea0-86ff-0a0634178409",
+    "isDeleted": false,
+    "createdAt": "2026-07-03T15:39:01Z",
+    "updatedAt": "2026-07-11T14:27:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "35549bb8-232d-41a4-9665-264fec8eed93",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "On-Chain Governance: An Empirical Analysis",
+    "authors": [
+      "Negar Karimi",
+      "Nima Kazemi",
+      "Negar Mohammadi"
+    ],
+    "abstract": "در این پژوهش، حاکمیت درون‌زنجیره‌ای: تحلیل تجربی با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بلاک‌چین و دفترکل توزیع‌شده طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.5556/on-chain-governance-an-e.2021.969",
+    "keywords": [
+      "بلاک‌چین",
+      "رمزارز",
+      "قرارداد هوشمند"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "0ca62724-a141-42d5-9617-3c9eab5cc0f4",
+    "isDeleted": false,
+    "createdAt": "2026-10-26T11:36:01Z",
+    "updatedAt": "2026-10-26T11:36:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "2b42226b-fb0e-42bd-8f4c-cc24a75b6acf",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "Cross-Chain Bridges and Their Vulnerabilities",
+    "authors": [
+      "Fatemeh Tavakoli"
+    ],
+    "abstract": "این مقاله به مسئلهٔ پل‌های بین‌زنجیره‌ای و آسیب‌پذیری‌های آن‌ها در بستر بلاک‌چین و دفترکل توزیع‌شده می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.6411/cross-chain-bridges-and-.2019.861",
+    "keywords": [
+      "اجماع",
+      "دفترکل توزیع‌شده",
+      "قرارداد هوشمند"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.6411/cross-chain-bridges-and-.2019.861",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-05-21T16:52:01Z",
+    "updatedAt": "2026-05-21T16:52:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "6d154fcc-6ac4-41e7-ba27-1bc281398112",
+    "ownerId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "بازنگری توابع تأخیر پذیروارسی",
+    "authors": [
+      "امیر توکلی",
+      "آیدا امیری",
+      "غزل فلاح"
+    ],
+    "abstract": "این مقاله به مسئلهٔ بازنگری توابع تأخیر پذیروارسی در بستر بلاک‌چین و دفترکل توزیع‌شده می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.7759/verifiable-delay-functio.2017.996",
+    "keywords": [
+      "دفترکل توزیع‌شده",
+      "رمزارز"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "a88c81e0-c439-49c1-819f-572cbf89842d",
+    "isDeleted": false,
+    "createdAt": "2026-02-01T12:06:01Z",
+    "updatedAt": "2026-02-01T12:06:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "3afaf7bc-5348-487c-8556-359456f8644f",
+    "ownerId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "Tokenomics of Stablecoin Protocols",
+    "authors": [
+      "Shima Rezaei",
+      "Elham Sharifi",
+      "Parisa Ahmadi",
+      "Nima Mohammadi"
+    ],
+    "abstract": "در این پژوهش، اقتصاد توکنی پروتکل‌های استیبل‌کوین با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بلاک‌چین و دفترکل توزیع‌شده طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.6241/tokenomics-of-stablecoin.2019.685",
+    "keywords": [
+      "دفترکل توزیع‌شده",
+      "قرارداد هوشمند",
+      "رمزارز"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "da1827b8-a8c3-4df8-a0a1-4a25ec0f8cf9",
+    "isDeleted": false,
+    "createdAt": "2026-05-10T10:55:01Z",
+    "updatedAt": "2026-05-10T10:55:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "136c124b-0da7-422f-831e-61c1b8359bc0",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "Decentralized Identity with W3C DID",
+    "authors": [
+      "Parisa Rahimi"
+    ],
+    "abstract": "در این پژوهش، هویت غیرمتمرکز با استاندارد DID با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بلاک‌چین و دفترکل توزیع‌شده طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.2509/decentralized-identity-w.2023.996",
+    "keywords": [
+      "قرارداد هوشمند",
+      "رمزارز",
+      "دفترکل توزیع‌شده"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "BookChapter",
+    "sourceUrl": null,
+    "pdfFileId": "338d6023-6d0e-483e-b179-935db35b7d2a",
+    "isDeleted": false,
+    "createdAt": "2026-06-10T16:03:01Z",
+    "updatedAt": "2026-06-10T16:03:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "3ed6973c-5332-45a0-8ae4-77a4c7b3d1a8",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "راهبردهای شاردینگ برای بلاک‌چین‌های عمومی",
+    "authors": [
+      "فرزاد توکلی",
+      "زهرا رستمی",
+      "رضا نوری",
+      "حسین امیری"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای راهبردهای شاردینگ برای بلاک‌چین‌های عمومی است. با تحلیل نیازمندی‌های واقعی حوزهٔ بلاک‌چین و دفترکل توزیع‌شده، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.2652/sharding-strategies-for-.2024.918",
+    "keywords": [
+      "دفترکل توزیع‌شده",
+      "بلاک‌چین",
+      "قرارداد هوشمند"
+    ],
+    "publicationYear": 2024,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.2652/sharding-strategies-for-.2024.918",
+    "pdfFileId": "a3d5152c-917b-4243-901a-814afe255c76",
+    "isDeleted": false,
+    "createdAt": "2026-09-13T19:30:01Z",
+    "updatedAt": "2026-11-12T08:06:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "ba937a9c-ee7e-42b7-8dde-464bc5d8b32b",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "Protein Structure Prediction beyond AlphaFold",
+    "authors": [
+      "Saeed Heydari",
+      "Sara Maleki",
+      "Maryam Kazemi"
+    ],
+    "abstract": "چالش اصلی در بیوانفورماتیک، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر پیش‌بینی ساختار پروتئین فراتر از آلفافولد، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "توالی‌یابی",
+      "ژنومیک"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Preprint",
+    "sourceUrl": null,
+    "pdfFileId": "9dd91123-919b-4621-acb3-d7f2af1cf154",
+    "isDeleted": false,
+    "createdAt": "2026-11-30T18:53:01Z",
+    "updatedAt": "2026-11-30T18:53:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "ddf5622c-70a0-43cd-b7f0-a403e9c8141e",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "Single-Cell RNA Sequencing Clustering Methods",
+    "authors": [
+      "Arash Kazemi",
+      "Negar Ahmadi",
+      "Elham Mousavi",
+      "Maryam Mousavi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای روش‌های خوشه‌بندی توالی‌یابی RNA تک‌سلولی است. با تحلیل نیازمندی‌های واقعی حوزهٔ بیوانفورماتیک، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.3306/single-cell-rna-sequenci.2020.206",
+    "keywords": [
+      "توالی‌یابی",
+      "پروتئین"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Preprint",
+    "sourceUrl": null,
+    "pdfFileId": "e5b9386b-677f-4ed8-b0de-e1db0cbe37f7",
+    "isDeleted": false,
+    "createdAt": "2026-01-08T11:41:01Z",
+    "updatedAt": "2026-01-08T11:41:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "bde0a726-b738-4f50-bbdf-60ac60b101a6",
+    "ownerId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "Deep Learning for Genomic Variant Calling",
+    "authors": [
+      "Saeed Rahimi",
+      "Fatemeh Rostami",
+      "Kian Nouri",
+      "Pouya Rostami"
+    ],
+    "abstract": "این مقاله به مسئلهٔ یادگیری عمیق برای فراخوانی واریانت ژنومی در بستر بیوانفورماتیک می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": null,
+    "keywords": [
+      "ژنومیک",
+      "توالی‌یابی",
+      "دارو"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Journal",
+    "sourceUrl": "https://dl.acm.org/doi/1012905",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-07-29T13:40:01Z",
+    "updatedAt": "2026-07-29T13:40:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "07c51ed0-b506-4701-9fd1-e0ccf638d6dd",
+    "ownerId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "Drug-Target Interaction Prediction with GNNs",
+    "authors": [
+      "Yasaman Maleki"
+    ],
+    "abstract": "چالش اصلی در بیوانفورماتیک، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر پیش‌بینی برهم‌کنش دارو-هدف با شبکه‌های گرافی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "توالی‌یابی",
+      "پروتئین",
+      "ژنومیک"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Conference",
+    "sourceUrl": "https://arxiv.org/abs/5927279",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2025-12-14T13:34:01Z",
+    "updatedAt": "2025-12-14T13:34:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "e07e56ea-93e0-4cec-963f-8c247cd2c191",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "Metagenomic Binning in Low-Coverage Samples",
+    "authors": [
+      "Kian Ahmadi",
+      "Shima Mohammadi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای بین‌بندی متاژنومی در نمونه‌های کم‌پوشش است. با تحلیل نیازمندی‌های واقعی حوزهٔ بیوانفورماتیک، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.6943/metagenomic-binning-in-l.2023.508",
+    "keywords": [
+      "پروتئین",
+      "دارو",
+      "بیوانفورماتیک"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.6943/metagenomic-binning-in-l.2023.508",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-01-23T10:00:01Z",
+    "updatedAt": "2026-01-23T10:00:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "abb00bca-1618-4558-9277-a650aa77ecf5",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "CRISPR Off-Target Prediction Benchmarks",
+    "authors": [
+      "Saeed Maleki"
+    ],
+    "abstract": "این مقاله به مسئلهٔ محک‌های پیش‌بینی خارج‌هدف CRISPR در بستر بیوانفورماتیک می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.7935/crispr-off-target-predic.2022.919",
+    "keywords": [
+      "پروتئین",
+      "توالی‌یابی"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "06608084-3378-420d-9f91-d757dcb72e5f",
+    "isDeleted": false,
+    "createdAt": "2026-04-17T08:19:01Z",
+    "updatedAt": "2026-04-17T08:19:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "4c65e050-75c8-491c-b6fc-8a6b00ad6704",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "استنتاج تبارزایی در مقیاس همه‌گیری",
+    "authors": [
+      "زهرا شهبازی",
+      "حسین کاظمی",
+      "پریسا صادقی"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای استنتاج تبارزایی در مقیاس همه‌گیری است. با تحلیل نیازمندی‌های واقعی حوزهٔ بیوانفورماتیک، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.4187/phylogenetic-inference-a.2017.504",
+    "keywords": [
+      "بیوانفورماتیک",
+      "دارو"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.4187/phylogenetic-inference-a.2017.504",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-01-02T16:59:01Z",
+    "updatedAt": "2026-01-02T16:59:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "02ccfe26-fca6-48bc-bd1b-6c9ffc48f1a5",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "Epigenetic Clocks and Biological Aging",
+    "authors": [
+      "Hamed Karimi",
+      "Mohammad Mohammadi"
+    ],
+    "abstract": "در این پژوهش، ساعت‌های اپی‌ژنتیک و پیری زیستی با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بیوانفورماتیک طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.4467/epigenetic-clocks-and-bi.2019.415",
+    "keywords": [
+      "ژنومیک",
+      "بیوانفورماتیک",
+      "دارو"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.4467/epigenetic-clocks-and-bi.2019.415",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2025-11-09T08:17:01Z",
+    "updatedAt": "2025-11-09T08:17:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "c206cead-b118-40f0-9f1b-a4fe0723fdd0",
+    "ownerId": "752ee51c-2090-48b1-817e-18d3f4746d64",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "Antimicrobial Peptide Design with LMs",
+    "authors": [
+      "Shima Fallah",
+      "Fatemeh Amiri"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای طراحی پپتیدهای ضدمیکروبی با مدل‌های زبانی است. با تحلیل نیازمندی‌های واقعی حوزهٔ بیوانفورماتیک، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.8215/antimicrobial-peptide-de.2018.147",
+    "keywords": [
+      "توالی‌یابی",
+      "پروتئین",
+      "دارو"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://doi.org/10.8215/antimicrobial-peptide-de.2018.147",
+    "pdfFileId": "5687e5a1-ea25-45c5-bcde-3f2f7b9d4a55",
+    "isDeleted": false,
+    "createdAt": "2026-04-08T10:39:01Z",
+    "updatedAt": "2026-04-08T10:39:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "51e65609-2c8b-4c80-879f-5bd1d1917188",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "Usability Evaluation of Persian E-Government Portals",
+    "authors": [
+      "Fatemeh Fallah",
+      "Mehdi Rahimi",
+      "Reza Hosseini",
+      "Behnam Hosseini"
+    ],
+    "abstract": "در این پژوهش، ارزیابی کاربردپذیری درگاه‌های دولت الکترونیک فارسی با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ تعامل انسان و کامپیوتر طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.2440/usability-evaluation-of-.2023.801",
+    "keywords": [
+      "HCI",
+      "دسترس‌پذیری",
+      "طراحی رابط"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://doi.org/10.2440/usability-evaluation-of-.2023.801",
+    "pdfFileId": "c49f5403-4c2c-45f7-bce2-28b7edd9e846",
+    "isDeleted": false,
+    "createdAt": "2025-12-02T12:30:01Z",
+    "updatedAt": "2026-01-23T09:01:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "98f9ada7-e605-48f9-9113-bc0cd244b744",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "Dark Patterns in Mobile Apps: A Taxonomy",
+    "authors": [
+      "Shima Heydari"
+    ],
+    "abstract": "چالش اصلی در تعامل انسان و کامپیوتر، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر الگوهای تاریک در اپ‌های موبایل: یک رده‌بندی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.8202/dark-patterns-in-mobile-.2021.488",
+    "keywords": [
+      "دسترس‌پذیری",
+      "تجربه کاربری"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.8202/dark-patterns-in-mobile-.2021.488",
+    "pdfFileId": "bda64ac3-c039-4de7-a97a-fa5e6d6328cf",
+    "isDeleted": false,
+    "createdAt": "2026-05-24T10:51:01Z",
+    "updatedAt": "2026-09-27T19:10:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "4d08e86c-54ed-48f8-aea7-03e8b2bff3e8",
+    "ownerId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "Accessibility of RTL Interfaces for Screen Readers",
+    "authors": [
+      "Mohammad Ghasemi",
+      "Farzad Rahimi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ دسترس‌پذیری رابط‌های راست‌به‌چپ برای صفحه‌خوان‌ها در بستر تعامل انسان و کامپیوتر می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.7538/accessibility-of-rtl-int.2017.915",
+    "keywords": [
+      "HCI",
+      "طراحی رابط"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.7538/accessibility-of-rtl-int.2017.915",
+    "pdfFileId": "9cacc42a-35cf-400d-bed8-d96a4cc621d7",
+    "isDeleted": false,
+    "createdAt": "2026-04-17T17:54:01Z",
+    "updatedAt": "2026-05-14T19:33:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "a2bdc66b-1611-4131-9e98-ef479417aada",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "Trust Calibration in Human-AI Teaming",
+    "authors": [
+      "Saman Karimi",
+      "Negar Tavakoli"
+    ],
+    "abstract": "چالش اصلی در تعامل انسان و کامپیوتر، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر تنظیم اعتماد در همکاری انسان و هوش مصنوعی، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.2168/trust-calibration-in-hum.2018.598",
+    "keywords": [
+      "تجربه کاربری",
+      "کاربردپذیری",
+      "طراحی رابط"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "81f859bf-32b6-4a77-a93a-c62505c3f152",
+    "isDeleted": false,
+    "createdAt": "2026-04-12T08:40:01Z",
+    "updatedAt": "2026-04-12T08:40:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "378e11e8-c34f-4d8c-8e62-46723d8b65ec",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "Eye-Tracking Study of Dashboard Comprehension",
+    "authors": [
+      "Behnam Hosseini",
+      "Negar Jafari",
+      "Mehdi Sharifi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای مطالعهٔ ردیابی چشم در درک داشبوردها است. با تحلیل نیازمندی‌های واقعی حوزهٔ تعامل انسان و کامپیوتر، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.3492/eye-tracking-study-of-da.2021.730",
+    "keywords": [
+      "HCI",
+      "تجربه کاربری",
+      "طراحی رابط"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.3492/eye-tracking-study-of-da.2021.730",
+    "pdfFileId": "108c394f-dd9d-439b-ab8c-722fa13d6af3",
+    "isDeleted": false,
+    "createdAt": "2026-10-09T11:41:01Z",
+    "updatedAt": "2026-11-11T17:53:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "6947c90d-5975-434b-b380-aa07dac6807a",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "Voice Interfaces for Elderly Users",
+    "authors": [
+      "Pouya Mohammadi",
+      "Hamed Amiri",
+      "Kian Rostami"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای رابط‌های صوتی برای کاربران سالمند است. با تحلیل نیازمندی‌های واقعی حوزهٔ تعامل انسان و کامپیوتر، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.8957/voice-interfaces-for-eld.2021.431",
+    "keywords": [
+      "تجربه کاربری",
+      "دسترس‌پذیری"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "BookChapter",
+    "sourceUrl": null,
+    "pdfFileId": "11c3b7f5-fe5d-4a62-b69b-3518c82ba1d5",
+    "isDeleted": false,
+    "createdAt": "2026-04-22T18:20:01Z",
+    "updatedAt": "2026-04-22T18:20:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "875bf8ee-f93c-43b8-893d-9a161dd14ce2",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "Gamification in Online Learning Platforms",
+    "authors": [
+      "Saman Sharifi",
+      "Sara Rostami",
+      "Ghazal Ahmadi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای بازی‌وارسازی در سکوهای یادگیری برخط است. با تحلیل نیازمندی‌های واقعی حوزهٔ تعامل انسان و کامپیوتر، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.9301/gamification-in-online-l.2022.969",
+    "keywords": [
+      "دسترس‌پذیری",
+      "طراحی رابط",
+      "تجربه کاربری"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.9301/gamification-in-online-l.2022.969",
+    "pdfFileId": "bc26947b-124e-4297-9759-e33a752d8ca3",
+    "isDeleted": false,
+    "createdAt": "2026-05-14T10:48:01Z",
+    "updatedAt": "2026-05-14T10:48:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "40996e29-2735-4d9d-b1bf-940483503c8a",
+    "ownerId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "بار شناختی راهبردهای اعلان",
+    "authors": [
+      "الهام شریفی",
+      "مریم امیری"
+    ],
+    "abstract": "چالش اصلی در تعامل انسان و کامپیوتر، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر بار شناختی راهبردهای اعلان، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.7270/cognitive-load-of-notifi.2022.640",
+    "keywords": [
+      "کاربردپذیری",
+      "طراحی رابط",
+      "دسترس‌پذیری"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Thesis",
+    "sourceUrl": "https://doi.org/10.7270/cognitive-load-of-notifi.2022.640",
+    "pdfFileId": "66afdae6-8c22-4594-8c82-9d8ddf56a871",
+    "isDeleted": false,
+    "createdAt": "2026-11-23T08:43:01Z",
+    "updatedAt": "2026-12-02T10:52:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "01a598ed-8cc1-42c7-8d52-146974c7c93e",
+    "ownerId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "Designing for Digital Wellbeing",
+    "authors": [
+      "Ali Shahbazi",
+      "Kian Mohammadi",
+      "Pouya Fallah",
+      "Shima Nouri"
+    ],
+    "abstract": "چالش اصلی در تعامل انسان و کامپیوتر، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر طراحی برای تندرستی دیجیتال، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.3601/designing-for-digital-we.2026.418",
+    "keywords": [
+      "تجربه کاربری",
+      "کاربردپذیری",
+      "دسترس‌پذیری"
+    ],
+    "publicationYear": 2026,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.3601/designing-for-digital-we.2026.418",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-02-24T17:18:01Z",
+    "updatedAt": "2026-07-03T17:47:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "5c1008ec-94f0-46a4-86e8-308437fb4441",
+    "ownerId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "بوهای ریزسرویس: تشخیص و بازآرایی",
+    "authors": [
+      "حامد نوری",
+      "یاسمن ملکی",
+      "پریسا رحیمی",
+      "فرزاد شهبازی"
+    ],
+    "abstract": "در این پژوهش، بوهای ریزسرویس: تشخیص و بازآرایی با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ مهندسی نرم‌افزار طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": null,
+    "keywords": [
+      "بازآرایی",
+      "DevOps"
+    ],
+    "publicationYear": 2026,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "70f9fdf8-1ed0-45af-81fa-143a9db46e58",
+    "isDeleted": false,
+    "createdAt": "2026-07-26T17:49:01Z",
+    "updatedAt": "2026-07-26T17:49:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "3c57375f-2bb6-4758-9031-42dd6770c8d1",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "بدهی فنی در سامانه‌های مبتنی بر یادگیری ماشین",
+    "authors": [
+      "سارا احمدی",
+      "نگار جعفری",
+      "حامد شریفی"
+    ],
+    "abstract": "چالش اصلی در مهندسی نرم‌افزار، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر بدهی فنی در سامانه‌های مبتنی بر یادگیری ماشین، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.3133/technical-debt-in-ml-ena.2023.548",
+    "keywords": [
+      "بازآرایی",
+      "کیفیت کد"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.3133/technical-debt-in-ml-ena.2023.548",
+    "pdfFileId": "7f163bfa-e9d1-4f18-a98b-1a444e3bac64",
+    "isDeleted": false,
+    "createdAt": "2025-11-30T16:32:01Z",
+    "updatedAt": "2025-11-30T16:32:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "0e4845d2-857a-4e1d-aaa9-ba0bed5e565a",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "Automated Code Review with Large Language Models",
+    "authors": [
+      "Zahra Rezaei",
+      "Hasti Sharifi"
+    ],
+    "abstract": "در این پژوهش، بازبینی خودکار کد با مدل‌های زبانی بزرگ با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ مهندسی نرم‌افزار طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.7079/automated-code-review-wi.2020.667",
+    "keywords": [
+      "کیفیت کد",
+      "DevOps"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "3e860c26-d8c1-450d-ab7a-4629ce201f77",
+    "isDeleted": false,
+    "createdAt": "2026-04-01T08:59:01Z",
+    "updatedAt": "2026-04-01T08:59:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "d3f24d50-7231-4eb4-91df-aab44e85eaf2",
+    "ownerId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "آزمون‌های ناپایدار: ریشه‌ها و راهکارها",
+    "authors": [
+      "سارا موسوی",
+      "سامان محمدی"
+    ],
+    "abstract": "در این پژوهش، آزمون‌های ناپایدار: ریشه‌ها و راهکارها با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ مهندسی نرم‌افزار طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.1049/flaky-tests-root-causes-.2020.920",
+    "keywords": [
+      "آزمون",
+      "مهندسی نرم‌افزار"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Preprint",
+    "sourceUrl": null,
+    "pdfFileId": "8a457f05-0a99-4a91-bcf0-7e2a12309091",
+    "isDeleted": false,
+    "createdAt": "2026-08-18T11:45:01Z",
+    "updatedAt": "2026-08-18T11:45:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "d9c71cda-c2ee-48d2-8e25-126b2dc3f81f",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "مطالعهٔ تجربی پذیرش DevOps در شرکت‌های کوچک",
+    "authors": [
+      "پویا کریمی",
+      "هستی شریفی",
+      "سعید رستمی"
+    ],
+    "abstract": "در این پژوهش، مطالعهٔ تجربی پذیرش DevOps در شرکت‌های کوچک با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ مهندسی نرم‌افزار طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.2033/empirical-study-of-devop.2025.361",
+    "keywords": [
+      "بازآرایی",
+      "آزمون"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.2033/empirical-study-of-devop.2025.361",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-07-15T08:19:01Z",
+    "updatedAt": "2026-08-18T13:22:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "5aab5f52-2d01-4f40-b0d5-26511aca37e9",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "ثبت تصمیم‌های معماری در عمل",
+    "authors": [
+      "محمد احمدی",
+      "نگار توکلی",
+      "پریسا موسوی",
+      "سارا نوری"
+    ],
+    "abstract": "چالش اصلی در مهندسی نرم‌افزار، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر ثبت تصمیم‌های معماری در عمل، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "DevOps",
+      "بازآرایی",
+      "آزمون"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://dl.acm.org/doi/8395344",
+    "pdfFileId": "b06086e9-7acf-43e1-af91-abeeded8aa2f",
+    "isDeleted": true,
+    "createdAt": "2026-06-16T10:45:01Z",
+    "updatedAt": "2026-06-16T10:45:01Z",
+    "deletedAt": "2026-10-27T12:26:01Z"
+  },
+  {
+    "id": "ac187413-a18e-4737-9f2b-99a3c46cb338",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "Mutation Testing for JavaScript Projects",
+    "authors": [
+      "Behnam Rezaei",
+      "Sara Sharifi"
+    ],
+    "abstract": "در این پژوهش، آزمون جهش برای پروژه‌های جاوااسکریپت با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ مهندسی نرم‌افزار طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.9955/mutation-testing-for-jav.2018.489",
+    "keywords": [
+      "مهندسی نرم‌افزار",
+      "DevOps"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Thesis",
+    "sourceUrl": "https://doi.org/10.9955/mutation-testing-for-jav.2018.489",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-08-16T12:03:01Z",
+    "updatedAt": "2026-08-16T12:03:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "12af31e6-9cc4-411c-8465-8b0983bcc21c",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "Requirements Traceability with NLP",
+    "authors": [
+      "Pouya Sharifi",
+      "Hamed Heydari"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای ردیابی نیازمندی‌ها با پردازش زبان طبیعی است. با تحلیل نیازمندی‌های واقعی حوزهٔ مهندسی نرم‌افزار، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.9945/requirements-traceabilit.2025.421",
+    "keywords": [
+      "مهندسی نرم‌افزار",
+      "کیفیت کد"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "61bd4910-3443-4618-998e-54c35bdd228f",
+    "isDeleted": false,
+    "createdAt": "2026-06-30T20:02:01Z",
+    "updatedAt": "2026-06-30T20:02:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "83a6a49f-1de7-4c44-842f-86c793c7431d",
+    "ownerId": "752ee51c-2090-48b1-817e-18d3f4746d64",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "مهندسی نرم‌افزار سبز: بازآرایی آگاه به انرژی",
+    "authors": [
+      "یاسمن شهبازی",
+      "فرزاد قاسمی",
+      "رضا صادقی",
+      "حامد جعفری"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای مهندسی نرم‌افزار سبز: بازآرایی آگاه به انرژی است. با تحلیل نیازمندی‌های واقعی حوزهٔ مهندسی نرم‌افزار، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.2366/green-software-engineeri.2025.691",
+    "keywords": [
+      "کیفیت کد",
+      "DevOps"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "a7916b3c-349e-4e5f-ab7c-b85d7cc2e05b",
+    "isDeleted": false,
+    "createdAt": "2026-10-06T08:05:01Z",
+    "updatedAt": "2026-10-06T08:05:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "c841ce9e-b928-430c-b492-e90897370f3f",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "Edge-Cloud Orchestration for Latency-Critical Apps",
+    "authors": [
+      "Hamed Rostami",
+      "Behnam Rahimi"
+    ],
+    "abstract": "چالش اصلی در شبکه و سیستم‌های توزیع‌شده، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر هماهنگی لبه-ابر برای برنامه‌های حساس به تأخیر، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.4984/edge-cloud-orchestration.2019.989",
+    "keywords": [
+      "شبکه",
+      "رایانش لبه"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Thesis",
+    "sourceUrl": null,
+    "pdfFileId": "b42e4941-9264-4d4c-b60e-38bcd21cf4d2",
+    "isDeleted": false,
+    "createdAt": "2026-03-21T16:06:01Z",
+    "updatedAt": "2026-03-21T16:06:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "5f943654-7e12-4ddf-8895-78b343cb53e0",
+    "ownerId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "QUIC Performance over Satellite Links",
+    "authors": [
+      "Amir Jafari",
+      "Fatemeh Ahmadi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ کارایی QUIC روی لینک‌های ماهواره‌ای در بستر شبکه و سیستم‌های توزیع‌شده می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.3324/quic-performance-over-sa.2021.865",
+    "keywords": [
+      "شبکه",
+      "رایانش لبه"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://doi.org/10.3324/quic-performance-over-sa.2021.865",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-03-05T14:36:01Z",
+    "updatedAt": "2026-03-05T14:36:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "a1d88b90-2f2e-448e-ab70-36e3178b5904",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "Serverless Cold Starts: Measurement and Mitigation",
+    "authors": [
+      "Saeed Ghasemi"
+    ],
+    "abstract": "چالش اصلی در شبکه و سیستم‌های توزیع‌شده، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر شروع سرد بی‌سرور: اندازه‌گیری و کاهش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.3712/serverless-cold-starts-m.2022.555",
+    "keywords": [
+      "مقیاس‌پذیری",
+      "رایانش لبه",
+      "تأخیر"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Thesis",
+    "sourceUrl": null,
+    "pdfFileId": "a9b4e156-7cd6-40c6-98ae-4168399aeff3",
+    "isDeleted": false,
+    "createdAt": "2026-05-15T17:00:01Z",
+    "updatedAt": "2026-05-15T17:00:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "c8021278-0bd6-4f95-a3a7-325e4f39cfc0",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "اجماع در حضور افرازهای شبکهٔ بیزانسی",
+    "authors": [
+      "علی کاظمی",
+      "حسین امیری",
+      "پویا رستمی",
+      "یاسمن شریفی"
+    ],
+    "abstract": "در این پژوهش، اجماع در حضور افرازهای شبکهٔ بیزانسی با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ شبکه و سیستم‌های توزیع‌شده طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.2058/consensus-under-byzantin.2017.468",
+    "keywords": [
+      "شبکه",
+      "مقیاس‌پذیری"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Thesis",
+    "sourceUrl": null,
+    "pdfFileId": "9a4a8246-2723-4d19-ac7c-6f306c5f0497",
+    "isDeleted": false,
+    "createdAt": "2025-11-14T17:44:01Z",
+    "updatedAt": "2025-11-14T17:44:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "726bbbce-c82a-4abf-baab-9b209b1265a4",
+    "ownerId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "کش درون‌شبکه با سوئیچ‌های برنامه‌پذیر",
+    "authors": [
+      "فاطمه توکلی",
+      "یاسمن محمدی",
+      "بهنام رضایی",
+      "نازنین فلاح"
+    ],
+    "abstract": "در این پژوهش، کش درون‌شبکه با سوئیچ‌های برنامه‌پذیر با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ شبکه و سیستم‌های توزیع‌شده طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.9574/in-network-caching-with-.2018.537",
+    "keywords": [
+      "شبکه",
+      "سیستم توزیع‌شده",
+      "رایانش لبه"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://doi.org/10.9574/in-network-caching-with-.2018.537",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-05-03T11:34:01Z",
+    "updatedAt": "2026-05-03T11:34:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "acaa065b-dea8-418d-b203-fa0d4b7ea9cd",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "gRPC vs REST for Microservice Communication",
+    "authors": [
+      "Leila Sadeghi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای مقایسهٔ gRPC و REST برای ارتباط ریزسرویس‌ها است. با تحلیل نیازمندی‌های واقعی حوزهٔ شبکه و سیستم‌های توزیع‌شده، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.1377/grpc-vs-rest-for-microse.2017.230",
+    "keywords": [
+      "تأخیر",
+      "رایانش لبه",
+      "مقیاس‌پذیری"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.1377/grpc-vs-rest-for-microse.2017.230",
+    "pdfFileId": "d42ae471-0c7b-43c9-bc75-2c00f9f4bf15",
+    "isDeleted": false,
+    "createdAt": "2026-02-27T14:45:01Z",
+    "updatedAt": "2026-02-27T14:45:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "b9a5a134-1404-4d10-aed8-ea5ee0ab58b1",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "Time Synchronization in Distributed Databases",
+    "authors": [
+      "Aida Fallah",
+      "Mohammad Rostami",
+      "Fatemeh Ahmadi"
+    ],
+    "abstract": "در این پژوهش، همزمان‌سازی زمان در پایگاه‌های دادهٔ توزیع‌شده با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ شبکه و سیستم‌های توزیع‌شده طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.2425/time-synchronization-in-.2023.530",
+    "keywords": [
+      "رایانش لبه",
+      "مقیاس‌پذیری"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.2425/time-synchronization-in-.2023.530",
+    "pdfFileId": "171748cd-f951-4472-bbbb-1533cd2044cf",
+    "isDeleted": false,
+    "createdAt": "2026-08-05T13:30:01Z",
+    "updatedAt": "2026-10-24T13:58:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "e206e8ce-9dd7-4ba8-967e-afc6017531e2",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "5G Network Slicing: Isolation Guarantees",
+    "authors": [
+      "Saman Sharifi",
+      "Elham Rostami",
+      "Nima Jafari",
+      "Negar Fallah"
+    ],
+    "abstract": "در این پژوهش، برش‌زنی شبکهٔ 5G: تضمین‌های انزوا با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ شبکه و سیستم‌های توزیع‌شده طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.3979/5g-network-slicing-isola.2020.318",
+    "keywords": [
+      "شبکه",
+      "تأخیر"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.3979/5g-network-slicing-isola.2020.318",
+    "pdfFileId": "02066e3a-076b-4432-88e8-bc4fa7e1288d",
+    "isDeleted": false,
+    "createdAt": "2026-06-06T20:07:01Z",
+    "updatedAt": "2026-08-21T10:59:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "c2c8221c-c9ef-4ea9-866a-bbc81ef3886b",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "Energy-Proportional Datacenter Networking",
+    "authors": [
+      "Pouya Sharifi",
+      "Aida Ghasemi",
+      "Pouya Rahimi",
+      "Arash Nouri"
+    ],
+    "abstract": "در این پژوهش، شبکهٔ مرکز داده متناسب با انرژی با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ شبکه و سیستم‌های توزیع‌شده طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": null,
+    "keywords": [
+      "مقیاس‌پذیری",
+      "تأخیر"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Conference",
+    "sourceUrl": "https://arxiv.org/abs/4903205",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-08-08T13:27:01Z",
+    "updatedAt": "2026-08-08T13:27:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "61f59eae-2411-4d14-ac8d-17f44ea36973",
+    "ownerId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "categoryId": "35ac0bed-e97f-4572-86d2-1324a6cada72",
+    "title": "سیاست‌های مقیاس‌پذیری خودکار آگاه به هزینه",
+    "authors": [
+      "فاطمه ملکی"
+    ],
+    "abstract": "چالش اصلی در رایانش ابری، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر سیاست‌های مقیاس‌پذیری خودکار آگاه به هزینه، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "رایانش ابری",
+      "چندابر"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Conference",
+    "sourceUrl": "https://arxiv.org/abs/5247524",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-07-16T12:23:01Z",
+    "updatedAt": "2026-08-10T08:41:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "d33344dc-b13b-4a85-ba7c-413e0de54a2a",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "categoryId": "5fdc1b22-a3ec-4c06-93bb-26e40445ada4",
+    "title": "Energy Harvesting Sensor Networks",
+    "authors": [
+      "Shima Tavakoli"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای شبکه‌های حسگری برداشت انرژی است. با تحلیل نیازمندی‌های واقعی حوزهٔ اینترنت اشیا، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.4878/energy-harvesting-sensor.2018.104",
+    "keywords": [
+      "حسگر",
+      "اینترنت اشیا"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.4878/energy-harvesting-sensor.2018.104",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-11-22T16:34:01Z",
+    "updatedAt": "2026-11-22T16:34:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "aa54e2e5-4c2a-40ad-8d09-1edc3105de84",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "معماری‌های ترنسفورمر برای کشف علمی: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "سارا محمدی",
+      "نازنین شریفی",
+      "مهدی حسینی",
+      "مهدی کاظمی"
+    ],
+    "abstract": "در این پژوهش، معماری‌های ترنسفورمر برای کشف علمی: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ هوش مصنوعی طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.3437/transformer-architecture.2019.691",
+    "keywords": [
+      "استدلال",
+      "LLM",
+      "یادگیری عمیق"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://doi.org/10.3437/transformer-architecture.2019.691",
+    "pdfFileId": "80ead198-73ce-4c90-abfe-c3f5bbfcd3c7",
+    "isDeleted": false,
+    "createdAt": "2026-08-30T14:19:01Z",
+    "updatedAt": "2026-10-09T20:10:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "d01e478c-250b-491f-9d35-49780350c354",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Neuro-Symbolic Reasoning: A Survey: A Replication and Extension Study",
+    "authors": [
+      "Maryam Rahimi",
+      "Hamed Amiri",
+      "Maryam Ahmadi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای استدلال عصبی-نمادین: یک مرور جامع: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ هوش مصنوعی، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": null,
+    "keywords": [
+      "مدل زبانی",
+      "هوش مصنوعی",
+      "استدلال"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "36dedbbf-9c3d-45c7-b560-9e8056bdea5d",
+    "isDeleted": false,
+    "createdAt": "2026-12-01T17:14:01Z",
+    "updatedAt": "2026-12-01T17:14:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "a3271f0a-a1c8-4434-9f5f-b8b3dc290456",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Knowledge Graphs meet Large Language Models: A Replication and Extension Study",
+    "authors": [
+      "Parisa Karimi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ تلاقی گراف دانش و مدل‌های زبانی بزرگ: مطالعهٔ تکرار و گسترش در بستر هوش مصنوعی می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.4059/knowledge-graphs-meet-la.2018.747",
+    "keywords": [
+      "یادگیری عمیق",
+      "استدلال",
+      "هوش مصنوعی"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "cd25d2b6-4995-4263-830b-7057d3ab6f47",
+    "isDeleted": false,
+    "createdAt": "2026-03-15T10:37:01Z",
+    "updatedAt": "2026-03-15T10:37:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "04fd5e0b-5c49-4dc4-aeac-b7121289b59c",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Multi-Agent Cooperation under Uncertainty: A Replication and Extension Study",
+    "authors": [
+      "Fatemeh Kazemi"
+    ],
+    "abstract": "چالش اصلی در هوش مصنوعی، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر همکاری چندعامله در شرایط عدم قطعیت: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.5637/multi-agent-cooperation-.2026.375",
+    "keywords": [
+      "یادگیری عمیق",
+      "هوش مصنوعی"
+    ],
+    "publicationYear": 2026,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.5637/multi-agent-cooperation-.2026.375",
+    "pdfFileId": "8d6d04e0-47a6-4c3c-bc65-4581cc581905",
+    "isDeleted": false,
+    "createdAt": "2026-01-12T18:44:01Z",
+    "updatedAt": "2026-01-12T18:44:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "0093c6d0-e7aa-4e43-9425-6ef131f8ba83",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "استنتاج علّی در خطوط لولهٔ یادگیری ماشین: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "محمد فلاح"
+    ],
+    "abstract": "این مقاله به مسئلهٔ استنتاج علّی در خطوط لولهٔ یادگیری ماشین: مطالعهٔ تکرار و گسترش در بستر هوش مصنوعی می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.6857/causal-inference-in-mach.2020.670",
+    "keywords": [
+      "استدلال",
+      "یادگیری عمیق"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Preprint",
+    "sourceUrl": null,
+    "pdfFileId": "31a83405-95fd-4321-a62b-60125792bcca",
+    "isDeleted": false,
+    "createdAt": "2026-08-02T17:49:01Z",
+    "updatedAt": "2026-08-02T17:49:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "7cd3d250-f752-4164-88d1-3c217288c193",
+    "ownerId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "AI Alignment: Challenges and Perspectives: A Replication and Extension Study",
+    "authors": [
+      "Nazanin Ahmadi",
+      "Sara Sadeghi"
+    ],
+    "abstract": "در این پژوهش، هم‌راستاسازی هوش مصنوعی: چالش‌ها و چشم‌اندازها: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ هوش مصنوعی طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": null,
+    "keywords": [
+      "LLM",
+      "AI"
+    ],
+    "publicationYear": 2026,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://dl.acm.org/doi/1710058",
+    "pdfFileId": "3a25f5c8-00f8-40d6-a4b2-d4cc930c3725",
+    "isDeleted": false,
+    "createdAt": "2026-02-17T16:13:01Z",
+    "updatedAt": "2026-02-17T16:13:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "405b019b-ce73-4b53-8d86-d00dd998dd51",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "4685badb-c873-4e60-b497-ad6e6536798c",
+    "title": "Robustness of Vision-Language Models: A Replication and Extension Study",
+    "authors": [
+      "Farzad Nouri"
+    ],
+    "abstract": "در این پژوهش، استواری مدل‌های بینایی-زبانی: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ هوش مصنوعی طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.1084/robustness-of-vision-lan.2021.748",
+    "keywords": [
+      "AI",
+      "مدل زبانی"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "76a338f6-a54a-49fd-a647-976fe10d19a7",
+    "isDeleted": false,
+    "createdAt": "2026-03-26T16:45:01Z",
+    "updatedAt": "2026-10-04T20:06:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "865a6ef7-5604-4ef2-8600-3bf1dc7b1e5f",
+    "ownerId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Gradient Boosting for Tabular Data: An Empirical Study: A Replication and Extension Study",
+    "authors": [
+      "Yasaman Ghasemi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ مطالعهٔ تجربی گرادیان بوستینگ روی داده‌های جدولی: مطالعهٔ تکرار و گسترش در بستر یادگیری ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.2703/gradient-boosting-for-ta.2019.995",
+    "keywords": [
+      "داده‌کاوی",
+      "ML"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "8f9c7ab2-cc6f-449a-8697-5975447c5f26",
+    "isDeleted": false,
+    "createdAt": "2026-10-16T12:44:01Z",
+    "updatedAt": "2026-10-16T12:44:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "a113aaa3-677f-48fd-875d-cf1258d3485a",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Bayesian Optimization for Hyperparameter Search: A Replication and Extension Study",
+    "authors": [
+      "Pouya Heydari",
+      "Amir Jafari",
+      "Nazanin Kazemi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای بهینه‌سازی بیزی برای جست‌وجوی ابرپارامترها: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ یادگیری ماشین، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.4132/bayesian-optimization-fo.2022.312",
+    "keywords": [
+      "داده‌کاوی",
+      "یادگیری ماشین",
+      "دسته‌بندی"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.4132/bayesian-optimization-fo.2022.312",
+    "pdfFileId": "73aaba4d-cda4-4f0b-81af-fc96039b618b",
+    "isDeleted": false,
+    "createdAt": "2025-12-16T14:51:01Z",
+    "updatedAt": "2025-12-16T14:51:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "7284d1bc-b1cf-46f2-abeb-04e68b4439b2",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Time-Series Forecasting with Deep Ensembles: A Replication and Extension Study",
+    "authors": [
+      "Pouya Karimi",
+      "Elham Ahmadi",
+      "Elham Rostami"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای پیش‌بینی سری زمانی با گروه‌های عمیق: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ یادگیری ماشین، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": null,
+    "keywords": [
+      "ML",
+      "داده‌کاوی",
+      "بهینه‌سازی"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Thesis",
+    "sourceUrl": "https://arxiv.org/abs/7444999",
+    "pdfFileId": "dcba8e66-e7cb-4135-9841-813b15108689",
+    "isDeleted": false,
+    "createdAt": "2026-10-19T10:37:01Z",
+    "updatedAt": "2026-10-19T10:37:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "dcc49dd7-ae3d-4929-bcab-6051b01041a4",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Feature Selection via Mutual Information: A Replication and Extension Study",
+    "authors": [
+      "Fatemeh Ahmadi",
+      "Mehdi Sharifi",
+      "Leila Sadeghi",
+      "Amir Sadeghi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ انتخاب ویژگی با اطلاعات متقابل: مطالعهٔ تکرار و گسترش در بستر یادگیری ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.9781/feature-selection-via-mu.2019.429",
+    "keywords": [
+      "بهینه‌سازی",
+      "داده‌کاوی"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.9781/feature-selection-via-mu.2019.429",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-03-24T13:59:01Z",
+    "updatedAt": "2026-03-24T13:59:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "4a29de85-2614-4d88-9be5-f48e0f8f3fdc",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "تشخیص ناهنجاری در حسگرهای صنعتی: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "فاطمه حسینی"
+    ],
+    "abstract": "چالش اصلی در یادگیری ماشین، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر تشخیص ناهنجاری در حسگرهای صنعتی: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "ML",
+      "داده‌کاوی"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://arxiv.org/abs/7439242",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-09-13T17:25:01Z",
+    "updatedAt": "2026-09-13T17:25:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "ff166a17-ba02-41b5-86c8-7e959e7d9832",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Curriculum Learning Strategies for NMT: A Replication and Extension Study",
+    "authors": [
+      "Amir Karimi",
+      "Nima Ghasemi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ راهبردهای یادگیری برنامه‌درسی برای ترجمهٔ ماشینی: مطالعهٔ تکرار و گسترش در بستر یادگیری ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.1922/curriculum-learning-stra.2024.222",
+    "keywords": [
+      "بهینه‌سازی",
+      "داده‌کاوی"
+    ],
+    "publicationYear": 2024,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.1922/curriculum-learning-stra.2024.222",
+    "pdfFileId": "8fa6d106-0ed7-4b32-a6f0-da632e3a029d",
+    "isDeleted": false,
+    "createdAt": "2026-02-23T08:45:01Z",
+    "updatedAt": "2026-02-23T08:45:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "9e9e1b02-7740-4254-a693-7cba9ae60fe4",
+    "ownerId": "4a3ae9d5-6cfc-43b5-9182-a52f58049761",
+    "categoryId": "8052c181-96ef-4f12-ba2c-af9eb85589ea",
+    "title": "Fairness-Aware Classification Algorithms: A Replication and Extension Study",
+    "authors": [
+      "Amir Jafari",
+      "Nima Rostami",
+      "Saman Mohammadi",
+      "Ali Rezaei"
+    ],
+    "abstract": "این مقاله به مسئلهٔ الگوریتم‌های دسته‌بندی آگاه به انصاف: مطالعهٔ تکرار و گسترش در بستر یادگیری ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.7585/fairness-aware-classific.2023.529",
+    "keywords": [
+      "بهینه‌سازی",
+      "دسته‌بندی"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "cf71fda5-420f-42a3-9ef1-80d08a210294",
+    "isDeleted": false,
+    "createdAt": "2026-01-31T19:58:01Z",
+    "updatedAt": "2026-04-22T07:54:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "cffe69d9-71f3-4e20-8f80-67aa71a1d13f",
+    "ownerId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Low-Resource Machine Translation for Kurdish: A Replication and Extension Study",
+    "authors": [
+      "Arash Kazemi"
+    ],
+    "abstract": "در این پژوهش، ترجمهٔ ماشینی کم‌منبع برای زبان کردی: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ پردازش زبان طبیعی طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.4522/low-resource-machine-tra.2025.191",
+    "keywords": [
+      "پردازش زبان طبیعی",
+      "NLP",
+      "ترجمه ماشینی"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.4522/low-resource-machine-tra.2025.191",
+    "pdfFileId": "413e9280-26ab-4784-b78d-f3e5891f896d",
+    "isDeleted": true,
+    "createdAt": "2025-11-10T15:41:01Z",
+    "updatedAt": "2025-11-10T15:41:01Z",
+    "deletedAt": "2026-11-30T18:37:01Z"
+  },
+  {
+    "id": "bc5c7078-f181-42a4-81ac-9ed3b7c07e72",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Named Entity Recognition in Historical Texts: A Replication and Extension Study",
+    "authors": [
+      "Hasti Kazemi",
+      "Sara Jafari",
+      "Saman Sharifi"
+    ],
+    "abstract": "در این پژوهش، شناسایی موجودیت‌های نامدار در متون تاریخی: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ پردازش زبان طبیعی طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": null,
+    "keywords": [
+      "پردازش زبان طبیعی",
+      "زبان فارسی"
+    ],
+    "publicationYear": 2024,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://dl.acm.org/doi/4205806",
+    "pdfFileId": null,
+    "isDeleted": true,
+    "createdAt": "2026-05-25T08:04:01Z",
+    "updatedAt": "2026-05-25T08:04:01Z",
+    "deletedAt": "2026-10-12T17:02:01Z"
+  },
+  {
+    "id": "0053e27f-e1c4-4972-89eb-b284c3f7cc05",
+    "ownerId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Question Answering over Scientific Papers: A Replication and Extension Study",
+    "authors": [
+      "Amir Amiri"
+    ],
+    "abstract": "این مقاله به مسئلهٔ پرسش و پاسخ روی مقالات علمی: مطالعهٔ تکرار و گسترش در بستر پردازش زبان طبیعی می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.4220/question-answering-over-.2018.700",
+    "keywords": [
+      "پردازش زبان طبیعی",
+      "تحلیل احساسات",
+      "زبان فارسی"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.4220/question-answering-over-.2018.700",
+    "pdfFileId": "a4e245b3-6939-44f3-b23d-4aee4ca81447",
+    "isDeleted": false,
+    "createdAt": "2026-03-11T14:28:01Z",
+    "updatedAt": "2026-03-11T14:28:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "86bcb8a9-a3f4-41ff-97b8-7eaaf1eb6a0c",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Morphological Analysis of Agglutinative Languages: A Replication and Extension Study",
+    "authors": [
+      "Elham Karimi"
+    ],
+    "abstract": "چالش اصلی در پردازش زبان طبیعی، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر تحلیل صرفی زبان‌های پیوندی: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.7910/morphological-analysis-o.2022.181",
+    "keywords": [
+      "زبان فارسی",
+      "تحلیل احساسات",
+      "ترجمه ماشینی"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.7910/morphological-analysis-o.2022.181",
+    "pdfFileId": "57e173ec-3b62-474e-90a3-2c46c07744c3",
+    "isDeleted": false,
+    "createdAt": "2026-10-28T13:31:01Z",
+    "updatedAt": "2026-10-28T13:31:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "f6dc0165-31f1-42d8-acec-130fa5ea5400",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "Evaluating Hallucination in Abstractive Summaries: A Replication and Extension Study",
+    "authors": [
+      "Hossein Hosseini",
+      "Mohammad Mohammadi",
+      "Saeed Amiri"
+    ],
+    "abstract": "در این پژوهش، ارزیابی توهم در خلاصه‌های انتزاعی: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ پردازش زبان طبیعی طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.4175/evaluating-hallucination.2019.444",
+    "keywords": [
+      "ترجمه ماشینی",
+      "زبان فارسی",
+      "پردازش زبان طبیعی"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.4175/evaluating-hallucination.2019.444",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-11-05T08:26:01Z",
+    "updatedAt": "2026-11-30T13:30:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "fe12b2d4-72b2-4c6b-8143-0e271d2fa388",
+    "ownerId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "categoryId": "97cc5598-2874-4c0a-8c82-5a54a77dd45b",
+    "title": "پرسش‌وپاسخ بازیابی‌محور برای اسناد حقوقی: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "الهام فلاح",
+      "سینا صادقی",
+      "شیما حسینی",
+      "نگار محمدی"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای پرسش‌وپاسخ بازیابی‌محور برای اسناد حقوقی: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ پردازش زبان طبیعی، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.6645/retrieval-augmented-qa-f.2025.981",
+    "keywords": [
+      "ترجمه ماشینی",
+      "تحلیل احساسات",
+      "پردازش زبان طبیعی"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Preprint",
+    "sourceUrl": "https://doi.org/10.6645/retrieval-augmented-qa-f.2025.981",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-08-15T09:51:01Z",
+    "updatedAt": "2026-08-15T09:51:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "3c3b1333-08a7-4a5b-9290-4f9f373ee165",
+    "ownerId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Real-Time Object Detection on Edge Devices: A Replication and Extension Study",
+    "authors": [
+      "Parisa Amiri"
+    ],
+    "abstract": "در این پژوهش، تشخیص بلادرنگ اشیا روی دستگاه‌های لبه: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بینایی ماشین طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.8179/real-time-object-detecti.2018.696",
+    "keywords": [
+      "قطعه‌بندی",
+      "پردازش تصویر"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.8179/real-time-object-detecti.2018.696",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-08-28T07:56:01Z",
+    "updatedAt": "2026-08-28T07:56:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "b7c977f6-8c03-4e21-82d2-18915fe694f2",
+    "ownerId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Diffusion Models for Image Restoration: A Replication and Extension Study",
+    "authors": [
+      "Pouya Fallah",
+      "Fatemeh Rahimi"
+    ],
+    "abstract": "در این پژوهش، مدل‌های نفوذی برای بازسازی تصویر: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بینایی ماشین طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": null,
+    "keywords": [
+      "تشخیص اشیا",
+      "بینایی ماشین"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Journal",
+    "sourceUrl": "https://dl.acm.org/doi/6797651",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-06-04T13:35:01Z",
+    "updatedAt": "2026-06-04T13:35:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "60f39687-2853-4c4b-a82e-642221c840d3",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "3D Human Pose Estimation in the Wild: A Replication and Extension Study",
+    "authors": [
+      "Behnam Tavakoli",
+      "Sina Heydari"
+    ],
+    "abstract": "در این پژوهش، تخمین سه‌بعدی وضعیت بدن انسان در محیط واقعی: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بینایی ماشین طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.8074/3d-human-pose-estimation.2020.868",
+    "keywords": [
+      "پردازش تصویر",
+      "تشخیص اشیا",
+      "قطعه‌بندی"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "BookChapter",
+    "sourceUrl": null,
+    "pdfFileId": "30f27fa1-8961-4302-ab5c-a48a639f06c4",
+    "isDeleted": true,
+    "createdAt": "2026-07-14T16:53:01Z",
+    "updatedAt": "2026-07-14T16:53:01Z",
+    "deletedAt": "2026-11-22T17:12:01Z"
+  },
+  {
+    "id": "f0b7490e-2431-4b10-83d7-fa1dda1057b5",
+    "ownerId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Few-Shot Defect Detection in Manufacturing: A Replication and Extension Study",
+    "authors": [
+      "Leila Heydari",
+      "Nazanin Kazemi"
+    ],
+    "abstract": "چالش اصلی در بینایی ماشین، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر تشخیص عیب چندمونه‌ای در خط تولید: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "قطعه‌بندی",
+      "بینایی ماشین"
+    ],
+    "publicationYear": 2024,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://dl.acm.org/doi/9455361",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-04-23T08:06:01Z",
+    "updatedAt": "2026-04-23T08:06:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "62b539ca-7008-4254-860f-b66c031270f3",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Neural Radiance Fields for Cultural Heritage: A Replication and Extension Study",
+    "authors": [
+      "Saeed Ahmadi",
+      "Amir Ahmadi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای میدان‌های تابش عصبی برای میراث فرهنگی: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ بینایی ماشین، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.9240/neural-radiance-fields-f.2018.385",
+    "keywords": [
+      "تشخیص اشیا",
+      "پردازش تصویر"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.9240/neural-radiance-fields-f.2018.385",
+    "pdfFileId": "65fe5d4d-e6f2-494c-976c-4d568e6d0099",
+    "isDeleted": false,
+    "createdAt": "2026-10-02T17:16:01Z",
+    "updatedAt": "2026-11-30T16:48:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "88779639-f963-4679-9cce-861552bcb16c",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "Multispectral Imaging for Precision Agriculture: A Replication and Extension Study",
+    "authors": [
+      "Ghazal Mohammadi",
+      "Sara Kazemi",
+      "Yasaman Mousavi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ تصویربرداری چندطیفی برای کشاورزی دقیق: مطالعهٔ تکرار و گسترش در بستر بینایی ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.4463/multispectral-imaging-fo.2018.211",
+    "keywords": [
+      "پردازش تصویر"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "9ff1e01b-c7e8-4fd2-84f4-4d0a33cef705",
+    "isDeleted": false,
+    "createdAt": "2025-12-11T18:07:01Z",
+    "updatedAt": "2025-12-11T18:07:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "053e6960-b7a7-4158-bbca-643cb1fe1ae5",
+    "ownerId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "categoryId": "59d14199-ff66-4ac6-b695-2ba90f057869",
+    "title": "قطعه‌بندی پانوپتیک با انتشار پرس‌وجو: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "بهنام رستمی",
+      "حامد موسوی",
+      "نازنین رحیمی"
+    ],
+    "abstract": "این مقاله به مسئلهٔ قطعه‌بندی پانوپتیک با انتشار پرس‌وجو: مطالعهٔ تکرار و گسترش در بستر بینایی ماشین می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.1519/panoptic-segmentation-wi.2023.337",
+    "keywords": [
+      "تشخیص اشیا"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "282a48d1-b6d8-4005-99f2-e4351efe712e",
+    "isDeleted": false,
+    "createdAt": "2026-01-02T12:46:01Z",
+    "updatedAt": "2026-01-13T12:54:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "6755a4b7-1eda-45d5-a4ad-6df3cff93a7b",
+    "ownerId": "28f12768-bf37-4e0e-a9da-a0ef0abdcfc6",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Side-Channel Analysis of Embedded Crypto: A Replication and Extension Study",
+    "authors": [
+      "Shima Fallah"
+    ],
+    "abstract": "چالش اصلی در امنیت و رمزنگاری، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر تحلیل کانال جانبی رمزنگاری نهفته: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.9514/side-channel-analysis-of.2020.776",
+    "keywords": [
+      "امنیت",
+      "رمزنگاری"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Preprint",
+    "sourceUrl": null,
+    "pdfFileId": "06c62c3c-b1b5-46a9-82ee-f48807682d6b",
+    "isDeleted": false,
+    "createdAt": "2026-01-15T18:05:01Z",
+    "updatedAt": "2026-01-15T18:05:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "a95acab2-cc38-4427-8c9e-938b8fb3029d",
+    "ownerId": "28f12768-bf37-4e0e-a9da-a0ef0abdcfc6",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "تشخیص باج‌افزار با گراف فراخوان‌های سیستمی: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "پریسا قاسمی"
+    ],
+    "abstract": "این مقاله به مسئلهٔ تشخیص باج‌افزار با گراف فراخوان‌های سیستمی: مطالعهٔ تکرار و گسترش در بستر امنیت و رمزنگاری می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": null,
+    "keywords": [
+      "احراز هویت",
+      "امنیت"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Journal",
+    "sourceUrl": "https://ieeexplore.ieee.org/document/2630415",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2025-12-24T13:59:01Z",
+    "updatedAt": "2025-12-24T13:59:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "3c47cd96-25b1-4f1e-a7fb-d0025448669b",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Phishing URL Detection with Lexical Features: A Replication and Extension Study",
+    "authors": [
+      "Hasti Nouri",
+      "Saeed Rahimi",
+      "Yasaman Shahbazi"
+    ],
+    "abstract": "این مقاله به مسئلهٔ تشخیص نشانی‌های فیشینگ با ویژگی‌های واژگانی: مطالعهٔ تکرار و گسترش در بستر امنیت و رمزنگاری می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": null,
+    "keywords": [
+      "حریم خصوصی",
+      "رمزنگاری",
+      "احراز هویت"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Journal",
+    "sourceUrl": "https://dl.acm.org/doi/6171777",
+    "pdfFileId": "558820f3-ac82-471a-b4a3-94cb71db749a",
+    "isDeleted": true,
+    "createdAt": "2026-10-19T09:35:01Z",
+    "updatedAt": "2026-10-19T09:35:01Z",
+    "deletedAt": "2026-11-21T12:24:01Z"
+  },
+  {
+    "id": "cc0e64e7-307f-477b-91cc-41c0207ed27d",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Fuzzing Network Protocols: Lessons Learned: A Replication and Extension Study",
+    "authors": [
+      "Mohammad Rezaei",
+      "Hasti Nouri",
+      "Behnam Rostami"
+    ],
+    "abstract": "چالش اصلی در امنیت و رمزنگاری، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر فازینگ پروتکل‌های شبکه: درس‌آموخته‌ها: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.4393/fuzzing-network-protocol.2021.575",
+    "keywords": [
+      "حریم خصوصی",
+      "امنیت",
+      "رمزنگاری"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.4393/fuzzing-network-protocol.2021.575",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-01-14T07:26:01Z",
+    "updatedAt": "2026-01-14T07:26:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "91ee7046-955e-47b6-a704-e3a8cec56a98",
+    "ownerId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "تجمیع امن برای تحلیل فدرال: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "شیما جعفری",
+      "یاسمن رضایی",
+      "هستی صادقی",
+      "نگار حیدری"
+    ],
+    "abstract": "چالش اصلی در امنیت و رمزنگاری، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر تجمیع امن برای تحلیل فدرال: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "رمزنگاری",
+      "بدافزار",
+      "حریم خصوصی"
+    ],
+    "publicationYear": 2019,
+    "sourceType": "Conference",
+    "sourceUrl": "https://ieeexplore.ieee.org/document/4144365",
+    "pdfFileId": "ed810d24-6c24-4e82-b2b7-fafd6bc889d1",
+    "isDeleted": false,
+    "createdAt": "2026-02-03T08:58:01Z",
+    "updatedAt": "2026-02-03T08:58:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "487828f5-8fc3-4649-8a6c-f8e2418d01a9",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "categoryId": "87c06160-4b9b-458d-b0b2-f07efd52ffda",
+    "title": "Attribute-Based Encryption for Cloud Storage: A Replication and Extension Study",
+    "authors": [
+      "Elham Heydari",
+      "Mohammad Ahmadi"
+    ],
+    "abstract": "در این پژوهش، رمزنگاری مبتنی بر ویژگی برای ذخیره‌سازی ابری: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ امنیت و رمزنگاری طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.5727/attribute-based-encrypti.2025.462",
+    "keywords": [
+      "بدافزار",
+      "رمزنگاری"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Thesis",
+    "sourceUrl": null,
+    "pdfFileId": "cbeab1e9-ceaa-49a4-bd0a-45bc0f0750d4",
+    "isDeleted": false,
+    "createdAt": "2025-12-22T12:14:01Z",
+    "updatedAt": "2025-12-22T12:14:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "d2618b66-ed5c-48df-a58c-e11eac6acdec",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "Layer-2 Rollups: Security Trade-offs: A Replication and Extension Study",
+    "authors": [
+      "Mohammad Jafari"
+    ],
+    "abstract": "چالش اصلی در بلاک‌چین و دفترکل توزیع‌شده، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر رول‌آپ‌های لایهٔ دوم: مصالحه‌های امنیتی: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "دفترکل توزیع‌شده",
+      "رمزارز",
+      "بلاک‌چین"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Thesis",
+    "sourceUrl": "https://ieeexplore.ieee.org/document/6032661",
+    "pdfFileId": "c0367621-f84b-4d17-8fe6-ff4c16a29f6c",
+    "isDeleted": false,
+    "createdAt": "2025-12-07T09:25:01Z",
+    "updatedAt": "2025-12-07T09:25:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "fda61803-92ae-4765-9bbe-e2c00146ddcb",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "On-Chain Governance: An Empirical Analysis: A Replication and Extension Study",
+    "authors": [
+      "Parisa Rezaei"
+    ],
+    "abstract": "چالش اصلی در بلاک‌چین و دفترکل توزیع‌شده، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر حاکمیت درون‌زنجیره‌ای: تحلیل تجربی: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.6256/on-chain-governance-an-e.2026.723",
+    "keywords": [
+      "قرارداد هوشمند",
+      "بلاک‌چین"
+    ],
+    "publicationYear": 2026,
+    "sourceType": "BookChapter",
+    "sourceUrl": "https://doi.org/10.6256/on-chain-governance-an-e.2026.723",
+    "pdfFileId": "29b864a6-15d5-4a5c-a3d9-338a2c8c0bc5",
+    "isDeleted": false,
+    "createdAt": "2026-01-14T08:31:01Z",
+    "updatedAt": "2026-01-14T08:31:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "c8fc8236-6ba6-426e-a343-85f53be025f8",
+    "ownerId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "بازنگری توابع تأخیر پذیروارسی: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "سعید رستمی",
+      "هستی کاظمی"
+    ],
+    "abstract": "چالش اصلی در بلاک‌چین و دفترکل توزیع‌شده، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر بازنگری توابع تأخیر پذیروارسی: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.9263/verifiable-delay-functio.2022.588",
+    "keywords": [
+      "قرارداد هوشمند",
+      "بلاک‌چین"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Thesis",
+    "sourceUrl": "https://doi.org/10.9263/verifiable-delay-functio.2022.588",
+    "pdfFileId": "8574bc55-e187-43de-8a5e-2ca4fe4b8caa",
+    "isDeleted": false,
+    "createdAt": "2025-11-10T18:52:01Z",
+    "updatedAt": "2026-03-06T16:37:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "f18a8436-871f-48d4-8551-501deab088b4",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "categoryId": "9812fb3b-7664-44ee-b3dc-7ee6e46e1452",
+    "title": "Decentralized Identity with W3C DID: A Replication and Extension Study",
+    "authors": [
+      "Hossein Fallah",
+      "Leila Ahmadi",
+      "Yasaman Heydari",
+      "Mehdi Heydari"
+    ],
+    "abstract": "در این پژوهش، هویت غیرمتمرکز با استاندارد DID: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بلاک‌چین و دفترکل توزیع‌شده طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": null,
+    "keywords": [
+      "اجماع",
+      "دفترکل توزیع‌شده"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Thesis",
+    "sourceUrl": null,
+    "pdfFileId": "31b6f30e-a153-4bc9-86ff-638852c1abdf",
+    "isDeleted": false,
+    "createdAt": "2026-04-16T12:56:01Z",
+    "updatedAt": "2026-09-28T17:20:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "07305d82-6149-4f44-a929-d58a7fe1a0e8",
+    "ownerId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "Protein Structure Prediction beyond AlphaFold: A Replication and Extension Study",
+    "authors": [
+      "Mohammad Tavakoli"
+    ],
+    "abstract": "این مقاله به مسئلهٔ پیش‌بینی ساختار پروتئین فراتر از آلفافولد: مطالعهٔ تکرار و گسترش در بستر بیوانفورماتیک می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.3799/protein-structure-predic.2025.171",
+    "keywords": [
+      "ژنومیک",
+      "پروتئین",
+      "توالی‌یابی"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "e29d22a6-e731-4a71-bd6d-243ae3a8793a",
+    "isDeleted": false,
+    "createdAt": "2026-07-31T07:26:01Z",
+    "updatedAt": "2026-07-31T07:26:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "9c0471ab-6407-4bb5-9cf2-f98a9ff4aacb",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "Deep Learning for Genomic Variant Calling: A Replication and Extension Study",
+    "authors": [
+      "Maryam Tavakoli",
+      "Farzad Ghasemi",
+      "Hossein Jafari"
+    ],
+    "abstract": "چالش اصلی در بیوانفورماتیک، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر یادگیری عمیق برای فراخوانی واریانت ژنومی: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": "10.9241/deep-learning-for-genomi.2020.798",
+    "keywords": [
+      "بیوانفورماتیک",
+      "دارو"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.9241/deep-learning-for-genomi.2020.798",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-10-09T07:21:01Z",
+    "updatedAt": "2026-10-09T07:21:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "b8691df9-f21b-4d0d-94ca-8fabf0644016",
+    "ownerId": "75e79e42-b805-44a1-91be-8b8c05186714",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "Metagenomic Binning in Low-Coverage Samples: A Replication and Extension Study",
+    "authors": [
+      "Nazanin Ghasemi",
+      "Amir Mohammadi",
+      "Mehdi Sadeghi",
+      "Maryam Rezaei"
+    ],
+    "abstract": "این مقاله به مسئلهٔ بین‌بندی متاژنومی در نمونه‌های کم‌پوشش: مطالعهٔ تکرار و گسترش در بستر بیوانفورماتیک می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.9717/metagenomic-binning-in-l.2026.737",
+    "keywords": [
+      "پروتئین",
+      "بیوانفورماتیک"
+    ],
+    "publicationYear": 2026,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.9717/metagenomic-binning-in-l.2026.737",
+    "pdfFileId": "60bd72c6-9ae6-4ffd-970f-e93dd603e72b",
+    "isDeleted": false,
+    "createdAt": "2026-12-05T16:56:01Z",
+    "updatedAt": "2026-12-05T16:56:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "d8094bb0-9a1b-4b9e-8a22-d479dc7c5d15",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "استنتاج تبارزایی در مقیاس همه‌گیری: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "آیدا موسوی",
+      "امیر شهبازی",
+      "پریسا احمدی"
+    ],
+    "abstract": "این مقاله به مسئلهٔ استنتاج تبارزایی در مقیاس همه‌گیری: مطالعهٔ تکرار و گسترش در بستر بیوانفورماتیک می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.7163/phylogenetic-inference-a.2018.644",
+    "keywords": [
+      "بیوانفورماتیک",
+      "دارو",
+      "توالی‌یابی"
+    ],
+    "publicationYear": 2018,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.7163/phylogenetic-inference-a.2018.644",
+    "pdfFileId": "28baa7f1-c402-4800-9605-a71fbb184ffa",
+    "isDeleted": false,
+    "createdAt": "2026-09-08T11:56:01Z",
+    "updatedAt": "2026-12-06T14:58:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "e7ece81c-e32a-481e-994a-9ad11756ff26",
+    "ownerId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "categoryId": "14c20036-2e31-4c50-b8ed-b055ad521e5c",
+    "title": "طراحی پپتیدهای ضدمیکروبی با مدل‌های زبانی: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "سارا رضایی",
+      "سامان حسینی",
+      "پویا فلاح"
+    ],
+    "abstract": "در این پژوهش، طراحی پپتیدهای ضدمیکروبی با مدل‌های زبانی: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ بیوانفورماتیک طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.4480/antimicrobial-peptide-de.2023.813",
+    "keywords": [
+      "توالی‌یابی",
+      "بیوانفورماتیک",
+      "پروتئین"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "6d5288c5-3b47-4cb3-bf34-0ab7713202df",
+    "isDeleted": false,
+    "createdAt": "2026-09-16T14:16:01Z",
+    "updatedAt": "2026-09-16T14:16:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "221ae3f7-836e-4a63-994c-e2c794d7b04a",
+    "ownerId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "Dark Patterns in Mobile Apps: A Taxonomy: A Replication and Extension Study",
+    "authors": [
+      "Mehdi Shahbazi",
+      "Reza Ahmadi",
+      "Nazanin Mohammadi",
+      "Sina Hosseini"
+    ],
+    "abstract": "در این پژوهش، الگوهای تاریک در اپ‌های موبایل: یک رده‌بندی: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ تعامل انسان و کامپیوتر طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.5782/dark-patterns-in-mobile-.2026.217",
+    "keywords": [
+      "طراحی رابط",
+      "HCI",
+      "دسترس‌پذیری"
+    ],
+    "publicationYear": 2026,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.5782/dark-patterns-in-mobile-.2026.217",
+    "pdfFileId": "a103a947-e3af-4ef6-a4e4-bd01a1a3b12f",
+    "isDeleted": false,
+    "createdAt": "2026-12-04T16:58:01Z",
+    "updatedAt": "2026-12-04T16:58:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "f93d70e9-b0fb-48b6-a002-2ce4fb109e77",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "تنظیم اعتماد در همکاری انسان و هوش مصنوعی: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "فرزاد قاسمی",
+      "کیان رحیمی",
+      "آیدا حسینی"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای تنظیم اعتماد در همکاری انسان و هوش مصنوعی: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ تعامل انسان و کامپیوتر، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.7214/trust-calibration-in-hum.2023.792",
+    "keywords": [
+      "طراحی رابط",
+      "دسترس‌پذیری"
+    ],
+    "publicationYear": 2023,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.7214/trust-calibration-in-hum.2023.792",
+    "pdfFileId": "9096bb8d-9c78-4027-9408-6d8bfac9a161",
+    "isDeleted": true,
+    "createdAt": "2026-06-11T20:01:01Z",
+    "updatedAt": "2026-06-11T20:01:01Z",
+    "deletedAt": "2026-10-21T11:16:01Z"
+  },
+  {
+    "id": "66dd890b-82b0-4774-9c9b-8cea40c97046",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "رابط‌های صوتی برای کاربران سالمند: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "الهام شریفی",
+      "یاسمن رضایی",
+      "فاطمه حسینی",
+      "سینا محمدی"
+    ],
+    "abstract": "این مقاله به مسئلهٔ رابط‌های صوتی برای کاربران سالمند: مطالعهٔ تکرار و گسترش در بستر تعامل انسان و کامپیوتر می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": null,
+    "keywords": [
+      "طراحی رابط",
+      "تجربه کاربری",
+      "کاربردپذیری"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Conference",
+    "sourceUrl": "https://arxiv.org/abs/2506021",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-09-05T11:03:01Z",
+    "updatedAt": "2026-09-05T11:03:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "6e1c5ede-23ac-4cef-af56-d834808ddb4d",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "categoryId": "091d9690-f837-4466-8b67-6541c65490f7",
+    "title": "بار شناختی راهبردهای اعلان: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "نازنین احمدی",
+      "حامد محمدی",
+      "آیدا احمدی",
+      "هستی رضایی"
+    ],
+    "abstract": "در این پژوهش، بار شناختی راهبردهای اعلان: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ تعامل انسان و کامپیوتر طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.3752/cognitive-load-of-notifi.2021.221",
+    "keywords": [
+      "دسترس‌پذیری",
+      "طراحی رابط",
+      "HCI"
+    ],
+    "publicationYear": 2021,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.3752/cognitive-load-of-notifi.2021.221",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-05-28T10:37:01Z",
+    "updatedAt": "2026-05-28T10:37:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "41a74e96-dee1-4455-aa1c-fac2a757a95d",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "Microservice Smells: Detection and Refactoring: A Replication and Extension Study",
+    "authors": [
+      "Nima Rahimi",
+      "Fatemeh Maleki",
+      "Saeed Rahimi"
+    ],
+    "abstract": "در این پژوهش، بوهای ریزسرویس: تشخیص و بازآرایی: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ مهندسی نرم‌افزار طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.5584/microservice-smells-dete.2024.936",
+    "keywords": [
+      "DevOps",
+      "مهندسی نرم‌افزار",
+      "بازآرایی"
+    ],
+    "publicationYear": 2024,
+    "sourceType": "Journal",
+    "sourceUrl": null,
+    "pdfFileId": "2e405ea7-b044-461c-ab92-57728b20296a",
+    "isDeleted": true,
+    "createdAt": "2026-07-02T12:14:01Z",
+    "updatedAt": "2026-07-02T12:14:01Z",
+    "deletedAt": "2026-10-22T09:08:01Z"
+  },
+  {
+    "id": "4b3cc588-b535-486a-839c-52e3a7cbafeb",
+    "ownerId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "بازبینی خودکار کد با مدل‌های زبانی بزرگ: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "رضا ملکی"
+    ],
+    "abstract": "در این پژوهش، بازبینی خودکار کد با مدل‌های زبانی بزرگ: مطالعهٔ تکرار و گسترش با هدف بهبود کارایی و دقت بررسی شده است. روش پیشنهادی بر پایهٔ معماری‌های نوین در حوزهٔ مهندسی نرم‌افزار طراحی شده و روی چند مجموعه‌دادهٔ استاندارد ارزیابی می‌شود. نتایج آزمایش‌ها نشان می‌دهد روش ما در مقایسه با خطوط پایهٔ موجود به‌طور معناداری عملکرد بهتری دارد و در شرایط واقعی نیز پایدار باقی می‌ماند.",
+    "doi": "10.1116/automated-code-review-wi.2020.114",
+    "keywords": [
+      "DevOps",
+      "مهندسی نرم‌افزار",
+      "بازآرایی"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "d8746f01-4222-40ad-aa28-044e9dd58ba3",
+    "isDeleted": false,
+    "createdAt": "2026-11-05T08:50:01Z",
+    "updatedAt": "2026-11-05T08:50:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "52af5535-ab07-4519-a056-e4c323a05d48",
+    "ownerId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "Empirical Study of DevOps Adoption in SMEs: A Replication and Extension Study",
+    "authors": [
+      "Saeed Amiri",
+      "Negar Mohammadi",
+      "Saman Kazemi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای مطالعهٔ تجربی پذیرش DevOps در شرکت‌های کوچک: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ مهندسی نرم‌افزار، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.9503/empirical-study-of-devop.2022.394",
+    "keywords": [
+      "بازآرایی",
+      "آزمون",
+      "کیفیت کد"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Thesis",
+    "sourceUrl": "https://doi.org/10.9503/empirical-study-of-devop.2022.394",
+    "pdfFileId": "a0342872-45a6-4aaa-8b69-ed285d1fd9d7",
+    "isDeleted": false,
+    "createdAt": "2026-06-18T11:40:01Z",
+    "updatedAt": "2026-06-18T11:40:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "a92ab9a0-ba40-41dc-b7c3-051795029bf3",
+    "ownerId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "Mutation Testing for JavaScript Projects: A Replication and Extension Study",
+    "authors": [
+      "Pouya Nouri",
+      "Hossein Hosseini",
+      "Reza Nouri",
+      "Hasti Maleki"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای آزمون جهش برای پروژه‌های جاوااسکریپت: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ مهندسی نرم‌افزار، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": null,
+    "keywords": [
+      "DevOps",
+      "کیفیت کد"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Journal",
+    "sourceUrl": "https://dl.acm.org/doi/2335691",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-01-19T08:08:01Z",
+    "updatedAt": "2026-01-30T19:23:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "f71e3c1c-7509-4c42-8709-ecc9eaf6ce61",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "categoryId": "d904da20-f693-434d-9f99-27977867adac",
+    "title": "Green Software Engineering: Energy-Aware Refactoring: A Replication and Extension Study",
+    "authors": [
+      "Saman Sadeghi",
+      "Parisa Karimi",
+      "Negar Mohammadi",
+      "Hamed Karimi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای مهندسی نرم‌افزار سبز: بازآرایی آگاه به انرژی: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ مهندسی نرم‌افزار، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.8395/green-software-engineeri.2024.804",
+    "keywords": [
+      "مهندسی نرم‌افزار",
+      "کیفیت کد",
+      "آزمون"
+    ],
+    "publicationYear": 2024,
+    "sourceType": "Preprint",
+    "sourceUrl": null,
+    "pdfFileId": "9ec27f35-8950-4ed6-871e-1140af28ee1f",
+    "isDeleted": false,
+    "createdAt": "2026-03-19T16:30:01Z",
+    "updatedAt": "2026-03-19T16:30:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "76e9642d-0bde-43e4-8bc3-fc34db70b94d",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "QUIC Performance over Satellite Links: A Replication and Extension Study",
+    "authors": [
+      "Negar Hosseini"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای کارایی QUIC روی لینک‌های ماهواره‌ای: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ شبکه و سیستم‌های توزیع‌شده، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": null,
+    "keywords": [
+      "تأخیر",
+      "سیستم توزیع‌شده",
+      "مقیاس‌پذیری"
+    ],
+    "publicationYear": 2026,
+    "sourceType": "Conference",
+    "sourceUrl": "https://arxiv.org/abs/4135622",
+    "pdfFileId": null,
+    "isDeleted": false,
+    "createdAt": "2026-12-06T08:11:01Z",
+    "updatedAt": "2026-12-10T17:24:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "c8a2d921-4df1-4b97-81b9-696f53c4f052",
+    "ownerId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "Consensus under Byzantine Network Partitions: A Replication and Extension Study",
+    "authors": [
+      "Saeed Hosseini",
+      "Kian Tavakoli",
+      "Farzad Shahbazi",
+      "Kian Karimi"
+    ],
+    "abstract": "چالش اصلی در شبکه و سیستم‌های توزیع‌شده، مقیاس‌پذیری روش‌های موجود هنگام مواجهه با داده‌های حجیم است. این پژوهش با تمرکز بر اجماع در حضور افرازهای شبکهٔ بیزانسی: مطالعهٔ تکرار و گسترش، الگوریتمی توزیع‌شده و تحمل‌پذیر در برابر خطا پیشنهاد می‌کند. تحلیل نظری و آزمایش‌های گسترده نشان می‌دهد راهکار پیشنهادی با رشد داده‌ها به‌خوبی مقیاس می‌شود.",
+    "doi": null,
+    "keywords": [
+      "تأخیر",
+      "سیستم توزیع‌شده",
+      "مقیاس‌پذیری"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Conference",
+    "sourceUrl": "https://ieeexplore.ieee.org/document/6816855",
+    "pdfFileId": "44914437-6028-42c6-a6bc-20b5f845aa41",
+    "isDeleted": false,
+    "createdAt": "2026-04-21T11:59:01Z",
+    "updatedAt": "2026-04-21T11:59:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "4bc4a869-f31e-49e5-8dba-706e32e10671",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "مقایسهٔ gRPC و REST برای ارتباط ریزسرویس‌ها: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "رضا صادقی",
+      "پریسا شریفی"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای مقایسهٔ gRPC و REST برای ارتباط ریزسرویس‌ها: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ شبکه و سیستم‌های توزیع‌شده، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.4009/grpc-vs-rest-for-microse.2025.991",
+    "keywords": [
+      "مقیاس‌پذیری",
+      "رایانش لبه"
+    ],
+    "publicationYear": 2025,
+    "sourceType": "Conference",
+    "sourceUrl": "https://doi.org/10.4009/grpc-vs-rest-for-microse.2025.991",
+    "pdfFileId": "a7b0e536-a4c7-412a-a66f-557ab2f69278",
+    "isDeleted": false,
+    "createdAt": "2026-11-19T17:42:01Z",
+    "updatedAt": "2026-11-19T17:42:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "9557a64e-a2a0-4528-b416-fdcfa1427bef",
+    "ownerId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "categoryId": "fc27322f-6271-4189-ab5b-e259617ea6cc",
+    "title": "5G Network Slicing: Isolation Guarantees: A Replication and Extension Study",
+    "authors": [
+      "Maryam Amiri"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای برش‌زنی شبکهٔ 5G: تضمین‌های انزوا: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ شبکه و سیستم‌های توزیع‌شده، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.6584/5g-network-slicing-isola.2022.919",
+    "keywords": [
+      "مقیاس‌پذیری",
+      "رایانش لبه"
+    ],
+    "publicationYear": 2022,
+    "sourceType": "Conference",
+    "sourceUrl": null,
+    "pdfFileId": "79a3c0d0-5275-49db-abec-a20f2a96ead9",
+    "isDeleted": false,
+    "createdAt": "2026-01-01T20:05:01Z",
+    "updatedAt": "2026-01-01T20:05:01Z",
+    "deletedAt": null
+  },
+  {
+    "id": "4a8c6243-2df0-49d2-8d88-5b821839a0f7",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "categoryId": "35ac0bed-e97f-4572-86d2-1324a6cada72",
+    "title": "سیاست‌های مقیاس‌پذیری خودکار آگاه به هزینه: مطالعهٔ تکرار و گسترش",
+    "authors": [
+      "الهام فلاح"
+    ],
+    "abstract": "این مقاله به مسئلهٔ سیاست‌های مقیاس‌پذیری خودکار آگاه به هزینه: مطالعهٔ تکرار و گسترش در بستر رایانش ابری می‌پردازد. ابتدا مروری جامع بر کارهای پیشین ارائه می‌شود، سپس یک چارچوب جدید با پیچیدگی محاسباتی کمتر معرفی می‌گردد. ارزیابی تجربی روی داده‌های واقعی و مصنوعی، برتری رویکرد پیشنهادی را از نظر دقت، سرعت و مصرف منابع تأیید می‌کند.",
+    "doi": "10.4590/cost-aware-autoscaling-p.2017.851",
+    "keywords": [
+      "رایانش ابری",
+      "چندابر",
+      "مقیاس‌پذیری"
+    ],
+    "publicationYear": 2017,
+    "sourceType": "Preprint",
+    "sourceUrl": null,
+    "pdfFileId": "367c142f-ef0f-4c9f-8ad7-a1ed806a0b4f",
+    "isDeleted": true,
+    "createdAt": "2025-12-24T07:45:01Z",
+    "updatedAt": "2025-12-24T07:45:01Z",
+    "deletedAt": "2026-11-01T18:29:01Z"
+  },
+  {
+    "id": "51a061f4-89ec-49ed-979a-998bcbfe1c08",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "categoryId": "5fdc1b22-a3ec-4c06-93bb-26e40445ada4",
+    "title": "Lightweight Firmware Updates for IoT Fleets: A Replication and Extension Study",
+    "authors": [
+      "Hasti Shahbazi",
+      "Saman Rostami",
+      "Arash Sharifi"
+    ],
+    "abstract": "هدف این مطالعه، ارائهٔ رهیافتی عملی برای به‌روزرسانی سبک میان‌افزار برای ناوگان IoT: مطالعهٔ تکرار و گسترش است. با تحلیل نیازمندی‌های واقعی حوزهٔ اینترنت اشیا، سامانه‌ای طراحی و پیاده‌سازی شده که در ارزیابی میدانی، رضایت کاربران و کارایی فنی را هم‌زمان بهبود می‌دهد. محدودیت‌ها و مسیرهای پژوهش آینده نیز به‌تفصیل بحث شده‌اند.",
+    "doi": "10.2563/lightweight-firmware-upd.2020.926",
+    "keywords": [
+      "انرژی",
+      "اینترنت اشیا"
+    ],
+    "publicationYear": 2020,
+    "sourceType": "Journal",
+    "sourceUrl": "https://doi.org/10.2563/lightweight-firmware-upd.2020.926",
+    "pdfFileId": "4298d15e-a475-4ff2-aa35-4cf7bd129771",
+    "isDeleted": false,
+    "createdAt": "2026-05-20T17:32:01Z",
+    "updatedAt": "2026-05-30T07:36:01Z",
+    "deletedAt": null
+  }
+]

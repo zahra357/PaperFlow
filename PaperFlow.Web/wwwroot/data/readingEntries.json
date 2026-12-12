@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "0b1a9fe7-eec2-4078-8da8-08454da6dfe2",
+    "userId": "752ee51c-2090-48b1-817e-18d3f4746d64",
+    "articleId": "24e6c076-3007-43ee-8483-434d59ecabfb",
+    "readingStatus": 2,
+    "startedAt": "2026-08-27T04:23:01Z",
+    "completedAt": "2026-08-29T03:23:01Z",
+    "createdAt": "2026-08-26T15:23:01Z",
+    "updatedAt": "2026-08-29T03:23:01Z"
+  },
+  {
+    "id": "575e53d9-6d0f-4a53-a911-ba204b3c7964",
+    "userId": "752ee51c-2090-48b1-817e-18d3f4746d64",
+    "articleId": "c206cead-b118-40f0-9f1b-a4fe0723fdd0",
+    "readingStatus": 2,
+    "startedAt": "2026-11-22T19:58:01Z",
+    "completedAt": "2026-11-28T07:58:01Z",
+    "createdAt": "2026-11-22T09:58:01Z",
+    "updatedAt": "2026-11-28T07:58:01Z"
+  },
+  {
+    "id": "6e98fd74-6786-4684-84ea-51e4c6fa123c",
+    "userId": "752ee51c-2090-48b1-817e-18d3f4746d64",
+    "articleId": "83a6a49f-1de7-4c44-842f-86c793c7431d",
+    "readingStatus": 2,
+    "startedAt": "2026-10-26T14:36:01Z",
+    "completedAt": "2026-11-03T09:36:01Z",
+    "createdAt": "2026-10-26T10:36:01Z",
+    "updatedAt": "2026-11-03T09:36:01Z"
+  },
+  {
+    "id": "c17f93d4-e9f0-4744-b89b-a53822dc3a81",
+    "userId": "752ee51c-2090-48b1-817e-18d3f4746d64",
+    "articleId": "139c9490-cced-479b-b80e-a7ecd3292437",
+    "readingStatus": 1,
+    "startedAt": "2026-12-04T07:43:01Z",
+    "completedAt": null,
+    "createdAt": "2026-12-03T07:43:01Z",
+    "updatedAt": "2026-12-04T07:43:01Z"
+  },
+  {
+    "id": "e9ee554d-eaa1-4d33-a7b3-1f4c50cbcfe0",
+    "userId": "1a9dfd77-9e0a-4cb0-afa6-d01a43ddf13b",
+    "articleId": "8845ec96-ba34-42ce-958a-33d868c5b94a",
+    "readingStatus": 1,
+    "startedAt": "2026-12-05T20:28:01Z",
+    "completedAt": null,
+    "createdAt": "2026-12-05T18:28:01Z",
+    "updatedAt": "2026-12-05T20:28:01Z"
+  },
+  {
+    "id": "1f7e819a-c97b-4f9b-a965-879258ffb07d",
+    "userId": "1a9dfd77-9e0a-4cb0-afa6-d01a43ddf13b",
+    "articleId": "c3812137-d026-484b-8222-b6ed9a90e721",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-10-05T04:52:01Z",
+    "createdAt": "2026-09-30T09:52:01Z",
+    "updatedAt": "2026-10-05T04:52:01Z"
+  },
+  {
+    "id": "14e9c674-7825-4f11-894e-c05e59a2dd27",
+    "userId": "1a9dfd77-9e0a-4cb0-afa6-d01a43ddf13b",
+    "articleId": "c2c8221c-c9ef-4ea9-866a-bbc81ef3886b",
+    "readingStatus": 2,
+    "startedAt": "2026-10-23T07:27:01Z",
+    "completedAt": "2026-10-30T11:27:01Z",
+    "createdAt": "2026-10-22T12:27:01Z",
+    "updatedAt": "2026-10-30T11:27:01Z"
+  },
+  {
+    "id": "35e5c6b6-3a09-43db-81c3-3a533c32a435",
+    "userId": "1a9dfd77-9e0a-4cb0-afa6-d01a43ddf13b",
+    "articleId": "0093c6d0-e7aa-4e43-9425-6ef131f8ba83",
+    "readingStatus": 1,
+    "startedAt": "2026-09-09T20:49:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-09T12:49:01Z",
+    "updatedAt": "2026-09-09T20:49:01Z"
+  },
+  {
+    "id": "16bdda35-be1e-4415-8a82-d9b9647bef07",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "7001d3ba-e37a-4674-9275-64de0057bcc8",
+    "readingStatus": 2,
+    "startedAt": "2026-11-27T08:41:01Z",
+    "completedAt": "2026-12-02T07:41:01Z",
+    "createdAt": "2026-11-26T18:41:01Z",
+    "updatedAt": "2026-12-02T07:41:01Z"
+  },
+  {
+    "id": "38aa39b1-4948-4783-ad3f-92a8bf34613d",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "5e872ad6-9f48-471b-9ec2-3f735f01d8a7",
+    "readingStatus": 1,
+    "startedAt": "2026-09-20T21:53:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-20T10:53:01Z",
+    "updatedAt": "2026-09-20T21:53:01Z"
+  },
+  {
+    "id": "29f6003e-6dc6-471a-804f-deaab1afd808",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "93b2632a-33e8-4329-98bb-96d1ce4f830a",
+    "readingStatus": 2,
+    "startedAt": "2026-08-19T22:41:01Z",
+    "completedAt": "2026-08-25T19:41:01Z",
+    "createdAt": "2026-08-19T18:41:01Z",
+    "updatedAt": "2026-08-25T19:41:01Z"
+  },
+  {
+    "id": "0b6b5ea0-f223-4938-8c1b-2366b854016c",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "8f8f3d8d-6df7-4e60-80ec-8ae1c39a55a1",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-09-29T08:13:01Z",
+    "updatedAt": "2026-09-29T08:13:01Z"
+  },
+  {
+    "id": "b8480e52-3897-4668-a4f7-ca6fae124fe4",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "083fde68-9cd4-4768-bb90-d04a872ce25b",
+    "readingStatus": 2,
+    "startedAt": "2026-10-10T06:11:01Z",
+    "completedAt": "2026-10-13T11:11:01Z",
+    "createdAt": "2026-10-09T16:11:01Z",
+    "updatedAt": "2026-10-13T11:11:01Z"
+  },
+  {
+    "id": "98c4cc5c-62c4-439d-95cf-fabfd986b73a",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "f52e2140-9cfc-4932-b3f6-6be5358deb7f",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-09-06T09:18:01Z",
+    "updatedAt": "2026-09-06T09:18:01Z"
+  },
+  {
+    "id": "c7b56257-8c48-4266-a163-d59e24a5b6c0",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "6e30a8d9-1c93-4c67-b252-17a5569a3760",
+    "readingStatus": 1,
+    "startedAt": "2026-10-05T14:32:01Z",
+    "completedAt": null,
+    "createdAt": "2026-10-04T14:32:01Z",
+    "updatedAt": "2026-10-05T14:32:01Z"
+  },
+  {
+    "id": "aec80d2c-93cc-40ac-be88-59e281825cb4",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "26076292-a83c-4854-82a1-d931d27261c5",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-09-23T18:02:01Z",
+    "createdAt": "2026-09-18T11:02:01Z",
+    "updatedAt": "2026-09-23T18:02:01Z"
+  },
+  {
+    "id": "a62f6779-88b8-4d09-ab81-69e175205383",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "d598908f-5f16-4d3a-8819-257d0163568c",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-08T15:42:01Z",
+    "updatedAt": "2026-11-08T15:42:01Z"
+  },
+  {
+    "id": "1d4f1cfb-ba39-4756-8174-b3fa7835cba3",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "1b6ee468-3e28-4d72-907b-e63a4cb07747",
+    "readingStatus": 2,
+    "startedAt": "2026-11-13T20:17:01Z",
+    "completedAt": "2026-11-17T13:17:01Z",
+    "createdAt": "2026-11-13T18:17:01Z",
+    "updatedAt": "2026-11-17T13:17:01Z"
+  },
+  {
+    "id": "6ea9812c-b5b0-4322-8f4a-aacace88b830",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "9b12a4ee-584d-4a82-92fe-c8969b5afb01",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-09-19T15:35:01Z",
+    "updatedAt": "2026-09-19T15:35:01Z"
+  },
+  {
+    "id": "20d35578-cfbf-4006-9d61-4fc108e8b3f0",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "fc8eb97c-c052-4dfc-a395-459a00a5895f",
+    "readingStatus": 1,
+    "startedAt": "2026-09-19T21:08:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-18T20:08:01Z",
+    "updatedAt": "2026-09-19T21:08:01Z"
+  },
+  {
+    "id": "a37ad1b0-316e-4a9e-9185-a95e42e39d18",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "d55ac3c2-d73f-4522-beeb-6a83c0d5f70e",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-11-14T02:03:01Z",
+    "createdAt": "2026-11-12T08:03:01Z",
+    "updatedAt": "2026-11-14T02:03:01Z"
+  },
+  {
+    "id": "c0061c0c-3fa2-45b0-9e8a-4be7a1bbe888",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "c2d7eba3-618d-40f7-a97d-1d829401b992",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-02T12:23:01Z",
+    "updatedAt": "2026-11-02T12:23:01Z"
+  },
+  {
+    "id": "5e146337-d599-487a-8524-64736ad46602",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "f761bbcd-c7a1-4933-a69b-7e01db598001",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-09-22T17:03:01Z",
+    "updatedAt": "2026-09-22T17:03:01Z"
+  },
+  {
+    "id": "2a7d731f-3fe3-4aa1-9da9-f06f7407ac7e",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "3124109e-ea0b-4f6d-ae84-b8bb5dcab50e",
+    "readingStatus": 2,
+    "startedAt": "2026-08-22T00:57:01Z",
+    "completedAt": "2026-08-26T07:57:01Z",
+    "createdAt": "2026-08-21T14:57:01Z",
+    "updatedAt": "2026-08-26T07:57:01Z"
+  },
+  {
+    "id": "e0bb8bfe-0d34-40b2-a069-e0a89abbabe5",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "3c9f4d9d-e182-4a27-82a1-d83553c11946",
+    "readingStatus": 1,
+    "startedAt": "2026-08-18T07:37:01Z",
+    "completedAt": null,
+    "createdAt": "2026-08-17T13:37:01Z",
+    "updatedAt": "2026-08-18T07:37:01Z"
+  },
+  {
+    "id": "ec785230-42f3-46e8-9779-b9bbd88bd836",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "c3812137-d026-484b-8222-b6ed9a90e721",
+    "readingStatus": 2,
+    "startedAt": "2026-10-12T04:43:01Z",
+    "completedAt": "2026-10-16T18:43:01Z",
+    "createdAt": "2026-10-11T13:43:01Z",
+    "updatedAt": "2026-10-16T18:43:01Z"
+  },
+  {
+    "id": "3b8f432d-0f3b-4d69-97d0-2cd7c8f1c0cd",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "12af31e6-9cc4-411c-8465-8b0983bcc21c",
+    "readingStatus": 1,
+    "startedAt": "2026-08-20T18:06:01Z",
+    "completedAt": null,
+    "createdAt": "2026-08-19T19:06:01Z",
+    "updatedAt": "2026-08-20T18:06:01Z"
+  },
+  {
+    "id": "719aed3a-43f4-4055-b19d-faaf6a88f696",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "405b019b-ce73-4b53-8d86-d00dd998dd51",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-20T13:25:01Z",
+    "updatedAt": "2026-10-20T13:25:01Z"
+  },
+  {
+    "id": "f40a5c6f-4981-487a-9faa-8ead4db161d6",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "d2618b66-ed5c-48df-a58c-e11eac6acdec",
+    "readingStatus": 2,
+    "startedAt": "2026-10-18T23:51:01Z",
+    "completedAt": "2026-10-25T23:51:01Z",
+    "createdAt": "2026-10-18T17:51:01Z",
+    "updatedAt": "2026-10-25T23:51:01Z"
+  },
+  {
+    "id": "51845eef-f7d0-4cd9-b1d8-efee714cda5e",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "9c0471ab-6407-4bb5-9cf2-f98a9ff4aacb",
+    "readingStatus": 2,
+    "startedAt": "2026-10-26T15:35:01Z",
+    "completedAt": "2026-10-27T00:35:01Z",
+    "createdAt": "2026-10-26T13:35:01Z",
+    "updatedAt": "2026-10-27T00:35:01Z"
+  },
+  {
+    "id": "5e337530-d307-43cd-82c4-12318fe4e505",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "984374ac-8e7a-4442-9070-f031694485d6",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-11-14T00:04:01Z",
+    "createdAt": "2026-11-10T19:04:01Z",
+    "updatedAt": "2026-11-14T00:04:01Z"
+  },
+  {
+    "id": "31d8b878-60a9-4b30-88db-0f19926e014d",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "b6655e7c-daf8-4690-9d2b-f61e0a32fd0c",
+    "readingStatus": 2,
+    "startedAt": "2026-08-20T01:21:01Z",
+    "completedAt": "2026-08-23T00:21:01Z",
+    "createdAt": "2026-08-19T17:21:01Z",
+    "updatedAt": "2026-08-23T00:21:01Z"
+  },
+  {
+    "id": "9b7d137e-76fc-4b4e-bba7-5494d9052e30",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "a0dc0fc6-d576-4f9b-afbd-b35f34063f69",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-15T16:20:01Z",
+    "updatedAt": "2026-10-15T16:20:01Z"
+  },
+  {
+    "id": "de72dab0-46c7-4993-a74c-f67b6921ce6e",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "c2d9a2e0-5f11-467c-bcfe-0258c34344db",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-03T10:01:01Z",
+    "updatedAt": "2026-11-03T10:01:01Z"
+  },
+  {
+    "id": "7e178f1f-4528-480f-8b8c-b7f2ad13f56b",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "54de686e-eb7a-49db-89fd-a0c176317dcc",
+    "readingStatus": 2,
+    "startedAt": "2026-11-05T19:11:01Z",
+    "completedAt": "2026-11-07T16:11:01Z",
+    "createdAt": "2026-11-05T18:11:01Z",
+    "updatedAt": "2026-11-07T16:11:01Z"
+  },
+  {
+    "id": "ec7361f5-ca6e-4dc8-bda7-4c1af36ac92c",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "8845ec96-ba34-42ce-958a-33d868c5b94a",
+    "readingStatus": 2,
+    "startedAt": "2026-10-29T06:39:01Z",
+    "completedAt": "2026-11-04T16:39:01Z",
+    "createdAt": "2026-10-28T12:39:01Z",
+    "updatedAt": "2026-11-04T16:39:01Z"
+  },
+  {
+    "id": "ab92ea10-a795-4988-8e0f-821be0979ff0",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "16180151-62d7-4e2d-b5ff-5d52debcb4ae",
+    "readingStatus": 1,
+    "startedAt": "2026-08-27T14:57:01Z",
+    "completedAt": null,
+    "createdAt": "2026-08-26T16:57:01Z",
+    "updatedAt": "2026-08-27T14:57:01Z"
+  },
+  {
+    "id": "054a8abd-6eb2-4b90-b9e2-62178d1755da",
+    "userId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "articleId": "e7ece81c-e32a-481e-994a-9ad11756ff26",
+    "readingStatus": 1,
+    "startedAt": "2026-11-23T00:21:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-21T13:21:01Z",
+    "updatedAt": "2026-11-23T00:21:01Z"
+  },
+  {
+    "id": "4eb6999c-ef44-4eab-bf5d-f801b7f0b31e",
+    "userId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "articleId": "9557a64e-a2a0-4528-b416-fdcfa1427bef",
+    "readingStatus": 1,
+    "startedAt": "2026-11-19T18:07:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-18T13:07:01Z",
+    "updatedAt": "2026-11-19T18:07:01Z"
+  },
+  {
+    "id": "5ee584a5-9fd1-469e-99c4-80e0ace89747",
+    "userId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "articleId": "7001d3ba-e37a-4674-9275-64de0057bcc8",
+    "readingStatus": 2,
+    "startedAt": "2026-08-27T04:38:01Z",
+    "completedAt": "2026-09-02T12:38:01Z",
+    "createdAt": "2026-08-26T14:38:01Z",
+    "updatedAt": "2026-09-02T12:38:01Z"
+  },
+  {
+    "id": "4546ab69-cb45-4f5c-b33e-606d6691f3c1",
+    "userId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "articleId": "a2bdc66b-1611-4131-9e98-ef479417aada",
+    "readingStatus": 2,
+    "startedAt": "2026-11-28T15:54:01Z",
+    "completedAt": "2026-12-02T09:54:01Z",
+    "createdAt": "2026-11-28T11:54:01Z",
+    "updatedAt": "2026-12-02T09:54:01Z"
+  },
+  {
+    "id": "dcb70013-ae3e-43f0-aaa2-9f9f22a5165f",
+    "userId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "articleId": "3c57375f-2bb6-4758-9031-42dd6770c8d1",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-09-12T16:10:01Z",
+    "updatedAt": "2026-09-12T16:10:01Z"
+  },
+  {
+    "id": "3934856c-5360-47a6-bb39-cfebada1d480",
+    "userId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "articleId": "a3271f0a-a1c8-4434-9f5f-b8b3dc290456",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-15T08:55:01Z",
+    "updatedAt": "2026-11-15T08:55:01Z"
+  },
+  {
+    "id": "d354f7e1-4453-44ec-8553-cf4f88162379",
+    "userId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "articleId": "4a29de85-2614-4d88-9be5-f48e0f8f3fdc",
+    "readingStatus": 1,
+    "startedAt": "2026-11-16T21:54:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-16T07:54:01Z",
+    "updatedAt": "2026-11-16T21:54:01Z"
+  },
+  {
+    "id": "7f37f1fc-3cb1-4152-9f9e-42080af08262",
+    "userId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "articleId": "cc0e64e7-307f-477b-91cc-41c0207ed27d",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-01T16:50:01Z",
+    "updatedAt": "2026-11-01T16:50:01Z"
+  },
+  {
+    "id": "cdb0ebc5-156a-4a77-aaac-d5daeb5cf432",
+    "userId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "articleId": "d8094bb0-9a1b-4b9e-8a22-d479dc7c5d15",
+    "readingStatus": 2,
+    "startedAt": "2026-11-01T12:55:01Z",
+    "completedAt": "2026-11-02T16:55:01Z",
+    "createdAt": "2026-10-31T18:55:01Z",
+    "updatedAt": "2026-11-02T16:55:01Z"
+  },
+  {
+    "id": "58c9b44c-c4a3-4480-b968-ae757f2e5c96",
+    "userId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "articleId": "f52e2140-9cfc-4932-b3f6-6be5358deb7f",
+    "readingStatus": 2,
+    "startedAt": "2026-10-24T12:23:01Z",
+    "completedAt": "2026-10-25T09:23:01Z",
+    "createdAt": "2026-10-24T10:23:01Z",
+    "updatedAt": "2026-10-25T09:23:01Z"
+  },
+  {
+    "id": "ac2f3b03-2005-48eb-a23e-e22cd9df452f",
+    "userId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "articleId": "f761bbcd-c7a1-4933-a69b-7e01db598001",
+    "readingStatus": 2,
+    "startedAt": "2026-11-26T01:30:01Z",
+    "completedAt": "2026-12-02T19:30:01Z",
+    "createdAt": "2026-11-25T19:30:01Z",
+    "updatedAt": "2026-12-02T19:30:01Z"
+  },
+  {
+    "id": "d1cf91db-562d-441c-b585-b9794d08236c",
+    "userId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "articleId": "5c1008ec-94f0-46a4-86e8-308437fb4441",
+    "readingStatus": 2,
+    "startedAt": "2026-11-18T00:26:01Z",
+    "completedAt": "2026-11-24T09:26:01Z",
+    "createdAt": "2026-11-17T15:26:01Z",
+    "updatedAt": "2026-11-24T09:26:01Z"
+  },
+  {
+    "id": "eb371f44-50fd-4d4d-bf40-3442f4d66d9c",
+    "userId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "articleId": "5e872ad6-9f48-471b-9ec2-3f735f01d8a7",
+    "readingStatus": 1,
+    "startedAt": "2026-08-21T23:42:01Z",
+    "completedAt": null,
+    "createdAt": "2026-08-21T14:42:01Z",
+    "updatedAt": "2026-08-21T23:42:01Z"
+  },
+  {
+    "id": "616635ef-4b9f-4fd4-9e1b-7317c1044d66",
+    "userId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "articleId": "8845ec96-ba34-42ce-958a-33d868c5b94a",
+    "readingStatus": 1,
+    "startedAt": "2026-10-04T20:23:01Z",
+    "completedAt": null,
+    "createdAt": "2026-10-03T10:23:01Z",
+    "updatedAt": "2026-10-04T20:23:01Z"
+  },
+  {
+    "id": "fdf88272-964e-4a82-b19a-475d8db4a14f",
+    "userId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "articleId": "139c9490-cced-479b-b80e-a7ecd3292437",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-29T12:54:01Z",
+    "updatedAt": "2026-10-29T12:54:01Z"
+  },
+  {
+    "id": "60d24091-096f-42c5-945a-7d70a7a12d19",
+    "userId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "articleId": "7284d1bc-b1cf-46f2-abeb-04e68b4439b2",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-02T16:49:01Z",
+    "updatedAt": "2026-10-02T16:49:01Z"
+  },
+  {
+    "id": "335c224e-ce57-45ac-99a6-622e47db8d30",
+    "userId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "articleId": "66dd890b-82b0-4774-9c9b-8cea40c97046",
+    "readingStatus": 2,
+    "startedAt": "2026-11-30T19:59:01Z",
+    "completedAt": "2026-12-06T11:59:01Z",
+    "createdAt": "2026-11-30T13:59:01Z",
+    "updatedAt": "2026-12-06T11:59:01Z"
+  },
+  {
+    "id": "bf3a5b6f-8140-45ea-a7b3-dbb4269c2dc3",
+    "userId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "articleId": "3c3b1333-08a7-4a5b-9290-4f9f373ee165",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-09-08T15:28:01Z",
+    "createdAt": "2026-09-03T14:28:01Z",
+    "updatedAt": "2026-09-08T15:28:01Z"
+  },
+  {
+    "id": "88715add-94aa-4e66-b43e-cbad0d2895d0",
+    "userId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "articleId": "f18a8436-871f-48d4-8551-501deab088b4",
+    "readingStatus": 2,
+    "startedAt": "2026-10-13T19:15:01Z",
+    "completedAt": "2026-10-14T02:15:01Z",
+    "createdAt": "2026-10-13T18:15:01Z",
+    "updatedAt": "2026-10-14T02:15:01Z"
+  },
+  {
+    "id": "eb480cb0-f48e-483c-ba95-3d5ca8c03432",
+    "userId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "articleId": "93b2632a-33e8-4329-98bb-96d1ce4f830a",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-24T10:50:01Z",
+    "updatedAt": "2026-10-24T10:50:01Z"
+  },
+  {
+    "id": "3d77ac64-96e4-43a5-b42f-3a163f565ec9",
+    "userId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "articleId": "5ccd367f-34d4-45f6-b224-382d676c4a94",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-26T16:48:01Z",
+    "updatedAt": "2026-11-26T16:48:01Z"
+  },
+  {
+    "id": "b92aebcb-8ed7-4a4f-b4db-2c256bb3a418",
+    "userId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "articleId": "50384217-c8d0-4b8d-acd4-6e7437fec593",
+    "readingStatus": 1,
+    "startedAt": "2026-08-21T01:01:01Z",
+    "completedAt": null,
+    "createdAt": "2026-08-20T08:01:01Z",
+    "updatedAt": "2026-08-21T01:01:01Z"
+  },
+  {
+    "id": "2ba07f4c-c5e9-45ef-9976-e02ae20bfb96",
+    "userId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "articleId": "51612013-9415-4d86-bd08-388b534173c9",
+    "readingStatus": 2,
+    "startedAt": "2026-10-01T19:56:01Z",
+    "completedAt": "2026-10-06T19:56:01Z",
+    "createdAt": "2026-10-01T14:56:01Z",
+    "updatedAt": "2026-10-06T19:56:01Z"
+  },
+  {
+    "id": "28b09ddb-13a9-4c93-8cf4-f4ebb9d8758c",
+    "userId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "articleId": "ecdca5fe-ec95-4d48-82ea-541126a2fea1",
+    "readingStatus": 2,
+    "startedAt": "2026-10-05T20:29:01Z",
+    "completedAt": "2026-10-12T02:29:01Z",
+    "createdAt": "2026-10-05T07:29:01Z",
+    "updatedAt": "2026-10-12T02:29:01Z"
+  },
+  {
+    "id": "10bce78d-e1e7-4ba6-81d8-12cf9ff6165f",
+    "userId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "articleId": "abb00bca-1618-4558-9277-a650aa77ecf5",
+    "readingStatus": 1,
+    "startedAt": "2026-09-07T06:27:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-06T14:27:01Z",
+    "updatedAt": "2026-09-07T06:27:01Z"
+  },
+  {
+    "id": "cb39eb6c-5a8f-446a-8d0a-785de1fd6426",
+    "userId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "articleId": "e206e8ce-9dd7-4ba8-967e-afc6017531e2",
+    "readingStatus": 2,
+    "startedAt": "2026-10-22T06:33:01Z",
+    "completedAt": "2026-10-29T07:33:01Z",
+    "createdAt": "2026-10-21T14:33:01Z",
+    "updatedAt": "2026-10-29T07:33:01Z"
+  },
+  {
+    "id": "058cabba-12d9-4054-8764-499941213299",
+    "userId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "articleId": "d8094bb0-9a1b-4b9e-8a22-d479dc7c5d15",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-12-07T15:19:01Z",
+    "updatedAt": "2026-12-07T15:19:01Z"
+  },
+  {
+    "id": "0d671e23-467b-446f-b617-ffd39c265261",
+    "userId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "articleId": "66dd890b-82b0-4774-9c9b-8cea40c97046",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-08-19T19:56:01Z",
+    "updatedAt": "2026-08-19T19:56:01Z"
+  },
+  {
+    "id": "652c1c19-83d4-4120-92d5-6510d86ba8df",
+    "userId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "articleId": "9d60a922-f30b-4343-b25a-5e413e6d37c8",
+    "readingStatus": 2,
+    "startedAt": "2026-08-19T09:14:01Z",
+    "completedAt": "2026-08-24T14:14:01Z",
+    "createdAt": "2026-08-18T20:14:01Z",
+    "updatedAt": "2026-08-24T14:14:01Z"
+  },
+  {
+    "id": "1c19dc3f-a132-437d-88f3-a85142be5b68",
+    "userId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "articleId": "2b42226b-fb0e-42bd-8f4c-cc24a75b6acf",
+    "readingStatus": 1,
+    "startedAt": "2026-09-09T11:29:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-08T19:29:01Z",
+    "updatedAt": "2026-09-09T11:29:01Z"
+  },
+  {
+    "id": "c3e2771c-d085-4f92-a09f-c91996a1d8de",
+    "userId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "articleId": "3ed6973c-5332-45a0-8ae4-77a4c7b3d1a8",
+    "readingStatus": 1,
+    "startedAt": "2026-11-11T16:47:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-11T15:47:01Z",
+    "updatedAt": "2026-11-11T16:47:01Z"
+  },
+  {
+    "id": "8c84eb64-b1a9-4496-beec-08d1a08b7919",
+    "userId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "articleId": "e07e56ea-93e0-4cec-963f-8c247cd2c191",
+    "readingStatus": 2,
+    "startedAt": "2026-10-10T04:25:01Z",
+    "completedAt": "2026-10-14T08:25:01Z",
+    "createdAt": "2026-10-09T19:25:01Z",
+    "updatedAt": "2026-10-14T08:25:01Z"
+  },
+  {
+    "id": "7715924c-8774-4726-9d2a-44b95b6bdf21",
+    "userId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "articleId": "04fd5e0b-5c49-4dc4-aeac-b7121289b59c",
+    "readingStatus": 1,
+    "startedAt": "2026-11-12T15:55:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-11T13:55:01Z",
+    "updatedAt": "2026-11-12T15:55:01Z"
+  },
+  {
+    "id": "ced350ee-9062-4f48-a499-c4a063cc66f5",
+    "userId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "articleId": "0093c6d0-e7aa-4e43-9425-6ef131f8ba83",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-03T14:40:01Z",
+    "updatedAt": "2026-10-03T14:40:01Z"
+  },
+  {
+    "id": "52a5864c-d734-4716-a43a-b7862f565253",
+    "userId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "articleId": "51a061f4-89ec-49ed-979a-998bcbfe1c08",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-12-09T01:42:01Z",
+    "createdAt": "2026-12-07T16:42:01Z",
+    "updatedAt": "2026-12-09T01:42:01Z"
+  },
+  {
+    "id": "ba0a6a23-d64c-46b3-a985-81ee952f0c33",
+    "userId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "articleId": "5e872ad6-9f48-471b-9ec2-3f735f01d8a7",
+    "readingStatus": 2,
+    "startedAt": "2026-10-06T20:14:01Z",
+    "completedAt": "2026-10-07T02:14:01Z",
+    "createdAt": "2026-10-06T19:14:01Z",
+    "updatedAt": "2026-10-07T02:14:01Z"
+  },
+  {
+    "id": "21259373-6942-44cb-b5c5-a0eeceacdfcf",
+    "userId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "articleId": "8f8f3d8d-6df7-4e60-80ec-8ae1c39a55a1",
+    "readingStatus": 2,
+    "startedAt": "2026-10-24T22:10:01Z",
+    "completedAt": "2026-11-01T15:10:01Z",
+    "createdAt": "2026-10-24T20:10:01Z",
+    "updatedAt": "2026-11-01T15:10:01Z"
+  },
+  {
+    "id": "9e38ba9f-a234-41a3-871f-f6ba1181c828",
+    "userId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "articleId": "f9614b66-7b52-4ea8-97ae-c47dafe44831",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-18T14:40:01Z",
+    "updatedAt": "2026-11-18T14:40:01Z"
+  },
+  {
+    "id": "6ceddfec-9fb1-43cb-a1a8-69c63d5c299d",
+    "userId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "articleId": "221ae3f7-836e-4a63-994c-e2c794d7b04a",
+    "readingStatus": 1,
+    "startedAt": "2026-10-27T08:57:01Z",
+    "completedAt": null,
+    "createdAt": "2026-10-26T11:57:01Z",
+    "updatedAt": "2026-10-27T08:57:01Z"
+  },
+  {
+    "id": "ca37055c-9caf-406b-a669-0e044a2d48c1",
+    "userId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "articleId": "4b3cc588-b535-486a-839c-52e3a7cbafeb",
+    "readingStatus": 2,
+    "startedAt": "2026-09-04T04:48:01Z",
+    "completedAt": "2026-09-09T04:48:01Z",
+    "createdAt": "2026-09-03T18:48:01Z",
+    "updatedAt": "2026-09-09T04:48:01Z"
+  },
+  {
+    "id": "9d336d8e-cfd0-4184-8c34-7e9ccc325a38",
+    "userId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "articleId": "50384217-c8d0-4b8d-acd4-6e7437fec593",
+    "readingStatus": 1,
+    "startedAt": "2026-08-22T02:58:01Z",
+    "completedAt": null,
+    "createdAt": "2026-08-20T15:58:01Z",
+    "updatedAt": "2026-08-22T02:58:01Z"
+  },
+  {
+    "id": "fae49d67-e94f-4e73-aa6c-933b67de5355",
+    "userId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "articleId": "40996e29-2735-4d9d-b1bf-940483503c8a",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-09-17T18:31:01Z",
+    "updatedAt": "2026-09-17T18:31:01Z"
+  },
+  {
+    "id": "0414b87e-3bc7-4b6f-8345-9a5f793b502d",
+    "userId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "articleId": "726bbbce-c82a-4abf-baab-9b209b1265a4",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-10-15T00:17:01Z",
+    "createdAt": "2026-10-11T08:17:01Z",
+    "updatedAt": "2026-10-15T00:17:01Z"
+  },
+  {
+    "id": "e54c6cd3-2b00-4acb-944d-ca2bc5fdbdab",
+    "userId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "articleId": "9776d8e6-e1df-4c8a-9f3e-c8fad0b18cb6",
+    "readingStatus": 2,
+    "startedAt": "2026-09-29T03:25:01Z",
+    "completedAt": "2026-10-02T00:25:01Z",
+    "createdAt": "2026-09-28T17:25:01Z",
+    "updatedAt": "2026-10-02T00:25:01Z"
+  },
+  {
+    "id": "253264a5-29f0-425c-92c5-4370197609c8",
+    "userId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "articleId": "ba937a9c-ee7e-42b7-8dde-464bc5d8b32b",
+    "readingStatus": 2,
+    "startedAt": "2026-11-06T07:37:01Z",
+    "completedAt": "2026-11-11T19:37:01Z",
+    "createdAt": "2026-11-05T18:37:01Z",
+    "updatedAt": "2026-11-11T19:37:01Z"
+  },
+  {
+    "id": "b83e252d-b8da-4ffa-ab94-2aa11913acc8",
+    "userId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "articleId": "4c65e050-75c8-491c-b6fc-8a6b00ad6704",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-15T08:01:01Z",
+    "updatedAt": "2026-11-15T08:01:01Z"
+  },
+  {
+    "id": "72601f55-990a-4460-bca4-5266f3936423",
+    "userId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "articleId": "ee0a6f60-16d9-4599-a3d7-1e29f7cba6d7",
+    "readingStatus": 1,
+    "startedAt": "2026-10-04T03:57:01Z",
+    "completedAt": null,
+    "createdAt": "2026-10-03T16:57:01Z",
+    "updatedAt": "2026-10-04T03:57:01Z"
+  },
+  {
+    "id": "780b40f0-a117-48f0-b62d-a03f7294db12",
+    "userId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "articleId": "5acd555e-23fc-4cfa-8039-e72ebfa22b3e",
+    "readingStatus": 2,
+    "startedAt": "2026-11-22T09:35:01Z",
+    "completedAt": "2026-11-29T14:35:01Z",
+    "createdAt": "2026-11-21T18:35:01Z",
+    "updatedAt": "2026-11-29T14:35:01Z"
+  },
+  {
+    "id": "1f213ea9-391c-42b0-8b7d-61f9fc46b156",
+    "userId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "articleId": "5f943654-7e12-4ddf-8895-78b343cb53e0",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-11-27T16:26:01Z",
+    "createdAt": "2026-11-24T13:26:01Z",
+    "updatedAt": "2026-11-27T16:26:01Z"
+  },
+  {
+    "id": "f2febbbd-2d4d-4e96-8d56-0b7e8dab714e",
+    "userId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "articleId": "f18a8436-871f-48d4-8551-501deab088b4",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-09-26T09:39:01Z",
+    "createdAt": "2026-09-20T16:39:01Z",
+    "updatedAt": "2026-09-26T09:39:01Z"
+  },
+  {
+    "id": "9fddc63f-7e2a-427d-aa38-23577cf1ba3c",
+    "userId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "articleId": "51a061f4-89ec-49ed-979a-998bcbfe1c08",
+    "readingStatus": 1,
+    "startedAt": "2026-11-20T10:14:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-19T20:14:01Z",
+    "updatedAt": "2026-11-20T10:14:01Z"
+  },
+  {
+    "id": "f2f5d644-40be-4867-b0ff-3222360576be",
+    "userId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "articleId": "5acd555e-23fc-4cfa-8039-e72ebfa22b3e",
+    "readingStatus": 1,
+    "startedAt": "2026-10-02T21:09:01Z",
+    "completedAt": null,
+    "createdAt": "2026-10-01T14:09:01Z",
+    "updatedAt": "2026-10-02T21:09:01Z"
+  },
+  {
+    "id": "80aba868-d90e-4194-95b0-75709236b5a4",
+    "userId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "articleId": "136c124b-0da7-422f-831e-61c1b8359bc0",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-08-28T14:45:01Z",
+    "updatedAt": "2026-08-28T14:45:01Z"
+  },
+  {
+    "id": "1620d184-9e87-499d-ad69-7e133e0ca87b",
+    "userId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "articleId": "acaa065b-dea8-418d-b203-fa0d4b7ea9cd",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-24T16:52:01Z",
+    "updatedAt": "2026-10-24T16:52:01Z"
+  },
+  {
+    "id": "6f007807-d5d7-4cca-8742-f5f65ce5e714",
+    "userId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "articleId": "62b539ca-7008-4254-860f-b66c031270f3",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-16T08:30:01Z",
+    "updatedAt": "2026-10-16T08:30:01Z"
+  },
+  {
+    "id": "adf70ab7-8543-49a0-bb2f-d26a894889af",
+    "userId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "articleId": "76e9642d-0bde-43e4-8bc3-fc34db70b94d",
+    "readingStatus": 2,
+    "startedAt": "2026-11-01T19:47:01Z",
+    "completedAt": "2026-11-09T12:47:01Z",
+    "createdAt": "2026-11-01T14:47:01Z",
+    "updatedAt": "2026-11-09T12:47:01Z"
+  },
+  {
+    "id": "3ff78655-caf9-44c2-97fa-ae2734a5c793",
+    "userId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "articleId": "7fd959b4-4565-4821-ad34-cd705ae149bb",
+    "readingStatus": 2,
+    "startedAt": "2026-10-04T03:16:01Z",
+    "completedAt": "2026-10-06T01:16:01Z",
+    "createdAt": "2026-10-03T07:16:01Z",
+    "updatedAt": "2026-10-06T01:16:01Z"
+  },
+  {
+    "id": "ca750923-e7ba-4a56-892e-c1296909c6e1",
+    "userId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "articleId": "4d08e86c-54ed-48f8-aea7-03e8b2bff3e8",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-23T19:17:01Z",
+    "updatedAt": "2026-11-23T19:17:01Z"
+  },
+  {
+    "id": "1373349d-8579-47c9-9d21-3a9979a86b08",
+    "userId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "articleId": "61f59eae-2411-4d14-ac8d-17f44ea36973",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-28T17:38:01Z",
+    "updatedAt": "2026-11-28T17:38:01Z"
+  },
+  {
+    "id": "f4170c2f-8ba8-4fb4-807e-c019efc8c4fa",
+    "userId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "articleId": "f0b7490e-2431-4b10-83d7-fa1dda1057b5",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-09T10:53:01Z",
+    "updatedAt": "2026-10-09T10:53:01Z"
+  },
+  {
+    "id": "f3a4556a-e6e1-44e3-a21e-23bee1d1ad6e",
+    "userId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "articleId": "c8fc8236-6ba6-426e-a343-85f53be025f8",
+    "readingStatus": 2,
+    "startedAt": "2026-10-11T10:08:01Z",
+    "completedAt": "2026-10-15T01:08:01Z",
+    "createdAt": "2026-10-10T18:08:01Z",
+    "updatedAt": "2026-10-15T01:08:01Z"
+  },
+  {
+    "id": "013c3213-1dfd-48ae-b8e1-b6df7f2ce855",
+    "userId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "articleId": "7001d3ba-e37a-4674-9275-64de0057bcc8",
+    "readingStatus": 2,
+    "startedAt": "2026-08-30T20:42:01Z",
+    "completedAt": "2026-09-01T04:42:01Z",
+    "createdAt": "2026-08-30T16:42:01Z",
+    "updatedAt": "2026-09-01T04:42:01Z"
+  },
+  {
+    "id": "9ff8e0c7-9134-4c7f-9f5c-0c4c30258127",
+    "userId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "articleId": "d012435d-c291-4dce-9355-e3e713242c07",
+    "readingStatus": 1,
+    "startedAt": "2026-10-02T18:49:01Z",
+    "completedAt": null,
+    "createdAt": "2026-10-02T10:49:01Z",
+    "updatedAt": "2026-10-02T18:49:01Z"
+  },
+  {
+    "id": "a4225cd5-21ab-4026-9389-e82c460e42a4",
+    "userId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "articleId": "21ce3b1e-0daa-47f0-bf98-3578cd776d9d",
+    "readingStatus": 2,
+    "startedAt": "2026-08-21T20:36:01Z",
+    "completedAt": "2026-08-23T13:36:01Z",
+    "createdAt": "2026-08-21T19:36:01Z",
+    "updatedAt": "2026-08-23T13:36:01Z"
+  },
+  {
+    "id": "ff71987c-9b80-4a77-a265-89bd9ba2e092",
+    "userId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "articleId": "54de686e-eb7a-49db-89fd-a0c176317dcc",
+    "readingStatus": 2,
+    "startedAt": "2026-10-30T07:04:01Z",
+    "completedAt": "2026-11-04T22:04:01Z",
+    "createdAt": "2026-10-29T15:04:01Z",
+    "updatedAt": "2026-11-04T22:04:01Z"
+  },
+  {
+    "id": "60107025-9788-489e-8633-805a42545679",
+    "userId": "28f12768-bf37-4e0e-a9da-a0ef0abdcfc6",
+    "articleId": "ed793bb1-5283-4d34-a575-54f2d6b0876b",
+    "readingStatus": 1,
+    "startedAt": "2026-08-17T16:25:01Z",
+    "completedAt": null,
+    "createdAt": "2026-08-17T07:25:01Z",
+    "updatedAt": "2026-08-17T16:25:01Z"
+  },
+  {
+    "id": "d0f4bdbe-32ca-4e63-956c-a7a1f21c7dda",
+    "userId": "28f12768-bf37-4e0e-a9da-a0ef0abdcfc6",
+    "articleId": "6755a4b7-1eda-45d5-a4ad-6df3cff93a7b",
+    "readingStatus": 1,
+    "startedAt": "2026-08-17T19:20:01Z",
+    "completedAt": null,
+    "createdAt": "2026-08-16T19:20:01Z",
+    "updatedAt": "2026-08-17T19:20:01Z"
+  },
+  {
+    "id": "d869425e-4215-4a9d-ab4a-e0b3b6ef836c",
+    "userId": "28f12768-bf37-4e0e-a9da-a0ef0abdcfc6",
+    "articleId": "a95acab2-cc38-4427-8c9e-938b8fb3029d",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-19T19:34:01Z",
+    "updatedAt": "2026-11-19T19:34:01Z"
+  },
+  {
+    "id": "947b1352-8746-4f7e-ab66-42ff9dbaf6a2",
+    "userId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "articleId": "b6655e7c-daf8-4690-9d2b-f61e0a32fd0c",
+    "readingStatus": 2,
+    "startedAt": "2026-10-02T02:44:01Z",
+    "completedAt": "2026-10-09T23:44:01Z",
+    "createdAt": "2026-10-01T19:44:01Z",
+    "updatedAt": "2026-10-09T23:44:01Z"
+  },
+  {
+    "id": "e14f3add-2b4f-46ab-a0d2-f971aaa91240",
+    "userId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "articleId": "ddf5622c-70a0-43cd-b7f0-a403e9c8141e",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-14T08:40:01Z",
+    "updatedAt": "2026-10-14T08:40:01Z"
+  },
+  {
+    "id": "158df5ba-cbf1-44b6-83f9-a13345b7577e",
+    "userId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "articleId": "dcc49dd7-ae3d-4929-bcab-6051b01041a4",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-09-26T19:24:01Z",
+    "updatedAt": "2026-09-26T19:24:01Z"
+  },
+  {
+    "id": "bd502ed1-ca49-46dc-b0a5-f4bfbcbd25f2",
+    "userId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "articleId": "ff166a17-ba02-41b5-86c8-7e959e7d9832",
+    "readingStatus": 2,
+    "startedAt": "2026-12-08T04:47:01Z",
+    "completedAt": "2026-12-11T19:14:01Z",
+    "createdAt": "2026-12-07T13:47:01Z",
+    "updatedAt": "2026-12-11T19:14:01Z"
+  },
+  {
+    "id": "ce26f61c-9748-4904-b57d-9145f7580fa8",
+    "userId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "articleId": "487828f5-8fc3-4649-8a6c-f8e2418d01a9",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-16T16:37:01Z",
+    "updatedAt": "2026-11-16T16:37:01Z"
+  },
+  {
+    "id": "4f6fa068-3aa8-48e9-845d-fb75b749928e",
+    "userId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "articleId": "4bc4a869-f31e-49e5-8dba-706e32e10671",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-18T08:57:01Z",
+    "updatedAt": "2026-11-18T08:57:01Z"
+  },
+  {
+    "id": "69a7dc02-abc3-4751-9f0f-2c373ef77acb",
+    "userId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "articleId": "26076292-a83c-4854-82a1-d931d27261c5",
+    "readingStatus": 1,
+    "startedAt": "2026-10-07T14:17:01Z",
+    "completedAt": null,
+    "createdAt": "2026-10-06T19:17:01Z",
+    "updatedAt": "2026-10-07T14:17:01Z"
+  },
+  {
+    "id": "cabf2bce-c141-4ace-ac03-6cd99bd7e44b",
+    "userId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "articleId": "98f9ada7-e605-48f9-9113-bc0cd244b744",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-01T12:51:01Z",
+    "updatedAt": "2026-10-01T12:51:01Z"
+  },
+  {
+    "id": "7f47c152-d77b-4723-a75f-a5b7b2861131",
+    "userId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "articleId": "875bf8ee-f93c-43b8-893d-9a161dd14ce2",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-31T16:26:01Z",
+    "updatedAt": "2026-10-31T16:26:01Z"
+  },
+  {
+    "id": "9d05d021-c612-4a53-a506-bc7db1f902ea",
+    "userId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "articleId": "c2c8221c-c9ef-4ea9-866a-bbc81ef3886b",
+    "readingStatus": 1,
+    "startedAt": "2026-11-06T12:51:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-06T10:51:01Z",
+    "updatedAt": "2026-11-06T12:51:01Z"
+  },
+  {
+    "id": "1160c779-f2bf-477a-b683-e1c9af4e0633",
+    "userId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "articleId": "d33344dc-b13b-4a85-ba7c-413e0de54a2a",
+    "readingStatus": 2,
+    "startedAt": "2026-08-24T09:56:01Z",
+    "completedAt": "2026-08-26T11:56:01Z",
+    "createdAt": "2026-08-23T14:56:01Z",
+    "updatedAt": "2026-08-26T11:56:01Z"
+  },
+  {
+    "id": "d0ce5dac-d297-4043-b584-e3f06b578abb",
+    "userId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "articleId": "f6dc0165-31f1-42d8-acec-130fa5ea5400",
+    "readingStatus": 2,
+    "startedAt": "2026-08-30T06:51:01Z",
+    "completedAt": "2026-08-30T13:51:01Z",
+    "createdAt": "2026-08-29T15:51:01Z",
+    "updatedAt": "2026-08-30T13:51:01Z"
+  },
+  {
+    "id": "76ed95e4-65c4-4063-8739-1f8b18c01830",
+    "userId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "articleId": "7cd3d250-f752-4164-88d1-3c217288c193",
+    "readingStatus": 2,
+    "startedAt": "2026-11-18T12:44:01Z",
+    "completedAt": "2026-11-26T15:44:01Z",
+    "createdAt": "2026-11-18T09:44:01Z",
+    "updatedAt": "2026-11-26T15:44:01Z"
+  },
+  {
+    "id": "9b4d9b59-4ed0-4a46-a4bb-af54f39375d7",
+    "userId": "75e79e42-b805-44a1-91be-8b8c05186714",
+    "articleId": "9776d8e6-e1df-4c8a-9f3e-c8fad0b18cb6",
+    "readingStatus": 2,
+    "startedAt": "2026-11-21T01:03:01Z",
+    "completedAt": "2026-11-21T09:03:01Z",
+    "createdAt": "2026-11-20T10:03:01Z",
+    "updatedAt": "2026-11-21T09:03:01Z"
+  },
+  {
+    "id": "70bc00b3-b463-44c7-b690-4f13fdfc91ec",
+    "userId": "75e79e42-b805-44a1-91be-8b8c05186714",
+    "articleId": "a2bdc66b-1611-4131-9e98-ef479417aada",
+    "readingStatus": 2,
+    "startedAt": "2026-08-22T09:08:01Z",
+    "completedAt": "2026-08-26T21:08:01Z",
+    "createdAt": "2026-08-21T14:08:01Z",
+    "updatedAt": "2026-08-26T21:08:01Z"
+  },
+  {
+    "id": "28167969-17fa-4b19-b95c-beb668889e25",
+    "userId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "articleId": "3afaf7bc-5348-487c-8556-359456f8644f",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-09-22T15:14:01Z",
+    "updatedAt": "2026-09-22T15:14:01Z"
+  },
+  {
+    "id": "1d6c8098-aa82-4bd6-ade5-7ec078351934",
+    "userId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "articleId": "b7c977f6-8c03-4e21-82d2-18915fe694f2",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-30T13:25:01Z",
+    "updatedAt": "2026-11-30T13:25:01Z"
+  },
+  {
+    "id": "1bfab5ed-f3c3-4f1d-98fa-c0bff9234f87",
+    "userId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "articleId": "c8a2d921-4df1-4b97-81b9-696f53c4f052",
+    "readingStatus": 2,
+    "startedAt": "2026-10-14T07:22:01Z",
+    "completedAt": "2026-10-18T22:22:01Z",
+    "createdAt": "2026-10-13T17:22:01Z",
+    "updatedAt": "2026-10-18T22:22:01Z"
+  },
+  {
+    "id": "300b1955-de43-49f3-9545-ca650d177f83",
+    "userId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "articleId": "b7809ac2-4cd1-4da4-922a-5022778a0fc2",
+    "readingStatus": 2,
+    "startedAt": "2026-09-12T05:28:01Z",
+    "completedAt": "2026-09-18T13:28:01Z",
+    "createdAt": "2026-09-11T15:28:01Z",
+    "updatedAt": "2026-09-18T13:28:01Z"
+  },
+  {
+    "id": "632d0395-c25a-46f3-9771-da5286abf206",
+    "userId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "articleId": "487828f5-8fc3-4649-8a6c-f8e2418d01a9",
+    "readingStatus": 1,
+    "startedAt": "2026-10-25T19:43:01Z",
+    "completedAt": null,
+    "createdAt": "2026-10-24T16:43:01Z",
+    "updatedAt": "2026-10-25T19:43:01Z"
+  },
+  {
+    "id": "fc441faf-7551-4b2f-be83-329f87c4cf53",
+    "userId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "articleId": "f71e3c1c-7509-4c42-8709-ecc9eaf6ce61",
+    "readingStatus": 2,
+    "startedAt": "2026-12-05T16:34:01Z",
+    "completedAt": "2026-12-08T11:34:01Z",
+    "createdAt": "2026-12-05T13:34:01Z",
+    "updatedAt": "2026-12-08T11:34:01Z"
+  },
+  {
+    "id": "136e0441-e5a0-4b8f-8207-d92f82077e80",
+    "userId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "articleId": "4c65e050-75c8-491c-b6fc-8a6b00ad6704",
+    "readingStatus": 1,
+    "startedAt": "2026-12-09T18:34:01Z",
+    "completedAt": null,
+    "createdAt": "2026-12-08T09:34:01Z",
+    "updatedAt": "2026-12-09T18:34:01Z"
+  },
+  {
+    "id": "269a4306-3bd4-4671-b8cb-b56bf950e90f",
+    "userId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "articleId": "ac187413-a18e-4737-9f2b-99a3c46cb338",
+    "readingStatus": 2,
+    "startedAt": "2026-11-19T07:01:01Z",
+    "completedAt": "2026-11-23T05:01:01Z",
+    "createdAt": "2026-11-18T14:01:01Z",
+    "updatedAt": "2026-11-23T05:01:01Z"
+  },
+  {
+    "id": "8053363b-36bd-4df8-a5b6-ec0a0abde476",
+    "userId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "articleId": "a1d88b90-2f2e-448e-ab70-36e3178b5904",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-09-22T17:18:01Z",
+    "updatedAt": "2026-09-22T17:18:01Z"
+  },
+  {
+    "id": "ccedbd7d-6da5-44be-ad1f-68f21c15530a",
+    "userId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "articleId": "88779639-f963-4679-9cce-861552bcb16c",
+    "readingStatus": 1,
+    "startedAt": "2026-11-26T09:34:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-25T19:34:01Z",
+    "updatedAt": "2026-11-26T09:34:01Z"
+  },
+  {
+    "id": "294ab894-4cc8-41dc-98bd-00f3fb82c3c7",
+    "userId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "articleId": "f18a8436-871f-48d4-8551-501deab088b4",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-27T14:17:01Z",
+    "updatedAt": "2026-10-27T14:17:01Z"
+  },
+  {
+    "id": "f3b34107-f799-40b3-a358-1283f8a3a0dd",
+    "userId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "articleId": "5e872ad6-9f48-471b-9ec2-3f735f01d8a7",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-11-23T13:45:01Z",
+    "createdAt": "2026-11-22T11:45:01Z",
+    "updatedAt": "2026-11-23T13:45:01Z"
+  },
+  {
+    "id": "e6f59f6a-6299-4468-bb27-877393de114c",
+    "userId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "articleId": "d3f24d50-7231-4eb4-91df-aab44e85eaf2",
+    "readingStatus": 2,
+    "startedAt": "2026-09-27T07:39:01Z",
+    "completedAt": "2026-10-03T09:39:01Z",
+    "createdAt": "2026-09-26T12:39:01Z",
+    "updatedAt": "2026-10-03T09:39:01Z"
+  },
+  {
+    "id": "4ce7bd43-2cba-4ec8-98e0-be3bb30b7d4d",
+    "userId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "articleId": "d2618b66-ed5c-48df-a58c-e11eac6acdec",
+    "readingStatus": 1,
+    "startedAt": "2026-09-10T23:52:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-10T16:52:01Z",
+    "updatedAt": "2026-09-10T23:52:01Z"
+  },
+  {
+    "id": "95b4f20a-da17-4404-87b2-11215fdcf833",
+    "userId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "articleId": "5f943654-7e12-4ddf-8895-78b343cb53e0",
+    "readingStatus": 1,
+    "startedAt": "2026-11-07T01:04:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-05T20:04:01Z",
+    "updatedAt": "2026-11-07T01:04:01Z"
+  },
+  {
+    "id": "2842ef99-2503-47bd-a353-4d918b76811a",
+    "userId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "articleId": "7cd3d250-f752-4164-88d1-3c217288c193",
+    "readingStatus": 2,
+    "startedAt": "2026-10-04T16:48:01Z",
+    "completedAt": "2026-10-11T16:48:01Z",
+    "createdAt": "2026-10-04T15:48:01Z",
+    "updatedAt": "2026-10-11T16:48:01Z"
+  },
+  {
+    "id": "d7fa45f4-96e8-4ead-8b05-863b9459ce26",
+    "userId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "articleId": "865a6ef7-5604-4ef2-8600-3bf1dc7b1e5f",
+    "readingStatus": 1,
+    "startedAt": "2026-09-30T23:49:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-30T09:49:01Z",
+    "updatedAt": "2026-09-30T23:49:01Z"
+  },
+  {
+    "id": "7724624c-5ab6-4741-bbe5-a6d6bafe1241",
+    "userId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "articleId": "0053e27f-e1c4-4972-89eb-b284c3f7cc05",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-24T12:17:01Z",
+    "updatedAt": "2026-10-24T12:17:01Z"
+  },
+  {
+    "id": "65f4c123-c246-461f-996c-87c77a6ab8a5",
+    "userId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "articleId": "91ee7046-955e-47b6-a704-e3a8cec56a98",
+    "readingStatus": 2,
+    "startedAt": "2026-11-08T09:54:01Z",
+    "completedAt": "2026-11-09T13:54:01Z",
+    "createdAt": "2026-11-07T14:54:01Z",
+    "updatedAt": "2026-11-09T13:54:01Z"
+  },
+  {
+    "id": "6d3c1bc3-3018-4ed9-8592-c8dafdb5ae15",
+    "userId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "articleId": "b8691df9-f21b-4d0d-94ca-8fabf0644016",
+    "readingStatus": 1,
+    "startedAt": "2026-10-11T03:11:01Z",
+    "completedAt": null,
+    "createdAt": "2026-10-10T19:11:01Z",
+    "updatedAt": "2026-10-11T03:11:01Z"
+  },
+  {
+    "id": "a0b8f6e0-7c89-42a5-a445-1eeaff4400d0",
+    "userId": "4a3ae9d5-6cfc-43b5-9182-a52f58049761",
+    "articleId": "9e9e1b02-7740-4254-a693-7cba9ae60fe4",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-09-15T10:11:01Z",
+    "updatedAt": "2026-09-15T10:11:01Z"
+  },
+  {
+    "id": "a9634308-a155-47d5-bff3-5066acb6c7f5",
+    "userId": "4a3ae9d5-6cfc-43b5-9182-a52f58049761",
+    "articleId": "3c9f4d9d-e182-4a27-82a1-d83553c11946",
+    "readingStatus": 1,
+    "startedAt": "2026-09-12T19:04:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-11T12:04:01Z",
+    "updatedAt": "2026-09-12T19:04:01Z"
+  },
+  {
+    "id": "889c6646-aefa-4314-be6b-ff91f23caad4",
+    "userId": "4a3ae9d5-6cfc-43b5-9182-a52f58049761",
+    "articleId": "51612013-9415-4d86-bd08-388b534173c9",
+    "readingStatus": 1,
+    "startedAt": "2026-10-13T08:29:01Z",
+    "completedAt": null,
+    "createdAt": "2026-10-11T19:29:01Z",
+    "updatedAt": "2026-10-13T08:29:01Z"
+  },
+  {
+    "id": "e9e91588-d5ca-4f9d-b895-64648de0157e",
+    "userId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "articleId": "7fd959b4-4565-4821-ad34-cd705ae149bb",
+    "readingStatus": 2,
+    "startedAt": "2026-09-10T10:58:01Z",
+    "completedAt": "2026-09-11T15:58:01Z",
+    "createdAt": "2026-09-09T14:58:01Z",
+    "updatedAt": "2026-09-11T15:58:01Z"
+  },
+  {
+    "id": "49de290b-a354-4568-835d-dab9f9127961",
+    "userId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "articleId": "5c1008ec-94f0-46a4-86e8-308437fb4441",
+    "readingStatus": 1,
+    "startedAt": "2026-11-08T02:31:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-06T12:31:01Z",
+    "updatedAt": "2026-11-08T02:31:01Z"
+  },
+  {
+    "id": "b93527eb-931f-4c38-9c01-9237e59153a1",
+    "userId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "articleId": "26076292-a83c-4854-82a1-d931d27261c5",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-10-05T18:18:01Z",
+    "createdAt": "2026-09-30T18:18:01Z",
+    "updatedAt": "2026-10-05T18:18:01Z"
+  },
+  {
+    "id": "985e74a7-356d-44af-96dc-3a07e3472c05",
+    "userId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "articleId": "66c1f601-6d20-446c-a7ec-b2e8951f03df",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-09-28T14:57:01Z",
+    "updatedAt": "2026-09-28T14:57:01Z"
+  },
+  {
+    "id": "789929d7-e5a0-47a6-ab1b-b83bd20683b0",
+    "userId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "articleId": "c3812137-d026-484b-8222-b6ed9a90e721",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-26T13:31:01Z",
+    "updatedAt": "2026-10-26T13:31:01Z"
+  },
+  {
+    "id": "44fb85ed-8cde-41d0-854e-eb21e1b78a20",
+    "userId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "articleId": "984374ac-8e7a-4442-9070-f031694485d6",
+    "readingStatus": 2,
+    "startedAt": "2026-08-17T07:19:01Z",
+    "completedAt": "2026-08-18T18:19:01Z",
+    "createdAt": "2026-08-16T11:19:01Z",
+    "updatedAt": "2026-08-18T18:19:01Z"
+  },
+  {
+    "id": "b92b1f69-5bca-485d-9958-a1d259d84e15",
+    "userId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "articleId": "e1ec6552-07f8-4770-a4e2-b5231475680f",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-10-13T18:14:01Z",
+    "updatedAt": "2026-10-13T18:14:01Z"
+  },
+  {
+    "id": "834f7a1d-0f0d-4c3d-b405-66dfa861479e",
+    "userId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "articleId": "51e65609-2c8b-4c80-879f-5bd1d1917188",
+    "readingStatus": 1,
+    "startedAt": "2026-10-12T04:24:01Z",
+    "completedAt": null,
+    "createdAt": "2026-10-11T09:24:01Z",
+    "updatedAt": "2026-10-12T04:24:01Z"
+  },
+  {
+    "id": "077610b2-1d57-4a58-a842-2a08585a294a",
+    "userId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "articleId": "378e11e8-c34f-4d8c-8e62-46723d8b65ec",
+    "readingStatus": 2,
+    "startedAt": "2026-10-30T06:33:01Z",
+    "completedAt": "2026-11-04T05:33:01Z",
+    "createdAt": "2026-10-29T17:33:01Z",
+    "updatedAt": "2026-11-04T05:33:01Z"
+  },
+  {
+    "id": "daa67df3-6a46-425e-8e61-ceda3e7aadd8",
+    "userId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "articleId": "6947c90d-5975-434b-b380-aa07dac6807a",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-28T13:16:01Z",
+    "updatedAt": "2026-11-28T13:16:01Z"
+  },
+  {
+    "id": "031d9033-8b64-4fb6-bfe8-9b605b1a34b4",
+    "userId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "articleId": "86bcb8a9-a3f4-41ff-97b8-7eaaf1eb6a0c",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-12T12:09:01Z",
+    "updatedAt": "2026-11-12T12:09:01Z"
+  },
+  {
+    "id": "b33f4b42-0393-4749-839a-a01d0403b163",
+    "userId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "articleId": "5f943654-7e12-4ddf-8895-78b343cb53e0",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-10-19T16:04:01Z",
+    "createdAt": "2026-10-15T08:04:01Z",
+    "updatedAt": "2026-10-19T16:04:01Z"
+  },
+  {
+    "id": "addf11f5-dab7-4811-a025-b37b3e0468d5",
+    "userId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "articleId": "62b539ca-7008-4254-860f-b66c031270f3",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-06T10:49:01Z",
+    "updatedAt": "2026-11-06T10:49:01Z"
+  },
+  {
+    "id": "dc1bf676-3633-494a-b3f5-296672c9b44d",
+    "userId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "articleId": "026f05c5-c91b-4428-9860-b9638f417c59",
+    "readingStatus": 2,
+    "startedAt": "2026-10-27T09:58:01Z",
+    "completedAt": "2026-11-04T00:58:01Z",
+    "createdAt": "2026-10-26T18:58:01Z",
+    "updatedAt": "2026-11-04T00:58:01Z"
+  },
+  {
+    "id": "9807b230-b7ed-41a3-a6ca-747ed6089e16",
+    "userId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "articleId": "01a598ed-8cc1-42c7-8d52-146974c7c93e",
+    "readingStatus": 1,
+    "startedAt": "2026-09-04T10:31:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-03T13:31:01Z",
+    "updatedAt": "2026-09-04T10:31:01Z"
+  },
+  {
+    "id": "0175d817-0751-4e59-b350-66daa6c1726e",
+    "userId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "articleId": "d3f24d50-7231-4eb4-91df-aab44e85eaf2",
+    "readingStatus": 2,
+    "startedAt": "2026-11-09T00:58:01Z",
+    "completedAt": "2026-11-15T09:58:01Z",
+    "createdAt": "2026-11-08T13:58:01Z",
+    "updatedAt": "2026-11-15T09:58:01Z"
+  },
+  {
+    "id": "06e3f979-a5ff-49d4-a962-53c3a08994e3",
+    "userId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "articleId": "5acd555e-23fc-4cfa-8039-e72ebfa22b3e",
+    "readingStatus": 2,
+    "startedAt": "2026-09-08T00:59:01Z",
+    "completedAt": "2026-09-14T15:59:01Z",
+    "createdAt": "2026-09-07T14:59:01Z",
+    "updatedAt": "2026-09-14T15:59:01Z"
+  },
+  {
+    "id": "7ae609e9-14d7-4b9a-9175-dc0011bf4966",
+    "userId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "articleId": "a0dc0fc6-d576-4f9b-afbd-b35f34063f69",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-08-16T16:06:01Z",
+    "updatedAt": "2026-08-16T16:06:01Z"
+  },
+  {
+    "id": "e2854b39-f423-4843-badb-7bdffa27bb9d",
+    "userId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "articleId": "16180151-62d7-4e2d-b5ff-5d52debcb4ae",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-08-29T11:14:01Z",
+    "updatedAt": "2026-08-29T11:14:01Z"
+  },
+  {
+    "id": "dd5865e8-ae57-415d-a6db-ee4ff21c714c",
+    "userId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "articleId": "ca26f251-b313-47c4-be41-48095b1b2271",
+    "readingStatus": 2,
+    "startedAt": "2026-09-28T19:58:01Z",
+    "completedAt": "2026-10-05T15:58:01Z",
+    "createdAt": "2026-09-28T18:58:01Z",
+    "updatedAt": "2026-10-05T15:58:01Z"
+  },
+  {
+    "id": "3ff285e4-ca2e-4765-8303-b5ab980cdff3",
+    "userId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "articleId": "f71e3c1c-7509-4c42-8709-ecc9eaf6ce61",
+    "readingStatus": 0,
+    "startedAt": null,
+    "completedAt": null,
+    "createdAt": "2026-11-14T18:13:01Z",
+    "updatedAt": "2026-11-14T18:13:01Z"
+  },
+  {
+    "id": "5a2010fb-5201-4648-86b4-765bd8914118",
+    "userId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "articleId": "3c3b1333-08a7-4a5b-9290-4f9f373ee165",
+    "readingStatus": 2,
+    "startedAt": "2026-10-16T08:13:01Z",
+    "completedAt": "2026-10-22T10:13:01Z",
+    "createdAt": "2026-10-15T20:13:01Z",
+    "updatedAt": "2026-10-22T10:13:01Z"
+  },
+  {
+    "id": "8770b2f3-58d7-4eb3-a7df-20a3c83f0ddd",
+    "userId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "articleId": "bde0a726-b738-4f50-bbdf-60ac60b101a6",
+    "readingStatus": 2,
+    "startedAt": null,
+    "completedAt": "2026-08-26T04:16:01Z",
+    "createdAt": "2026-08-22T15:16:01Z",
+    "updatedAt": "2026-08-26T04:16:01Z"
+  },
+  {
+    "id": "d000982e-d5ca-4990-8e92-f38fd1587fa7",
+    "userId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "articleId": "07c51ed0-b506-4701-9fd1-e0ccf638d6dd",
+    "readingStatus": 2,
+    "startedAt": "2026-10-12T20:54:01Z",
+    "completedAt": "2026-10-19T03:54:01Z",
+    "createdAt": "2026-10-12T11:54:01Z",
+    "updatedAt": "2026-10-19T03:54:01Z"
+  },
+  {
+    "id": "abf15ce2-ed9a-46db-8ed4-0c132b40aa1a",
+    "userId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "articleId": "40996e29-2735-4d9d-b1bf-940483503c8a",
+    "readingStatus": 1,
+    "startedAt": "2026-09-06T23:31:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-05T18:31:01Z",
+    "updatedAt": "2026-09-06T23:31:01Z"
+  },
+  {
+    "id": "ef397234-30b7-4279-9780-20e6b0502238",
+    "userId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "articleId": "91ee7046-955e-47b6-a704-e3a8cec56a98",
+    "readingStatus": 1,
+    "startedAt": "2026-11-30T18:20:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-30T11:20:01Z",
+    "updatedAt": "2026-11-30T18:20:01Z"
+  },
+  {
+    "id": "f0b98494-ae6d-442d-bf34-864e8eb8d944",
+    "userId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "articleId": "7001d3ba-e37a-4674-9275-64de0057bcc8",
+    "readingStatus": 2,
+    "startedAt": "2026-11-07T02:27:01Z",
+    "completedAt": "2026-11-14T04:27:01Z",
+    "createdAt": "2026-11-06T12:27:01Z",
+    "updatedAt": "2026-11-14T04:27:01Z"
+  },
+  {
+    "id": "fcfd7a83-6b5c-499e-b729-a2a9eced7237",
+    "userId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "articleId": "c2d7eba3-618d-40f7-a97d-1d829401b992",
+    "readingStatus": 2,
+    "startedAt": "2026-10-21T23:32:01Z",
+    "completedAt": "2026-10-27T04:32:01Z",
+    "createdAt": "2026-10-21T13:32:01Z",
+    "updatedAt": "2026-10-27T04:32:01Z"
+  },
+  {
+    "id": "1524e2f0-1a14-44dc-8480-b40dae70d36e",
+    "userId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "articleId": "51e65609-2c8b-4c80-879f-5bd1d1917188",
+    "readingStatus": 2,
+    "startedAt": "2026-10-07T15:52:01Z",
+    "completedAt": "2026-10-09T17:52:01Z",
+    "createdAt": "2026-10-07T07:52:01Z",
+    "updatedAt": "2026-10-09T17:52:01Z"
+  },
+  {
+    "id": "6cefdd04-81b3-4f33-8c31-684172fc28f1",
+    "userId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "articleId": "c841ce9e-b928-430c-b492-e90897370f3f",
+    "readingStatus": 1,
+    "startedAt": "2026-09-07T23:08:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-06T20:08:01Z",
+    "updatedAt": "2026-09-07T23:08:01Z"
+  },
+  {
+    "id": "3034b09e-2bb3-426e-a9b8-f6e1090a3fd4",
+    "userId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "articleId": "f71e3c1c-7509-4c42-8709-ecc9eaf6ce61",
+    "readingStatus": 2,
+    "startedAt": "2026-09-27T20:44:01Z",
+    "completedAt": "2026-10-03T10:44:01Z",
+    "createdAt": "2026-09-27T18:44:01Z",
+    "updatedAt": "2026-10-03T10:44:01Z"
+  },
+  {
+    "id": "5e510545-f8c2-4c44-acc1-6ca1572d9c22",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "31ada0ca-f3f5-4d00-bc6b-e5cd3cef7098",
+    "readingStatus": 2,
+    "startedAt": "2026-07-21T23:59:01Z",
+    "completedAt": "2026-07-25T04:59:01Z",
+    "createdAt": "2026-07-21T08:59:01Z",
+    "updatedAt": "2026-07-25T04:59:01Z"
+  },
+  {
+    "id": "a5030850-26fd-4c73-a40b-153263c220f5",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "50384217-c8d0-4b8d-acd4-6e7437fec593",
+    "readingStatus": 1,
+    "startedAt": "2026-07-06T21:27:01Z",
+    "completedAt": null,
+    "createdAt": "2026-07-06T18:27:01Z",
+    "updatedAt": "2026-07-06T21:27:01Z"
+  },
+  {
+    "id": "49d4393d-8007-449a-a5b6-2ff98f630a59",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "3b0803d3-4b53-451d-bd79-22ff6dc55531",
+    "readingStatus": 1,
+    "startedAt": "2026-07-19T17:35:01Z",
+    "completedAt": null,
+    "createdAt": "2026-07-18T17:35:01Z",
+    "updatedAt": "2026-07-19T17:35:01Z"
+  },
+  {
+    "id": "98dd49ed-c8f9-4d28-be6f-1b3c3f6e8b05",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "977be838-bf55-4462-bb7b-a297c22257d8",
+    "readingStatus": 1,
+    "startedAt": "2026-09-03T02:45:01Z",
+    "completedAt": null,
+    "createdAt": "2026-09-02T07:45:01Z",
+    "updatedAt": "2026-09-03T02:45:01Z"
+  },
+  {
+    "id": "d1eee427-5c88-4f9b-a71d-2b7ad2201bd0",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "2612b27b-e3d4-415e-baa4-91d453e2fb5f",
+    "readingStatus": 2,
+    "startedAt": "2026-10-19T23:33:01Z",
+    "completedAt": "2026-10-20T06:33:01Z",
+    "createdAt": "2026-10-19T14:33:01Z",
+    "updatedAt": "2026-10-20T06:33:01Z"
+  },
+  {
+    "id": "811edf4a-fb81-49da-badd-25848281a478",
+    "userId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "articleId": "d8f7f055-7b15-4a17-8879-d3eed532f2ed",
+    "readingStatus": 1,
+    "startedAt": "2026-11-02T00:24:01Z",
+    "completedAt": null,
+    "createdAt": "2026-11-01T12:24:01Z",
+    "updatedAt": "2026-11-02T00:24:01Z"
+  }
+]

@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "b5a4cbfd-7de5-4079-9367-5d5fa5546316",
+    "articleId": "7001d3ba-e37a-4674-9275-64de0057bcc8",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "permission": "View",
+    "createdAt": "2026-07-02T17:46:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "a6220a90-8e76-41a8-bc6f-2d2029bde697",
+    "articleId": "7001d3ba-e37a-4674-9275-64de0057bcc8",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "permission": "Comment",
+    "createdAt": "2026-08-19T07:24:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "1ba435f1-4b39-4069-85a9-1c5edcf9eaf2",
+    "articleId": "5e872ad6-9f48-471b-9ec2-3f735f01d8a7",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "permission": "Comment",
+    "createdAt": "2026-06-27T13:40:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "344f558d-2de1-4b13-9434-1619dacc66e2",
+    "articleId": "5e872ad6-9f48-471b-9ec2-3f735f01d8a7",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "permission": "View",
+    "createdAt": "2026-10-05T10:55:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "655bb68d-34ed-4845-9c47-e9fa920d08cf",
+    "articleId": "f52e2140-9cfc-4932-b3f6-6be5358deb7f",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "permission": "View",
+    "createdAt": "2026-09-10T12:55:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "63c63eaf-7fc2-47b2-affd-9806d28b979e",
+    "articleId": "26076292-a83c-4854-82a1-d931d27261c5",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "permission": "View",
+    "createdAt": "2026-09-18T14:50:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "e5f72e3a-a1b5-4220-a359-6e5d4f36b331",
+    "articleId": "26076292-a83c-4854-82a1-d931d27261c5",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "permission": "View",
+    "createdAt": "2026-11-19T16:02:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "dac1ebf1-cca6-4a11-a9f5-19c945fd1dbd",
+    "articleId": "1b6ee468-3e28-4d72-907b-e63a4cb07747",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "permission": "Comment",
+    "createdAt": "2026-08-31T19:25:01Z",
+    "revokedAt": "2026-12-11T16:01:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "b31b67c1-1e94-4c0d-ac82-211cb1ac3399",
+    "articleId": "b7809ac2-4cd1-4da4-922a-5022778a0fc2",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "recipientId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "permission": "Comment",
+    "createdAt": "2026-11-10T09:37:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "311aea7c-6038-481f-a6af-ba6742032577",
+    "articleId": "ee0a6f60-16d9-4599-a3d7-1e29f7cba6d7",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "permission": "Comment",
+    "createdAt": "2026-08-31T14:51:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "8978e554-bd96-48a1-95fe-12679ba8e4ff",
+    "articleId": "9b12a4ee-584d-4a82-92fe-c8969b5afb01",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "permission": "View",
+    "createdAt": "2026-09-26T15:55:01Z",
+    "revokedAt": "2026-12-09T17:22:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "a2b8c5c2-59b6-4b56-8c17-436e800618ab",
+    "articleId": "d012435d-c291-4dce-9355-e3e713242c07",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "permission": "View",
+    "createdAt": "2026-10-14T16:39:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "48b9152e-db08-42d7-bf66-f1e127111284",
+    "articleId": "21ce3b1e-0daa-47f0-bf98-3578cd776d9d",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "recipientId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "permission": "Comment",
+    "createdAt": "2026-07-16T10:27:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "225800df-bca7-4728-87c2-de4911b1d540",
+    "articleId": "21ce3b1e-0daa-47f0-bf98-3578cd776d9d",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "recipientId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "permission": "Comment",
+    "createdAt": "2026-09-27T15:24:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "159a0ac0-c805-454e-ab4f-8a82b2eba622",
+    "articleId": "9776d8e6-e1df-4c8a-9f3e-c8fad0b18cb6",
+    "ownerId": "75e79e42-b805-44a1-91be-8b8c05186714",
+    "recipientId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "permission": "View",
+    "createdAt": "2026-10-04T17:05:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "96085fd0-a323-48f5-a485-a800e15be819",
+    "articleId": "c2d9a2e0-5f11-467c-bcfe-0258c34344db",
+    "ownerId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "recipientId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "permission": "View",
+    "createdAt": "2026-10-16T10:49:01Z",
+    "revokedAt": "2026-12-09T13:18:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "b781148b-5253-497e-a3cb-10a772b33c46",
+    "articleId": "c2d7eba3-618d-40f7-a97d-1d829401b992",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "permission": "View",
+    "createdAt": "2026-11-16T13:39:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "449fbf37-90d6-4204-9374-288ec8d4b2cd",
+    "articleId": "54de686e-eb7a-49db-89fd-a0c176317dcc",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "recipientId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "permission": "Comment",
+    "createdAt": "2026-11-08T08:39:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "4451bced-994e-4f05-bdbc-fc0a284916d5",
+    "articleId": "54de686e-eb7a-49db-89fd-a0c176317dcc",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "recipientId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "permission": "Comment",
+    "createdAt": "2026-07-18T09:20:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "12af041e-a652-4512-a7ff-e6f586b3b3ef",
+    "articleId": "ad78a8d0-edff-475d-8b42-9e2bb39593ce",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "recipientId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "permission": "View",
+    "createdAt": "2026-10-28T14:56:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "7e97ef65-e909-495f-8a01-fcf9017ce680",
+    "articleId": "8845ec96-ba34-42ce-958a-33d868c5b94a",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "recipientId": "1a9dfd77-9e0a-4cb0-afa6-d01a43ddf13b",
+    "permission": "View",
+    "createdAt": "2026-10-23T11:45:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "40786cf8-8b1d-4fc8-bc23-a5a70b30e4ce",
+    "articleId": "50384217-c8d0-4b8d-acd4-6e7437fec593",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "recipientId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "permission": "Comment",
+    "createdAt": "2026-11-16T12:08:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "3023fedf-f6a5-4b2b-855e-f4feb735d1be",
+    "articleId": "f761bbcd-c7a1-4933-a69b-7e01db598001",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "permission": "View",
+    "createdAt": "2026-10-12T11:15:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "12ef27c1-869a-473f-ad8e-e3937bf06a21",
+    "articleId": "66c1f601-6d20-446c-a7ec-b2e8951f03df",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "permission": "Comment",
+    "createdAt": "2026-09-11T08:39:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "89d38c2b-7759-410b-968c-a08193417cb7",
+    "articleId": "3c9f4d9d-e182-4a27-82a1-d83553c11946",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "4a3ae9d5-6cfc-43b5-9182-a52f58049761",
+    "permission": "View",
+    "createdAt": "2026-09-15T16:16:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "326dde36-6b0b-4e9d-9032-7039fb5846ff",
+    "articleId": "5acd555e-23fc-4cfa-8039-e72ebfa22b3e",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "recipientId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "permission": "View",
+    "createdAt": "2026-10-01T09:30:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "bace8d97-1e45-4cfb-b1ba-dcf697693d35",
+    "articleId": "5acd555e-23fc-4cfa-8039-e72ebfa22b3e",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "recipientId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "permission": "View",
+    "createdAt": "2026-09-06T12:13:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "bacf832e-c412-4f2f-99bd-80132be2c9f8",
+    "articleId": "c3812137-d026-484b-8222-b6ed9a90e721",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "permission": "Comment",
+    "createdAt": "2026-07-07T15:32:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "d562ed6b-d597-440f-9a9f-25dce068a781",
+    "articleId": "c3812137-d026-484b-8222-b6ed9a90e721",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "1a9dfd77-9e0a-4cb0-afa6-d01a43ddf13b",
+    "permission": "Comment",
+    "createdAt": "2026-09-08T08:00:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "b3d8cca6-0d11-4186-8635-c5815a58c311",
+    "articleId": "51612013-9415-4d86-bd08-388b534173c9",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "recipientId": "4a3ae9d5-6cfc-43b5-9182-a52f58049761",
+    "permission": "View",
+    "createdAt": "2026-09-18T09:09:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "c3e3845e-51d6-4ec8-b87a-bc15d37878ee",
+    "articleId": "139c9490-cced-479b-b80e-a7ecd3292437",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "recipientId": "752ee51c-2090-48b1-817e-18d3f4746d64",
+    "permission": "View",
+    "createdAt": "2026-07-30T14:29:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "3c0b789e-318c-4b08-ab22-01b0e8999cf3",
+    "articleId": "7fd959b4-4565-4821-ad34-cd705ae149bb",
+    "ownerId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "recipientId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "permission": "View",
+    "createdAt": "2026-07-20T20:00:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "c583c719-2569-4fee-84ca-f3813c49f44a",
+    "articleId": "2b42226b-fb0e-42bd-8f4c-cc24a75b6acf",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "recipientId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "permission": "Comment",
+    "createdAt": "2026-10-10T08:23:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "ea574598-3412-42a6-9b01-e1995a707e4a",
+    "articleId": "2b42226b-fb0e-42bd-8f4c-cc24a75b6acf",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "recipientId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "permission": "View",
+    "createdAt": "2026-09-03T15:34:01Z",
+    "revokedAt": "2026-12-10T16:42:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "56ba3411-bfe6-456b-b12a-5e5a8e7951ab",
+    "articleId": "3afaf7bc-5348-487c-8556-359456f8644f",
+    "ownerId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "recipientId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "permission": "View",
+    "createdAt": "2026-10-26T14:16:01Z",
+    "revokedAt": "2026-12-11T15:27:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "ad5ab8f6-3205-48e4-9956-0c35f37c1fec",
+    "articleId": "ba937a9c-ee7e-42b7-8dde-464bc5d8b32b",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "recipientId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "permission": "View",
+    "createdAt": "2026-10-25T13:05:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "cfb407ad-b209-4a30-a927-33ccc4508044",
+    "articleId": "e07e56ea-93e0-4cec-963f-8c247cd2c191",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "recipientId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "permission": "Comment",
+    "createdAt": "2026-07-15T19:07:01Z",
+    "revokedAt": "2026-12-09T17:59:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "aaf85d0d-6192-448b-9dfb-92c0a196cd6c",
+    "articleId": "4c65e050-75c8-491c-b6fc-8a6b00ad6704",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "recipientId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "permission": "Comment",
+    "createdAt": "2026-09-07T08:28:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "65b5fc8b-2eec-4b4f-9328-bd03d604e589",
+    "articleId": "51e65609-2c8b-4c80-879f-5bd1d1917188",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "recipientId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "permission": "Comment",
+    "createdAt": "2026-11-22T14:44:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "d5890ebc-b2b9-4319-b6f8-ed8fb0430251",
+    "articleId": "98f9ada7-e605-48f9-9113-bc0cd244b744",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "recipientId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "permission": "View",
+    "createdAt": "2026-08-31T10:55:01Z",
+    "revokedAt": "2026-12-10T07:28:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "03299ac1-3bc1-429e-a5d9-923894827eab",
+    "articleId": "98f9ada7-e605-48f9-9113-bc0cd244b744",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "recipientId": "75e79e42-b805-44a1-91be-8b8c05186714",
+    "permission": "View",
+    "createdAt": "2026-07-26T12:49:01Z",
+    "revokedAt": "2026-12-09T16:27:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "6ba2854b-caa3-4097-b51b-2a3c07863778",
+    "articleId": "4d08e86c-54ed-48f8-aea7-03e8b2bff3e8",
+    "ownerId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "recipientId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "permission": "Comment",
+    "createdAt": "2026-07-29T16:27:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "0c8bb015-a0f8-4649-8e50-fa5c0b2f7a54",
+    "articleId": "4d08e86c-54ed-48f8-aea7-03e8b2bff3e8",
+    "ownerId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "recipientId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "permission": "Comment",
+    "createdAt": "2026-07-05T20:09:01Z",
+    "revokedAt": "2026-12-11T17:09:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "a8d04a7a-c8e5-4e72-8f9f-7830a0a5b6d6",
+    "articleId": "a2bdc66b-1611-4131-9e98-ef479417aada",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "recipientId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "permission": "Comment",
+    "createdAt": "2026-11-05T07:23:01Z",
+    "revokedAt": "2026-12-10T18:04:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "73717f7f-cc8a-4147-a5e6-a61e366396c3",
+    "articleId": "a2bdc66b-1611-4131-9e98-ef479417aada",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "recipientId": "75e79e42-b805-44a1-91be-8b8c05186714",
+    "permission": "View",
+    "createdAt": "2026-11-15T12:00:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "9f81ca0e-5e3c-48dc-8cc9-0aa4342211bb",
+    "articleId": "378e11e8-c34f-4d8c-8e62-46723d8b65ec",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "Comment",
+    "createdAt": "2026-12-03T09:44:01Z",
+    "revokedAt": "2026-12-11T19:12:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "d214a066-9652-48e9-8b20-b13f3c5991db",
+    "articleId": "40996e29-2735-4d9d-b1bf-940483503c8a",
+    "ownerId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "recipientId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "permission": "Comment",
+    "createdAt": "2026-10-27T18:28:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "3f8f9ef1-babf-46a1-88f7-e34275de24f8",
+    "articleId": "5c1008ec-94f0-46a4-86e8-308437fb4441",
+    "ownerId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "recipientId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "permission": "View",
+    "createdAt": "2026-08-02T10:32:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "f4aedb6a-e681-4712-be2c-4fd1ebae73e8",
+    "articleId": "0e4845d2-857a-4e1d-aaa9-ba0bed5e565a",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "recipientId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "permission": "Comment",
+    "createdAt": "2026-10-17T11:10:01Z",
+    "revokedAt": "2026-12-09T19:05:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "e1276260-8aee-4326-9140-d0a4e4aa8ed9",
+    "articleId": "d3f24d50-7231-4eb4-91df-aab44e85eaf2",
+    "ownerId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "recipientId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "permission": "Comment",
+    "createdAt": "2026-11-22T19:49:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "cc4a789b-edae-458f-bfff-bfb251e64f16",
+    "articleId": "ac187413-a18e-4737-9f2b-99a3c46cb338",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "recipientId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "permission": "Comment",
+    "createdAt": "2026-10-10T17:52:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "26d15782-f200-4f4a-a122-1e006190ba11",
+    "articleId": "ac187413-a18e-4737-9f2b-99a3c46cb338",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "recipientId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "permission": "Comment",
+    "createdAt": "2026-09-20T18:46:01Z",
+    "revokedAt": "2026-12-11T17:45:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "57d4aac2-672e-41ac-b050-ba1ea50f2697",
+    "articleId": "83a6a49f-1de7-4c44-842f-86c793c7431d",
+    "ownerId": "752ee51c-2090-48b1-817e-18d3f4746d64",
+    "recipientId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "permission": "View",
+    "createdAt": "2026-07-05T19:58:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "fcb9bd64-76ea-436b-b2bf-2def1d7a9342",
+    "articleId": "c841ce9e-b928-430c-b492-e90897370f3f",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "recipientId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "permission": "View",
+    "createdAt": "2026-11-30T13:56:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "6eccc43a-c361-44d0-bb3b-7b86dc19e941",
+    "articleId": "5f943654-7e12-4ddf-8895-78b343cb53e0",
+    "ownerId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "recipientId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "permission": "View",
+    "createdAt": "2026-07-23T10:02:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "a895eec5-cb50-4ee1-a8b4-92ae68a34e39",
+    "articleId": "5f943654-7e12-4ddf-8895-78b343cb53e0",
+    "ownerId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "recipientId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "permission": "Comment",
+    "createdAt": "2026-11-19T11:32:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "b7935f7a-ce8f-4b5b-9dc0-1f0915104496",
+    "articleId": "b9a5a134-1404-4d10-aed8-ea5ee0ab58b1",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "recipientId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "permission": "Comment",
+    "createdAt": "2026-09-19T17:52:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "1a472a90-4134-4788-9313-d177e755affe",
+    "articleId": "c2c8221c-c9ef-4ea9-866a-bbc81ef3886b",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "recipientId": "1a9dfd77-9e0a-4cb0-afa6-d01a43ddf13b",
+    "permission": "View",
+    "createdAt": "2026-10-12T16:06:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "7e43bbb7-2e0f-444e-bd1e-df78f9dbbfb9",
+    "articleId": "a3271f0a-a1c8-4434-9f5f-b8b3dc290456",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "recipientId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "permission": "Comment",
+    "createdAt": "2026-06-30T09:23:01Z",
+    "revokedAt": "2026-12-09T16:30:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "6a3160e6-bf86-49a0-8dca-d46a3c468c09",
+    "articleId": "0093c6d0-e7aa-4e43-9425-6ef131f8ba83",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "recipientId": "1a9dfd77-9e0a-4cb0-afa6-d01a43ddf13b",
+    "permission": "View",
+    "createdAt": "2026-09-15T10:00:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "d89022d1-1f83-4f40-aaea-32e377683d77",
+    "articleId": "7cd3d250-f752-4164-88d1-3c217288c193",
+    "ownerId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "recipientId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "permission": "View",
+    "createdAt": "2026-12-07T12:44:01Z",
+    "revokedAt": "2026-12-11T08:50:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "90da726e-f0cb-4855-94e8-d6a58349d775",
+    "articleId": "7cd3d250-f752-4164-88d1-3c217288c193",
+    "ownerId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "recipientId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "permission": "Comment",
+    "createdAt": "2026-09-02T19:20:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "fef85c8c-49f8-4c7a-8fbd-d55061f730c2",
+    "articleId": "9e9e1b02-7740-4254-a693-7cba9ae60fe4",
+    "ownerId": "4a3ae9d5-6cfc-43b5-9182-a52f58049761",
+    "recipientId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "permission": "Comment",
+    "createdAt": "2026-08-26T13:20:01Z",
+    "revokedAt": "2026-12-10T15:48:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "963b55e4-0cca-45e2-a935-1269eda387a1",
+    "articleId": "9e9e1b02-7740-4254-a693-7cba9ae60fe4",
+    "ownerId": "4a3ae9d5-6cfc-43b5-9182-a52f58049761",
+    "recipientId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "permission": "View",
+    "createdAt": "2026-12-05T10:01:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "0bbe1b0a-b046-4996-aada-ef4ecebbdf32",
+    "articleId": "0053e27f-e1c4-4972-89eb-b284c3f7cc05",
+    "ownerId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "recipientId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "permission": "View",
+    "createdAt": "2026-08-20T08:10:01Z",
+    "revokedAt": "2026-12-10T10:26:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "84cacdab-fa35-452c-9fc6-173560d3672e",
+    "articleId": "3c3b1333-08a7-4a5b-9290-4f9f373ee165",
+    "ownerId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "recipientId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "permission": "Comment",
+    "createdAt": "2026-11-06T18:24:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "2cb4ee76-85f1-433a-828b-f95f94c78ed1",
+    "articleId": "3c3b1333-08a7-4a5b-9290-4f9f373ee165",
+    "ownerId": "95391233-79c9-4ea6-85f0-78b51da33720",
+    "recipientId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "permission": "View",
+    "createdAt": "2026-08-14T11:32:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "ff89e755-0653-4cf7-8920-8df8de7cd796",
+    "articleId": "62b539ca-7008-4254-860f-b66c031270f3",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "recipientId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "permission": "View",
+    "createdAt": "2026-08-14T18:04:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "e73494e5-11ad-4567-b3b6-a0746795c9d0",
+    "articleId": "cc0e64e7-307f-477b-91cc-41c0207ed27d",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "recipientId": "4a3ae9d5-6cfc-43b5-9182-a52f58049761",
+    "permission": "View",
+    "createdAt": "2026-10-02T08:14:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "ec609263-b2be-4b49-964d-2f04128f95d0",
+    "articleId": "cc0e64e7-307f-477b-91cc-41c0207ed27d",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "recipientId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "permission": "Comment",
+    "createdAt": "2026-10-20T15:21:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "f08393cc-c56d-4b91-9877-b5496f4e3ed7",
+    "articleId": "91ee7046-955e-47b6-a704-e3a8cec56a98",
+    "ownerId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "recipientId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "permission": "View",
+    "createdAt": "2026-07-02T07:49:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "79bfb6d5-4ab7-4682-b21b-651b400aa7f3",
+    "articleId": "91ee7046-955e-47b6-a704-e3a8cec56a98",
+    "ownerId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "recipientId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "permission": "View",
+    "createdAt": "2026-07-12T09:51:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "23803e72-634d-4385-a907-97087e8a0006",
+    "articleId": "487828f5-8fc3-4649-8a6c-f8e2418d01a9",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "recipientId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "permission": "View",
+    "createdAt": "2026-06-30T07:45:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "0be83e5e-2c3d-41b1-9a1f-f73f1dca310c",
+    "articleId": "d2618b66-ed5c-48df-a58c-e11eac6acdec",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "permission": "Comment",
+    "createdAt": "2026-08-17T16:51:01Z",
+    "revokedAt": "2026-12-10T18:44:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "3df0b718-81a9-4eef-802e-a0b39e802133",
+    "articleId": "d2618b66-ed5c-48df-a58c-e11eac6acdec",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "permission": "Comment",
+    "createdAt": "2026-11-17T08:36:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "3d91b366-99d4-4836-80bf-5e17e6920853",
+    "articleId": "c8fc8236-6ba6-426e-a343-85f53be025f8",
+    "ownerId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "recipientId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "permission": "Comment",
+    "createdAt": "2026-08-27T11:36:01Z",
+    "revokedAt": "2026-12-10T17:03:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "35b28ff7-ab92-49fb-bdd4-25d44e84c8b0",
+    "articleId": "f18a8436-871f-48d4-8551-501deab088b4",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "recipientId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "permission": "Comment",
+    "createdAt": "2026-07-25T08:12:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "8a96aa8c-b9ed-46d2-b3de-b8eecc090ffd",
+    "articleId": "f18a8436-871f-48d4-8551-501deab088b4",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "recipientId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "permission": "Comment",
+    "createdAt": "2026-11-12T07:46:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "d745800c-2b1e-4aef-b796-f1231123adec",
+    "articleId": "b8691df9-f21b-4d0d-94ca-8fabf0644016",
+    "ownerId": "75e79e42-b805-44a1-91be-8b8c05186714",
+    "recipientId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "permission": "View",
+    "createdAt": "2026-08-05T18:00:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "b6610c79-6c06-46c3-97df-bcb50070fb1a",
+    "articleId": "b8691df9-f21b-4d0d-94ca-8fabf0644016",
+    "ownerId": "75e79e42-b805-44a1-91be-8b8c05186714",
+    "recipientId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "permission": "View",
+    "createdAt": "2026-08-25T14:30:01Z",
+    "revokedAt": "2026-12-09T16:09:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "ebcde815-bb2b-4c01-bb85-5905d037f137",
+    "articleId": "d8094bb0-9a1b-4b9e-8a22-d479dc7c5d15",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "recipientId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "permission": "Comment",
+    "createdAt": "2026-08-23T19:36:01Z",
+    "revokedAt": "2026-12-11T17:45:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "95bfef45-0c11-47ed-b02f-3480f4b82e93",
+    "articleId": "d8094bb0-9a1b-4b9e-8a22-d479dc7c5d15",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "recipientId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "permission": "Comment",
+    "createdAt": "2026-06-30T15:35:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "465d8304-4b36-41a5-9802-11571f72dbad",
+    "articleId": "e7ece81c-e32a-481e-994a-9ad11756ff26",
+    "ownerId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "Comment",
+    "createdAt": "2026-11-25T12:42:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "fdb88970-c0b9-433f-bb6c-df32d52668f1",
+    "articleId": "221ae3f7-836e-4a63-994c-e2c794d7b04a",
+    "ownerId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "recipientId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "permission": "Comment",
+    "createdAt": "2026-10-22T17:01:01Z",
+    "revokedAt": "2026-12-09T17:31:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "04e2eb01-6291-476b-b800-e697c674a6d1",
+    "articleId": "66dd890b-82b0-4774-9c9b-8cea40c97046",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "recipientId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "permission": "Comment",
+    "createdAt": "2026-08-23T11:52:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "1247a317-4bec-46a0-8cbe-aa875dbb7e0e",
+    "articleId": "52af5535-ab07-4519-a056-e4c323a05d48",
+    "ownerId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "recipientId": "4a3ae9d5-6cfc-43b5-9182-a52f58049761",
+    "permission": "Comment",
+    "createdAt": "2026-11-21T17:24:01Z",
+    "revokedAt": "2026-12-11T14:40:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "a646ac46-8fa2-411b-92cf-b4d1ccf472e4",
+    "articleId": "a92ab9a0-ba40-41dc-b7c3-051795029bf3",
+    "ownerId": "5df02810-04b8-4cce-b8eb-c0b89850ab87",
+    "recipientId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "permission": "Comment",
+    "createdAt": "2026-08-09T13:45:01Z",
+    "revokedAt": "2026-12-11T11:09:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "7e45be58-60c2-4a8c-aadb-b35d023819f9",
+    "articleId": "f71e3c1c-7509-4c42-8709-ecc9eaf6ce61",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "recipientId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "permission": "Comment",
+    "createdAt": "2026-09-21T14:10:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "438f3766-5d85-426b-97e4-5b8797a82c66",
+    "articleId": "f71e3c1c-7509-4c42-8709-ecc9eaf6ce61",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "recipientId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "permission": "Comment",
+    "createdAt": "2026-11-11T17:44:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "7223e6b1-bb39-4b2f-8194-21e9ff7a2c7a",
+    "articleId": "c8a2d921-4df1-4b97-81b9-696f53c4f052",
+    "ownerId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "recipientId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "permission": "View",
+    "createdAt": "2026-07-02T16:53:01Z",
+    "revokedAt": "2026-12-11T13:49:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "51909aa7-d501-436d-9718-df82505df95b",
+    "articleId": "4bc4a869-f31e-49e5-8dba-706e32e10671",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "recipientId": "75e79e42-b805-44a1-91be-8b8c05186714",
+    "permission": "Comment",
+    "createdAt": "2026-09-13T15:12:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "28e9bfc5-7c60-4e20-9d73-501ad7d9a8c9",
+    "articleId": "51a061f4-89ec-49ed-979a-998bcbfe1c08",
+    "ownerId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "recipientId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "permission": "Comment",
+    "createdAt": "2026-10-13T15:52:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "58b0de86-c232-4c72-9c93-ed284146de3e",
+    "articleId": "3b173d6f-9252-49d3-9724-a18ac48ec44a",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "permission": "Comment",
+    "createdAt": "2026-08-21T11:32:01Z",
+    "revokedAt": "2026-11-25T18:29:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "38f4c56b-3578-4119-b591-a5e911abb252",
+    "articleId": "3b0803d3-4b53-451d-bd79-22ff6dc55531",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "recipientId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "permission": "View",
+    "createdAt": "2025-12-27T11:42:01Z",
+    "revokedAt": "2026-12-03T19:55:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "35e79a26-1d2f-43c5-a3b4-37077abf3215",
+    "articleId": "8e9d04a0-9711-4abf-9a17-1839d57e3577",
+    "ownerId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "recipientId": "5002101e-b210-4eaf-81d8-969be10b1524",
+    "permission": "Comment",
+    "createdAt": "2025-12-07T10:24:01Z",
+    "revokedAt": "2026-11-18T20:06:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "a6872641-86a8-4a1b-93d3-3a12b1e74a71",
+    "articleId": "3037976a-6f6a-4e95-a2d2-859cd2dceffd",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "recipientId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "permission": "Comment",
+    "createdAt": "2026-04-02T11:10:01Z",
+    "revokedAt": "2026-10-15T19:08:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "7228d1fa-f7ad-4fd4-8e1f-4233e091eb0b",
+    "articleId": "1c919235-ed11-4ac9-9c0d-a3f55adacbe5",
+    "ownerId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "recipientId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "permission": "View",
+    "createdAt": "2026-04-21T17:15:01Z",
+    "revokedAt": "2026-12-05T15:29:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "2c5a9ec0-39fd-4c23-8764-3ac83d93f2b5",
+    "articleId": "1a4a53eb-5953-4036-8ab2-83c495717f17",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "recipientId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "permission": "Comment",
+    "createdAt": "2026-06-29T07:58:01Z",
+    "revokedAt": "2026-12-09T09:05:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "69646966-bc32-4f20-bddc-243ef1783ab3",
+    "articleId": "187315e0-03a9-4eeb-abe5-28c185f5c99e",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "recipientId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "permission": "Comment",
+    "createdAt": "2026-03-09T13:45:01Z",
+    "revokedAt": "2026-11-10T13:41:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "6536b43a-f3f0-4859-abca-953fa80ce1bd",
+    "articleId": "7642349e-f500-4510-aa5d-6440411ff7a5",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "recipientId": "02ceb699-7d6c-4b46-886c-e2d8e07770b7",
+    "permission": "View",
+    "createdAt": "2026-05-17T14:47:01Z",
+    "revokedAt": "2026-11-18T19:14:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "b22e7c29-7733-4747-9337-22a11ea92821",
+    "articleId": "5aab5f52-2d01-4f40-b0d5-26511aca37e9",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "recipientId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "permission": "Comment",
+    "createdAt": "2026-06-16T10:45:01Z",
+    "revokedAt": "2026-10-27T12:26:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "6c565b91-dd48-4110-9ce5-ca942bf61f48",
+    "articleId": "cffe69d9-71f3-4e20-8f80-67aa71a1d13f",
+    "ownerId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "recipientId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "permission": "Comment",
+    "createdAt": "2025-11-10T15:41:01Z",
+    "revokedAt": "2026-11-30T18:37:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "802f8d10-b82d-4b17-977b-09055eda9ea3",
+    "articleId": "bc5c7078-f181-42a4-81ac-9ed3b7c07e72",
+    "ownerId": "a3328362-86e3-4f16-bafa-fdb15b0157db",
+    "recipientId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "permission": "Comment",
+    "createdAt": "2026-05-25T08:04:01Z",
+    "revokedAt": "2026-10-12T17:02:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "530eeee8-ba06-4028-8715-e96844d45395",
+    "articleId": "3c47cd96-25b1-4f1e-a7fb-d0025448669b",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "recipientId": "30327e42-fc46-4570-abd1-8bce655652e7",
+    "permission": "View",
+    "createdAt": "2026-10-19T09:35:01Z",
+    "revokedAt": "2026-11-21T12:24:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "015f2898-8f4a-41f7-ac5b-c2965711c656",
+    "articleId": "f93d70e9-b0fb-48b6-a002-2ce4fb109e77",
+    "ownerId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "recipientId": "4319fc75-f871-441e-ad41-20c26ff1040f",
+    "permission": "View",
+    "createdAt": "2026-06-11T20:01:01Z",
+    "revokedAt": "2026-10-21T11:16:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "2838b04e-6ca1-4418-9ffd-558f41b2abb0",
+    "articleId": "41a74e96-dee1-4455-aa1c-fac2a757a95d",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "recipientId": "75e79e42-b805-44a1-91be-8b8c05186714",
+    "permission": "View",
+    "createdAt": "2026-07-02T12:14:01Z",
+    "revokedAt": "2026-10-22T09:08:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "04de0e37-fc0b-49e2-bd19-78a08d6471bf",
+    "articleId": "4a8c6243-2df0-49d2-8d88-5b821839a0f7",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "recipientId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "permission": "View",
+    "createdAt": "2025-12-24T07:45:01Z",
+    "revokedAt": "2026-11-01T18:29:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "64e8fdf3-3e39-4e84-af47-5317335a2e48",
+    "articleId": "d8f7f055-7b15-4a17-8879-d3eed532f2ed",
+    "ownerId": "f2149feb-378c-4458-9d74-b55f26fba2aa",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "Comment",
+    "createdAt": "2026-12-05T16:02:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "54dc6afd-9417-41db-a394-a74eeff26131",
+    "articleId": "984374ac-8e7a-4442-9070-f031694485d6",
+    "ownerId": "07d40013-f078-4cb3-8c33-79fd0fbdd1e4",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "View",
+    "createdAt": "2026-11-04T10:02:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "eab88291-537a-4746-9bf3-71e19d0fdb41",
+    "articleId": "b6655e7c-daf8-4690-9d2b-f61e0a32fd0c",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "Comment",
+    "createdAt": "2026-10-17T13:16:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "3c47db92-20c9-4764-8dd7-3eb5e9532409",
+    "articleId": "a0dc0fc6-d576-4f9b-afbd-b35f34063f69",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "View",
+    "createdAt": "2026-10-28T20:12:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "83cbb51a-bc8d-43f7-8b13-86cd21f5e12f",
+    "articleId": "c2d9a2e0-5f11-467c-bcfe-0258c34344db",
+    "ownerId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "Comment",
+    "createdAt": "2026-12-02T19:53:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "6f47fc4c-c784-4f1a-a60f-00d0ffc12123",
+    "articleId": "54de686e-eb7a-49db-89fd-a0c176317dcc",
+    "ownerId": "4e3d51a4-8225-4ef2-8eaf-d9d08db3694c",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "View",
+    "createdAt": "2026-10-17T11:28:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "a702dcb8-f9a2-4400-9ce6-ea48eefb8fed",
+    "articleId": "8845ec96-ba34-42ce-958a-33d868c5b94a",
+    "ownerId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "Comment",
+    "createdAt": "2026-10-23T12:44:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "e1ea9092-3475-4daf-97b0-8bac68daa7ed",
+    "articleId": "16180151-62d7-4e2d-b5ff-5d52debcb4ae",
+    "ownerId": "4a7e3531-2b15-4b14-a5b7-c1b9352be0ec",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "View",
+    "createdAt": "2026-10-19T14:13:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "5ed0ad2e-35b2-424f-a750-70a66a8d6ba4",
+    "articleId": "7001d3ba-e37a-4674-9275-64de0057bcc8",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "9a2bc80e-ce01-4f51-b52b-667a90867e4c",
+    "permission": "Comment",
+    "createdAt": "2026-11-24T18:28:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "d9d3cb70-8fe3-45c5-a244-74d76755790f",
+    "articleId": "5e872ad6-9f48-471b-9ec2-3f735f01d8a7",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "permission": "View",
+    "createdAt": "2026-11-16T12:58:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "8c783a29-87cb-4556-9dd7-936e49f57c99",
+    "articleId": "93b2632a-33e8-4329-98bb-96d1ce4f830a",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "d202955d-2500-40f6-806f-5d0e5ba960c8",
+    "permission": "Comment",
+    "createdAt": "2026-11-12T15:01:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "6a7e5555-5ddc-4304-ae92-31aa2a42bd4b",
+    "articleId": "977be838-bf55-4462-bb7b-a297c22257d8",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "permission": "View",
+    "createdAt": "2026-11-13T12:44:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "61c31d10-ed11-4fa4-ad52-a7ab54a4e999",
+    "articleId": "8f8f3d8d-6df7-4e60-80ec-8ae1c39a55a1",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "2f47f70f-7c16-4b1a-a763-8827d7b84f47",
+    "permission": "Comment",
+    "createdAt": "2026-11-28T12:12:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "16431081-7788-4049-9985-2e4ee7984cff",
+    "articleId": "083fde68-9cd4-4768-bb90-d04a872ce25b",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "71f0fdac-9b1d-40ff-be5a-e6784228a51a",
+    "permission": "View",
+    "createdAt": "2026-11-03T19:18:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  },
+  {
+    "id": "fd8a0e7e-be70-497f-beac-f21572f685a4",
+    "articleId": "31ada0ca-f3f5-4d00-bc6b-e5cd3cef7098",
+    "ownerId": "ebb80507-36ee-47bc-91ac-ebbd4d81253f",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "Comment",
+    "createdAt": "2026-09-10T19:57:01Z",
+    "revokedAt": "2026-11-19T09:40:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "72a5c58f-75f8-4bef-a6d3-fe6abc9e7f2c",
+    "articleId": "c2d9a2e0-5f11-467c-bcfe-0258c34344db",
+    "ownerId": "92998c14-7acd-4654-94ee-7a749b2bb665",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "Comment",
+    "createdAt": "2026-08-01T17:56:01Z",
+    "revokedAt": "2026-11-18T11:55:01Z",
+    "revokeReason": "ByOwner"
+  },
+  {
+    "id": "b58191fc-bc72-499a-bb3f-b307ea4a3fbc",
+    "articleId": "50384217-c8d0-4b8d-acd4-6e7437fec593",
+    "ownerId": "d5682dcd-1737-440b-a757-1fe227b95822",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "Comment",
+    "createdAt": "2026-07-22T10:06:01Z",
+    "revokedAt": "2026-11-14T19:05:01Z",
+    "revokeReason": "LeftByRecipient"
+  },
+  {
+    "id": "caa1b547-b07a-4c3e-9852-1c1c8507e1c7",
+    "articleId": "3b0803d3-4b53-451d-bd79-22ff6dc55531",
+    "ownerId": "c2017115-8598-425c-8187-ab1ca2c40a71",
+    "recipientId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "permission": "View",
+    "createdAt": "2025-12-27T11:42:01Z",
+    "revokedAt": "2026-12-03T19:55:01Z",
+    "revokeReason": "ArticleDeleted"
+  },
+  {
+    "id": "1c00194a-4e12-4fe4-a46d-e7a63a136b8d",
+    "articleId": "977be838-bf55-4462-bb7b-a297c22257d8",
+    "ownerId": "dfe4b0cf-f620-44f1-9fac-24f806c92bba",
+    "recipientId": "a0327f3c-65b4-4645-b7c8-6f0c6877ad97",
+    "permission": "Comment",
+    "createdAt": "2026-11-27T19:09:01Z",
+    "revokedAt": null,
+    "revokeReason": null
+  }
+]

@@ -1,0 +1,55 @@
+.shelf{display:flex;position:relative;align-items:end;overflow-x:auto;gap:8px;padding:24px 12px 9px;background:linear-gradient(transparent 93%,var(--pf-border) 93%),var(--pf-card-2);border:1px solid var(--pf-border);border-radius:12px;scrollbar-color:var(--pf-primary) var(--pf-card-2);scrollbar-width:thin}
+.spine{position:relative;flex:0 0 39px;height:128px;border:0;border-radius:5px 5px 3px 3px;background:linear-gradient(90deg,#0003,transparent 11%,#fff3 19%,transparent 40%,#0002 90%,#0004),var(--cover);box-shadow:0 3px 4px #0002;transition:transform .18s;color:white}
+.spine:before,.spine:after{content:'';position:absolute;inset:12px 0 auto;height:6px;border-block:1px solid #ffffff99}
+.spine:after{top:auto;bottom:12px}
+.spine span{display:block;background:#0004;border-radius:5px;font-weight:bold;font-size:12px}
+.spine[aria-pressed=true]{outline:2px solid var(--pf-primary);outline-offset:2px;transform:translateY(-7px)}
+.spine:is(:hover,:focus-visible){transform:translateY(-15px);box-shadow:0 10px 10px #0003}
+#book-title{flex-basis:65%;overflow-wrap:anywhere;text-align:start}
+.study-pdf{display:block;width:100%;height:75vh;height:75dvh;min-height:330px;border:1px solid var(--pf-border);border-radius:14px;background:var(--pf-card-2)}
+/* Study workspace */
+.study-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px;margin-bottom:16px;background:var(--pf-card);border:1px solid var(--pf-border);border-radius:18px;box-shadow:var(--pf-shadow)}
+.study-tabs button{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px;border:0;border-radius:13px;font-weight:700;color:var(--pf-muted);background:var(--pf-card-2)}
+.study-tabs button:hover{color:var(--pf-primary)}
+.study-tabs button.active{background:linear-gradient(115deg,#5656df,#8942e7);color:white;box-shadow:0 6px 15px -7px #6366f1}
+.study-grid:not([hidden]){display:grid;grid-template-columns:minmax(0,2.1fr) minmax(295px,1fr);gap:16px;align-items:start}
+.study-grid>*{min-width:0}
+.study-grid h2{margin-bottom:16px}
+#panel-summary:not([hidden]){grid-template-columns:minmax(0,1.6fr) minmax(315px,1fr)}
+.study-grid textarea{resize:vertical;line-height:2;min-height:100px}
+#summary-form textarea{min-height:42vh}
+.count-pill{margin-inline-start:auto;border-radius:20px;background:var(--pf-ring);padding:3px 11px;font-size:.8rem}
+.reader-card{padding:12px}
+.reader-tools,.reader-group,.reader-tools button,.note-actions,.note-item time{display:flex;align-items:center;gap:7px}
+.reader-tools{justify-content:space-between;flex-wrap:wrap;font-size:.85rem;font-weight:700;margin-bottom:12px}
+.reader-tools button,.reader-tools input{height:34px;border-radius:10px;background:var(--pf-card-2);color:var(--pf-text);border:1px solid var(--pf-border);text-align:center}
+.reader-tools button{width:34px;justify-content:center;font-size:1.15rem}
+.reader-tools input{width:48px}
+.reader-tools button:hover:not(:disabled){background:var(--pf-primary);color:white}
+.reader-tools button:disabled{opacity:.38;cursor:default}
+.reader-tools output{min-width:45px;text-align:center}
+.reader-sheet{height:74vh;height:74dvh;overflow:auto;direction:ltr;scrollbar-gutter:stable;background:var(--pf-card-2);border:1px solid var(--pf-border);padding:12px;border-radius:13px}
+.reader-sheet canvas{display:block;margin:auto;box-shadow:0 3px 15px #10183022}
+.reader-sheet[aria-busy=true]{cursor:progress;opacity:.65}
+#note-list{max-height:55vh;overflow:auto;display:grid;gap:12px}
+.study-notes .note-item{border-inline-start:3px solid #818cf8}
+.note-item time{font-size:.77rem;color:var(--pf-muted)}
+.note-item p{margin:10px 0;white-space:pre-wrap;line-height:2}
+.note-actions{justify-content:end}
+.note-actions button{font-size:.76rem;padding:4px 10px}
+.upload-box{display:grid;gap:12px;border:1px dashed #818cf8;border-radius:14px;padding:15px;background:var(--pf-ring);margin-bottom:15px}
+.upload-box>*{min-width:0}
+.study-attachment{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:12px;background:var(--pf-card-2);border-radius:12px;overflow-wrap:anywhere;font-size:.86rem}
+.study-attachment .flex-grow-1{flex-basis:140px;min-width:0}
+@media(max-width:950px){
+ .study-grid:not([hidden]),#panel-summary:not([hidden]){grid-template-columns:minmax(0,1fr)}
+ .reader-sheet{height:60vh}
+}
+@media(max-width:480px){
+ .reader-tools,.reader-group{gap:4px}
+ .reader-tools button{width:29px;height:31px}
+ .reader-tools input{width:36px;height:31px}
+ .reader-tools output{min-width:32px}
+ .reader-tools{font-size:.76rem}
+ .reader-card{padding:8px}
+}
